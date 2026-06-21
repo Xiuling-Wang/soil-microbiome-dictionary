@@ -1,0 +1,160 @@
+{
+  "academiaRoot": "/Users/xwang/Academia",
+  "zoteroRoot": "/Users/xwang/Zotero/storage",
+  "academiaFilesScanned": 380,
+  "zoteroPdfNamesScanned": 753,
+  "zoteroLocalApiUsed": false,
+  "termCount": 446,
+  "topLocalTerms": [
+    {
+      "term": "sodium",
+      "academia": 63836,
+      "zotero": 200,
+      "total": 64036
+    },
+    {
+      "term": "evapotranspiration",
+      "academia": 41144,
+      "zotero": 446,
+      "total": 41590
+    },
+    {
+      "term": "potassium",
+      "academia": 38836,
+      "zotero": 216,
+      "total": 39052
+    },
+    {
+      "term": "calcium",
+      "academia": 38750,
+      "zotero": 190,
+      "total": 38940
+    },
+    {
+      "term": "electrical conductivity",
+      "academia": 33576,
+      "zotero": 231,
+      "total": 33807
+    },
+    {
+      "term": "confidence interval",
+      "academia": 31121,
+      "zotero": 105,
+      "total": 31226
+    },
+    {
+      "term": "chloride",
+      "academia": 21335,
+      "zotero": 76,
+      "total": 21411
+    },
+    {
+      "term": "DNA",
+      "academia": 20999,
+      "zotero": 45,
+      "total": 21044
+    },
+    {
+      "term": "pH",
+      "academia": 19834,
+      "zotero": 158,
+      "total": 19992
+    },
+    {
+      "term": "Archaea",
+      "academia": 17144,
+      "zotero": 54,
+      "total": 17198
+    },
+    {
+      "term": "dissolved oxygen",
+      "academia": 16223,
+      "zotero": 52,
+      "total": 16275
+    },
+    {
+      "term": "available phosphorus",
+      "academia": 16106,
+      "zotero": 81,
+      "total": 16187
+    },
+    {
+      "term": "mean annual temperature",
+      "academia": 16069,
+      "zotero": 65,
+      "total": 16134
+    },
+    {
+      "term": "aridity index",
+      "academia": 15291,
+      "zotero": 46,
+      "total": 15337
+    },
+    {
+      "term": "Bacteria",
+      "academia": 13910,
+      "zotero": 140,
+      "total": 14050
+    },
+    {
+      "term": "soil depth",
+      "academia": 8996,
+      "zotero": 24,
+      "total": 9020
+    },
+    {
+      "term": "total phosphorus",
+      "academia": 8144,
+      "zotero": 1,
+      "total": 8145
+    },
+    {
+      "term": "extracellular DNA",
+      "academia": 7098,
+      "zotero": 19,
+      "total": 7117
+    },
+    {
+      "term": "intracellular DNA",
+      "academia": 5985,
+      "zotero": 4,
+      "total": 5989
+    },
+    {
+      "term": "environmental DNA",
+      "academia": 5410,
+      "zotero": 4,
+      "total": 5414
+    },
+    {
+      "term": "ASV",
+      "academia": 5253,
+      "zotero": 0,
+      "total": 5253
+    },
+    {
+      "term": "reactive aluminum",
+      "academia": 4656,
+      "zotero": 24,
+      "total": 4680
+    },
+    {
+      "term": "arid",
+      "academia": 3878,
+      "zotero": 18,
+      "total": 3896
+    },
+    {
+      "term": "MAGs",
+      "academia": 3677,
+      "zotero": 6,
+      "total": 3683
+    },
+    {
+      "term": "soil moisture",
+      "academia": 2501,
+      "zotero": 19,
+      "total": 2520
+    }
+  ]
+}

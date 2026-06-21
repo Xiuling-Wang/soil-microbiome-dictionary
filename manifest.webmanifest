@@ -1,0 +1,10 @@
+{
+  "name": "土壤微生物生态学词典",
+  "short_name": "微生物词典",
+  "description": "面向土壤微生物生态、eDNA/iDNA、扩增子和宏基因组分析的离线小百科。",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f4ed",
+  "theme_color": "#2f6f5e"
+}

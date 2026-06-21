@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>土壤微生物生态学词典</title>
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="topbar" aria-label="Dictionary controls">
+        <div>
+          <p class="eyebrow">Soil Microbial Ecology</p>
+          <h1>土壤微生物生态学词典</h1>
+        </div>
+        <div class="stats" aria-label="Corpus summary">
+          <span id="termCount">0 terms</span>
+          <span id="sourceCount">local corpus</span>
+        </div>
+      </section>
+
+      <section class="controls" aria-label="Search and filters">
+        <label class="search">
+          <span>Search</span>
+          <input id="searchInput" type="search" placeholder="输入 extracellular DNA、硝酸盐、dbRDA..." autocomplete="off" />
+        </label>
+        <div class="filter-row">
+          <button class="chip active" data-filter="all" type="button">全部</button>
+          <button class="chip" data-filter="important" type="button">重点词</button>
+          <button class="chip" data-filter="local" type="button">本地高频</button>
+        </div>
+        <div id="categoryFilters" class="filter-row compact" aria-label="Category filters"></div>
+      </section>
+
+      <section class="workspace">
+        <aside class="list-panel" aria-label="Term list">
+          <div id="termList" class="term-list"></div>
+        </aside>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

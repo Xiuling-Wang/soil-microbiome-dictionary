@@ -1,0 +1,374 @@
+term|zh|category|importance|aliases|related
+DNA|脱氧核糖核酸|Omics|5|Deoxyribonucleic Acid|eDNA;iDNA;DNA extraction
+Hellinger transformation|Hellinger 转换|Statistics|5|Hellinger transform|Bray-Curtis;dbRDA
+Wisconsin standardization|Wisconsin 标准化|Statistics|4|Wisconsin double standardization|community matrix;vegan
+centered log-ratio|中心化对数比转换|Statistics|4|CLR;clr transformation|compositional data;Aitchison distance
+compositional data|组成型数据|Statistics|5|composition data|relative abundance;CLR transformation
+Shannon index|Shannon 多样性指数|Statistics|4|Shannon diversity|alpha diversity;evenness
+Simpson index|Simpson 多样性指数|Statistics|4|Simpson diversity|alpha diversity;dominance
+Chao1 richness|Chao1 丰富度估计|Statistics|3|Chao1|alpha diversity;rare taxa
+observed richness|观测丰富度|Statistics|4|observed ASVs;observed species|ASV;alpha diversity
+Faith's PD|Faith 系统发育多样性|Statistics|3|Faith PD;phylogenetic diversity|phylogenetic tree;alpha diversity
+Pielou evenness|Pielou 均匀度|Statistics|3|Pielou's evenness|Shannon index;alpha diversity
+UniFrac|UniFrac 距离|Statistics|4|UniFrac distance|phylogenetic diversity;beta diversity
+weighted UniFrac|加权 UniFrac|Statistics|4|weighted UniFrac distance|UniFrac;relative abundance
+unweighted UniFrac|非加权 UniFrac|Statistics|4|unweighted UniFrac distance|UniFrac;presence absence
+Jaccard distance|Jaccard 距离|Statistics|3|Jaccard dissimilarity|presence absence;beta diversity
+Aitchison distance|Aitchison 距离|Statistics|4|Aitchison|CLR transformation;compositional data
+Euclidean distance|欧氏距离|Statistics|3|Euclidean|PCA;z-score
+NMDS|非度量多维尺度分析|Statistics|5|non-metric multidimensional scaling;metaMDS|ordination;Bray-Curtis
+PCoA|主坐标分析|Statistics|5|principal coordinates analysis|ordination;beta diversity
+PCA|主成分分析|Statistics|4|principal component analysis|environmental variables;z-score
+RDA|冗余分析|Statistics|4|redundancy analysis|ordination;environmental variables
+CCA|典范对应分析|Statistics|3|canonical correspondence analysis|ordination;species environment
+DCA|去趋势对应分析|Statistics|3|detrended correspondence analysis|gradient length;ordination
+envfit|环境因子拟合|Statistics|5|environmental fitting|ordination;vegan
+ANOSIM|相似性分析|Statistics|3|analysis of similarities|PERMANOVA;beta diversity
+MRPP|多响应置换程序|Statistics|3|multi-response permutation procedure|PERMANOVA;community difference
+Procrustes analysis|Procrustes 分析|Statistics|4|procrustes|ordination comparison;Mantel test
+variation partitioning|变异分解|Statistics|5|variance partitioning|dbRDA;hierarchical partitioning
+permutation test|置换检验|Statistics|5|permutation|p-value;PERMANOVA
+p-value|P 值|Statistics|5|P value;p value|statistical significance;permutation test
+adjusted p-value|校正后 P 值|Statistics|5|adjusted P value;padj|FDR;multiple testing
+FDR|错误发现率|Statistics|5|false discovery rate|multiple testing;q-value
+q-value|q 值|Statistics|4|q value|FDR;adjusted p-value
+multiple testing|多重检验|Statistics|5|multiple comparisons|FDR;adjusted p-value
+confidence interval|置信区间|Statistics|4|CI|effect size;uncertainty
+effect size|效应量|Statistics|5|effect magnitude|p-value;biological relevance
+R-squared|R 方|Statistics|4|R2;R²|model fit;dbRDA
+adjusted R-squared|校正 R 方|Statistics|5|adjusted R2;adjusted R²|dbRDA;model fit
+pseudo-F|伪 F 统计量|Statistics|4|pseudo F|PERMANOVA;adonis2
+dispersion|离散度|Statistics|4|within-group dispersion|PERMANOVA;beta dispersion
+beta dispersion|β 离散度|Statistics|5|betadisper|PERMANOVA;homogeneity of dispersion
+homogeneity of dispersion|离散度齐性|Statistics|5|homogeneous dispersion|PERMANOVA;betadisper
+Venn diagram|Venn 图|Statistics|2|Venn|shared ASVs;overlap
+UpSet plot|UpSet 图|Statistics|3|UpSetR|set intersection;shared genes
+heatmap|热图|Statistics|5|heat map|z-score;functional markers
+z-score|Z 分数|Statistics|5|standard score|heatmap;scaling
+log transform|对数转换|Statistics|4|log transformation|skewed data;normalization
+centered scaling|中心化缩放|Statistics|3|scale;standardization|z-score;PCA
+TMM normalization|TMM 标准化|Statistics|4|trimmed mean of M-values|edgeR;count data
+DESeq2|DESeq2 差异分析|Statistics|3|DESeq2 analysis|negative binomial model;differential abundance
+negative binomial model|负二项模型|Statistics|4|negative binomial GLM|count data;edgeR
+quasi-likelihood F test|准似然 F 检验|Statistics|4|QLF test|edgeR;differential abundance
+likelihood ratio test|似然比检验|Statistics|3|LRT|model comparison;differential abundance
+LEfSe|LEfSe 分析|Statistics|3|linear discriminant analysis effect size|biomarker;LDA
+LDA Effect Size|线性判别效应量|Statistics|3|LDA score;LEfSe|biomarker;effect size
+random forest|随机森林|Statistics|3|RF model|classification;feature importance
+cross-validation|交叉验证|Statistics|3|CV|model validation;random forest
+ROC curve|ROC 曲线|Statistics|2|receiver operating characteristic|classification;AUC
+AUC|曲线下面积|Statistics|2|area under curve|ROC curve;classification
+Spearman correlation|Spearman 相关|Statistics|4|Spearman's rho|rank correlation;co-occurrence network
+Pearson correlation|Pearson 相关|Statistics|3|Pearson r|linear correlation;environmental variables
+SparCC|SparCC 相关网络|Statistics|3|Sparse Correlations for Compositional data|compositional data;co-occurrence network
+SPIEC-EASI|SPIEC-EASI 网络|Statistics|3|SPIEC EASI|compositional data;co-occurrence network
+WGCNA|加权基因共表达网络分析|Statistics|3|weighted gene co-expression network analysis|module eigengene;network
+module eigengene|模块特征向量|Statistics|3|eigengene|WGCNA;module
+network modularity|网络模块度|Statistics|4|modularity|co-occurrence network;module
+betweenness centrality|介数中心性|Statistics|4|betweenness|network;keystone taxa
+degree centrality|度中心性|Statistics|4|degree|network;keystone taxa
+PageRank|PageRank 中心性|Statistics|2|page rank|network;node importance
+randomization|随机化|Statistics|3|randomisation|null model|permutation test
+bootstrap|自助法|Statistics|3|bootstrapping|uncertainty;confidence interval
+imputation|缺失值填补|Statistics|4|missing data imputation|missing values;metadata
+missing values|缺失值|Statistics|4|NA values|metadata;imputation
+collinearity|共线性|Statistics|5|multicollinearity|VIF;environmental variables
+model selection|模型选择|Statistics|4|variable selection|AIC;VIF
+AIC|赤池信息准则|Statistics|3|Akaike information criterion|model selection;model comparison
+BIC|贝叶斯信息准则|Statistics|3|Bayesian information criterion|model selection;model comparison
+random effects|随机效应|Statistics|3|random effect|mixed model;sampling design
+mixed model|混合效应模型|Statistics|3|linear mixed model;LMM|random effects;fixed effects
+DNA extraction|DNA 提取|Sequencing workflow|5|DNA isolation|eDNA;iDNA
+PCR amplification|PCR 扩增|Sequencing workflow|4|polymerase chain reaction|amplicon sequencing;primer bias
+primer bias|引物偏倚|Sequencing workflow|5|PCR bias|amplicon sequencing;16S rRNA gene
+sequencing depth|测序深度|Sequencing workflow|5|read depth|rarefaction;coverage
+read quality|读长质量|Sequencing workflow|4|quality score;Phred score|quality filtering;sequencing depth
+quality filtering|质量过滤|Sequencing workflow|4|read filtering|read quality;denoising
+denoising|序列去噪|Sequencing workflow|5|sequence denoising|DADA2;ASV
+chimera removal|嵌合体去除|Sequencing workflow|5|remove chimeras|DADA2;amplicon sequencing
+DADA2|DADA2 去噪流程|Sequencing workflow|5|Divisive Amplicon Denoising Algorithm|ASV;denoising
+QIIME 2|QIIME 2 微生物组流程|Sequencing workflow|4|QIIME2|amplicon sequencing;feature table
+mothur|mothur 分析流程|Sequencing workflow|3|mothur pipeline|OTU;amplicon sequencing
+SILVA database|SILVA 数据库|Databases|5|SILVA rRNA database|16S rRNA gene;taxonomic assignment
+Greengenes|Greengenes 数据库|Databases|2|GreenGenes|16S rRNA gene;taxonomic assignment
+GTDB|基因组分类数据库|Databases|5|Genome Taxonomy Database|GTDB-Tk;MAGs
+NCBI taxonomy|NCBI 分类库|Databases|3|NCBI Taxonomy|taxonomic assignment;database
+UNITE database|UNITE 真菌数据库|Databases|5|UNITE|ITS;Fungi
+taxonomic assignment|分类注释|Sequencing workflow|5|taxonomy assignment|SILVA database;UNITE database
+feature table|特征表|Sequencing workflow|5|ASV table;OTU table|ASV;count table
+count table|计数表|Sequencing workflow|5|abundance table|feature table;relative abundance
+relative abundance|相对丰度|Sequencing workflow|5|proportional abundance|compositional data;absolute abundance
+absolute abundance|绝对丰度|Sequencing workflow|4|absolute quantification|qPCR;relative abundance
+qPCR|定量 PCR|Sequencing workflow|4|quantitative PCR|absolute abundance;16S copy number
+ddPCR|数字滴度 PCR|Sequencing workflow|3|droplet digital PCR|absolute abundance;qPCR
+metatranscriptomics|宏转录组学|Omics|4|meta-transcriptomics|gene expression;metagenomics
+metaproteomics|宏蛋白组学|Omics|3|meta-proteomics|protein expression;metagenomics
+metabolomics|代谢组学|Omics|3|metabolome|metabolites;functional activity
+shotgun sequencing|鸟枪法测序|Sequencing workflow|5|shotgun metagenomics|metagenomics;MAGs
+library preparation|文库构建|Sequencing workflow|4|library prep|sequencing;DNA extraction
+paired-end reads|双端 reads|Sequencing workflow|4|paired end sequencing|assembly;read quality
+contig|重叠群|Sequencing workflow|5|contigs|assembly;N50
+assembly|组装|Sequencing workflow|5|metagenomic assembly|contig;MEGAHIT
+MEGAHIT|MEGAHIT 组装器|Sequencing workflow|4|MEGAHIT assembler|assembly;contig
+SPAdes|SPAdes 组装器|Sequencing workflow|3|metaSPAdes|assembly;contig
+N50|N50 指标|Sequencing workflow|4|contig N50|assembly;contig
+binning|基因组分箱|Sequencing workflow|5|metagenomic binning|MAGs;MetaBAT
+MetaBAT|MetaBAT 分箱工具|Sequencing workflow|4|MetaBAT2|binning;MAGs
+MaxBin|MaxBin 分箱工具|Sequencing workflow|3|MaxBin2|binning;MAGs
+CONCOCT|CONCOCT 分箱工具|Sequencing workflow|3|CONCOCT binning|binning;MAGs
+CheckM|CheckM 质量评估|Sequencing workflow|4|CheckM lineage workflow|MAG completeness;MAG contamination
+MAG completeness|MAG 完整度|Sequencing workflow|5|genome completeness|CheckM;MAGs
+MAG contamination|MAG 污染度|Sequencing workflow|5|genome contamination|CheckM;MAGs
+GTDB-Tk|GTDB-Tk 分类工具|Sequencing workflow|4|GTDB toolkit|GTDB;MAGs
+Prodigal|Prodigal 基因预测|Sequencing workflow|3|gene prediction|open reading frame;gene catalog
+open reading frame|开放阅读框|Sequencing workflow|4|ORF|gene prediction;Prodigal
+gene catalog|基因目录|Omics|5|gene catalogue|metagenomics;non-redundant gene catalog
+non-redundant gene catalog|非冗余基因目录|Omics|5|NR gene catalog|gene catalog;functional potential
+TPM|每百万转录本标准化值|Sequencing workflow|4|transcripts per million|gene abundance;normalization
+RPKM|每千碱基每百万 reads|Sequencing workflow|3|reads per kilobase per million|gene abundance;normalization
+coverage|覆盖度|Sequencing workflow|5|read coverage|assembly;MAG abundance
+sequencing batch|测序批次|Sequencing workflow|4|batch effect|library preparation;metadata
+contamination|污染|Sequencing workflow|5|sample contamination|blank control;negative control
+blank control|空白对照|Sequencing workflow|5|extraction blank|contamination;DNA extraction
+negative control|阴性对照|Sequencing workflow|5|no-template control|contamination;PCR amplification
+mock community|模拟群落|Sequencing workflow|4|mock sample|sequencing bias;taxonomic assignment
+rare biosphere|稀有生物圈|Ecology|4|rare taxa|low abundance;microbial community
+strain-level variation|菌株水平变异|Omics|3|strain variation|MAGs;population genomics
+nitrogen fixation|固氮作用|Biogeochemical functions|5|N fixation|nifH;nitrogen cycling
+nifH|nifH 固氮基因|Functional genes|5|nitrogenase reductase|nitrogen fixation;diazotroph
+nitrification|硝化作用|Biogeochemical functions|5|nitrifying process|ammonia oxidation;nitrite oxidation
+ammonia oxidation|氨氧化|Biogeochemical functions|5|aerobic ammonia oxidation|amoA;Nitrososphaeria
+amoA|amoA 氨单加氧酶基因|Functional genes|5|ammonia monooxygenase subunit A|ammonia oxidation;nitrification
+nitrite oxidation|亚硝酸盐氧化|Biogeochemical functions|4|nitrite oxidization|nxr;Nitrospirae
+nxr|亚硝酸盐氧化还原酶基因|Functional genes|4|nitrite oxidoreductase|nitrite oxidation;Nitrospirae
+denitrification|反硝化作用|Biogeochemical functions|5|denitrifying process|nirK;nirS;nosZ
+narG|膜结合硝酸盐还原酶基因|Functional genes|4|nitrate reductase alpha subunit|denitrification;nitrate
+napA|周质硝酸盐还原酶基因|Functional genes|4|periplasmic nitrate reductase|denitrification;nitrate
+nirK|含铜亚硝酸盐还原酶基因|Functional genes|5|copper nitrite reductase|denitrification;nirS
+nirS|细胞色素 cd1 亚硝酸盐还原酶基因|Functional genes|5|cytochrome cd1 nitrite reductase|denitrification;nirK
+norB|一氧化氮还原酶基因|Functional genes|4|nitric oxide reductase|denitrification;nosZ
+nosZ|氧化亚氮还原酶基因|Functional genes|5|nitrous oxide reductase|denitrification;N2O
+DNRA|异化硝酸盐还原为铵|Biogeochemical functions|4|dissimilatory nitrate reduction to ammonium|nrfA;nitrate
+nrfA|细胞色素 c 亚硝酸盐还原酶基因|Functional genes|4|cytochrome c nitrite reductase|DNRA;nitrogen cycling
+anammox|厌氧氨氧化|Biogeochemical functions|3|anaerobic ammonium oxidation|hzsA;nitrogen cycling
+hzsA|肼合成酶基因|Functional genes|3|hydrazine synthase|anammox;nitrogen cycling
+mineralization|矿化作用|Biogeochemical functions|4|organic matter mineralization|soil organic matter;nutrient cycling
+urease|脲酶|Functional genes|4|urea amidohydrolase|urea hydrolysis;ammonium
+urea hydrolysis|尿素水解|Biogeochemical functions|3|ureolysis|urease;ammonium
+assimilatory nitrate reduction|同化硝酸盐还原|Biogeochemical functions|3|nitrate assimilation|nitrate;nitrogen cycling
+dissimilatory nitrate reduction|异化硝酸盐还原|Biogeochemical functions|4|dissimilatory nitrate reduction|DNRA;denitrification
+sulfur oxidation|硫氧化|Biogeochemical functions|4|S oxidation|sox genes;sulfur cycling
+sox genes|Sox 硫氧化基因|Functional genes|4|Sox pathway|sulfur oxidation;sulfur cycling
+sulfate reduction|硫酸盐还原|Biogeochemical functions|4|dissimilatory sulfate reduction|dsrAB;sulfur cycling
+dsrAB|异化亚硫酸盐还原酶基因|Functional genes|4|dissimilatory sulfite reductase|sulfate reduction;sulfur cycling
+sulfide oxidation|硫化物氧化|Biogeochemical functions|3|sulfide oxidization|sulfur oxidation;sulfur cycling
+thiosulfate oxidation|硫代硫酸盐氧化|Biogeochemical functions|3|thiosulfate oxidization|sox genes;sulfur oxidation
+carbon fixation|碳固定|Biogeochemical functions|4|CO2 fixation|RuBisCO;Calvin cycle
+Calvin cycle|卡尔文循环|Biogeochemical functions|4|Calvin-Benson-Bassham cycle|carbon fixation;RuBisCO
+RuBisCO|核酮糖二磷酸羧化酶|Functional genes|4|ribulose bisphosphate carboxylase|Calvin cycle;carbon fixation
+Wood-Ljungdahl pathway|Wood-Ljungdahl 途径|Biogeochemical functions|3|reductive acetyl-CoA pathway|carbon fixation;anaerobic metabolism
+reductive TCA cycle|还原 TCA 循环|Biogeochemical functions|3|rTCA cycle|carbon fixation;chemolithotrophy
+pmoA|颗粒型甲烷单加氧酶基因|Functional genes|4|particulate methane monooxygenase|methanotroph;methane oxidation
+mmoX|可溶性甲烷单加氧酶基因|Functional genes|3|soluble methane monooxygenase|methanotroph;methane oxidation
+methanogenesis|产甲烷作用|Biogeochemical functions|4|methane production|mcrA;Archaea
+mcrA|甲基辅酶 M 还原酶基因|Functional genes|4|methyl-coenzyme M reductase|methanogenesis;Archaea
+hydrogen oxidation|氢氧化|Biogeochemical functions|3|H2 oxidation|hydrogenase;chemolithotrophy
+hydrogenase|氢化酶|Functional genes|3|H2ase|hydrogen oxidation;energy metabolism
+CO oxidation|一氧化碳氧化|Biogeochemical functions|3|carbon monoxide oxidation|carbon monoxide dehydrogenase;trace-gas oxidation
+carbon monoxide dehydrogenase|一氧化碳脱氢酶|Functional genes|3|CODH;coxL|CO oxidation;trace-gas oxidation
+cellulase|纤维素酶|Functional genes|4|cellulose-degrading enzyme|CAZy;carbon acquisition
+xylanase|木聚糖酶|Functional genes|3|xylan-degrading enzyme|CAZy;plant residue
+lignin degradation|木质素降解|Biogeochemical functions|3|lignin decomposition|laccase;peroxidase
+laccase|漆酶|Functional genes|3|multicopper oxidase|lignin degradation;oxidative enzymes
+peroxidase|过氧化物酶|Functional genes|3|peroxidases|lignin degradation;oxidative stress
+chitinase|几丁质酶|Functional genes|3|chitin-degrading enzyme|Fungi;carbon acquisition
+beta-glucosidase|β-葡萄糖苷酶|Functional genes|4|β-glucosidase;bglX|cellulose degradation;CAZy
+phosphatase|磷酸酶|Functional genes|4|phosphomonoesterase|phosphorus cycling;phoD
+alkaline phosphatase|碱性磷酸酶|Functional genes|4|alkaline phosphomonoesterase|phoD;phosphorus cycling
+phoD|phoD 碱性磷酸酶基因|Functional genes|4|phoD gene|alkaline phosphatase;phosphorus cycling
+phytase|植酸酶|Functional genes|3|phytate-degrading enzyme|phosphorus cycling;organic phosphorus
+phosphorus cycling|磷循环|Biogeochemical functions|4|P cycling|phosphatase;available phosphorus
+polyphosphate|多聚磷酸盐|Biogeochemical functions|3|poly-P|phosphorus storage;phosphorus cycling
+iron reduction|铁还原|Biogeochemical functions|4|Fe reduction|Fe(III) reduction;iron cycling
+Fe(III) reduction|三价铁还原|Biogeochemical functions|4|ferric iron reduction|iron reduction;multi-heme cytochrome
+iron oxidation|铁氧化|Biogeochemical functions|4|Fe oxidation|iron cycling;chemolithotrophy
+multi-heme cytochrome|多血红素细胞色素|Functional genes|4|multiheme cytochrome|extracellular electron transfer;Fe(III) reduction
+extracellular electron transfer|胞外电子传递|Biogeochemical functions|4|EET|multi-heme cytochrome;mineral respiration
+manganese oxidation|锰氧化|Biogeochemical functions|4|Mn oxidation|reactive manganese;redox
+oxidative stress|氧化胁迫|Biogeochemical functions|4|oxidative damage|catalase;superoxide dismutase
+catalase|过氧化氢酶|Functional genes|3|katG;katE|oxidative stress;stress tolerance
+superoxide dismutase|超氧化物歧化酶|Functional genes|3|SOD|oxidative stress;stress tolerance
+compatible solute|相容性溶质|Biogeochemical functions|4|osmolyte|osmotic stress;ectoine
+trehalose|海藻糖|Biogeochemical functions|3|trehalose biosynthesis|desiccation tolerance;osmotic stress
+ectoine|四氢嘧啶|Biogeochemical functions|3|ectoine biosynthesis|osmotic stress;compatible solute
+biofilm|生物膜|Ecology|4|microbial biofilm|extracellular polymeric substances;stress tolerance
+extracellular polymeric substances|胞外聚合物|Ecology|4|EPS|biofilm;DNA preservation
+dormancy|休眠|Ecology|4|microbial dormancy|stress tolerance;rare biosphere
+sporulation|产孢|Ecology|3|spore formation|dormancy;Firmicutes
+chemotaxis|趋化性|Ecology|3|chemotactic response|flagella;motility
+flagella|鞭毛|Ecology|3|flagellum|motility;chemotaxis
+membrane transporters|膜转运蛋白|Functional genes|4|transporters|ABC transporter;stress tolerance
+ABC transporter|ABC 转运蛋白|Functional genes|4|ATP-binding cassette transporter|membrane transporters;nutrient uptake
+osmoprotectant transporter|渗透保护物转运蛋白|Functional genes|3|osmolyte transporter|osmotic stress;compatible solute
+CRISPR-Cas|CRISPR-Cas 系统|Functional genes|3|CRISPR|viral defense;mobile genetic elements
+horizontal gene transfer|水平基因转移|Ecology|4|HGT|plasmid;mobile genetic elements
+mobile genetic elements|可移动遗传元件|Functional genes|4|MGE|plasmid;transposase
+plasmid|质粒|Functional genes|3|plasmids|horizontal gene transfer;mobile genetic elements
+transposase|转座酶|Functional genes|3|transposase gene|mobile genetic elements;horizontal gene transfer
+antibiotic resistance genes|抗生素抗性基因|Functional genes|3|ARGs|mobile genetic elements;soil resistome
+virulence factor|毒力因子|Functional genes|2|virulence genes|pathogen;functional annotation
+pH|pH 值|Soil chemistry|5|soil pH|Acidobacteria;soil chemistry
+total organic carbon|总有机碳|Soil chemistry|5|TOC|soil organic matter;carbon cycling
+dissolved organic carbon|溶解性有机碳|Soil chemistry|4|DOC|soil organic matter;microbial substrate
+microbial biomass carbon|微生物量碳|Soil chemistry|4|MBC|microbial biomass;soil organic matter
+total nitrogen|全氮|Soil chemistry|5|TN|nitrogen cycling;C:N ratio
+dissolved organic nitrogen|溶解性有机氮|Soil chemistry|3|DON|nitrogen cycling;soil organic matter
+C:N ratio|碳氮比|Soil chemistry|5|C/N ratio;CN ratio|soil organic matter;nitrogen cycling
+available phosphorus|有效磷|Soil chemistry|4|available P;AP|phosphorus cycling;phosphatase
+total phosphorus|全磷|Soil chemistry|3|TP|phosphorus cycling;available phosphorus
+potassium|钾|Soil chemistry|3|K|soil nutrients;cation
+sulfate|硫酸盐|Soil chemistry|4|SO4|sulfur cycling;sulfate reduction
+chloride|氯离子|Soil chemistry|3|Cl|soil salinity;electrical conductivity
+sodium|钠|Soil chemistry|3|Na|soil salinity;electrical conductivity
+calcium|钙|Soil chemistry|3|Ca|cation;carbonate
+magnesium|镁|Soil chemistry|3|Mg|cation;soil chemistry
+carbonate|碳酸盐|Soil chemistry|3|CO3|pH;calcium
+soil salinity|土壤盐分|Soil chemistry|5|salinity|electrical conductivity;osmotic stress
+bulk density|容重|Soil physics|4|soil bulk density|porosity;soil depth
+soil texture|土壤质地|Soil physics|5|texture|sand;silt;clay
+sand|砂粒|Soil physics|3|sand fraction|soil texture;water holding capacity
+silt|粉粒|Soil physics|3|silt fraction|soil texture;water holding capacity
+clay|黏粒|Soil physics|4|clay fraction|soil texture;clay minerals
+water holding capacity|持水量|Soil physics|4|WHC|soil moisture;soil texture
+field capacity|田间持水量|Soil physics|3|field water capacity|soil moisture;water holding capacity
+wilting point|萎蔫点|Soil physics|2|permanent wilting point|soil moisture;plant water
+oxygen availability|氧可利用性|Soil environment|4|oxygen limitation|redox potential;soil moisture
+redox potential|氧化还原电位|Soil chemistry|5|Eh|iron reduction;manganese oxidation
+Eh|Eh 氧化还原电位|Soil chemistry|4|redox potential|oxygen availability;redox
+dissolved oxygen|溶解氧|Soil chemistry|3|DO|redox potential;oxygen availability
+soil temperature|土壤温度|Soil environment|4|temperature|microbial activity;climate gradient
+mean annual temperature|年均温|Soil environment|4|MAT|climate gradient;soil temperature
+mean annual precipitation|年降水量|Soil environment|4|MAP|climate gradient;soil moisture
+evapotranspiration|蒸散|Soil environment|3|ET|potential evapotranspiration;aridity index
+water table|地下水位|Soil environment|3|groundwater table|soil moisture;redox potential
+capillary rise|毛管上升|Soil physics|2|capillary water|soil moisture;salinity
+infiltration|入渗|Soil physics|3|water infiltration|runoff;soil texture
+runoff|径流|Soil environment|3|surface runoff|erosion;infiltration
+erosion|侵蚀|Soil environment|3|soil erosion|runoff;vegetation cover
+aeolian dust|风成尘|Soil environment|3|dust deposition|desert soil;nutrient input
+parent material|母质|Soil mineralogy|5|soil parent material|pedogenesis;bedrock
+bedrock|基岩|Soil mineralogy|3|rock substrate|regolith;parent material
+basalt|玄武岩|Soil mineralogy|3|basaltic rock|parent material;weathering
+granite|花岗岩|Soil mineralogy|3|granitic rock|parent material;weathering
+volcanic ash|火山灰|Soil mineralogy|3|tephra|allophane;parent material
+allophane|水铝英石|Soil mineralogy|4|allophanic mineral|reactive aluminum;volcanic ash
+ferrihydrite|水铁矿|Soil mineralogy|4|ferrihydrite mineral|iron oxides;DNA preservation
+goethite|针铁矿|Soil mineralogy|3|goethite mineral|iron oxides;pedogenesis
+hematite|赤铁矿|Soil mineralogy|3|hematite mineral|iron oxides;redox
+aluminum oxides|铝氧化物|Soil mineralogy|5|Al oxides|reactive aluminum;mineral-associated organic matter
+manganese oxides|锰氧化物|Soil mineralogy|5|Mn oxides|reactive manganese;redox
+mineral-associated organic matter|矿物结合有机质|Soil chemistry|5|MAOM|soil organic matter;clay minerals
+particulate organic matter|颗粒有机质|Soil chemistry|4|POM|soil organic matter;plant residue
+aggregate stability|团聚体稳定性|Soil physics|4|soil aggregate stability|biocrust;soil organic matter
+microaggregate|微团聚体|Soil physics|3|micro-aggregate|aggregate stability;mineral-associated organic matter
+macroaggregate|大团聚体|Soil physics|3|macro-aggregate|aggregate stability;particulate organic matter
+soil profile|土壤剖面|Soil environment|5|profile|soil depth;horizon
+horizon|土壤发生层|Soil environment|4|soil horizon|soil profile;pedogenesis
+A horizon|A 层|Soil environment|3|topsoil horizon|surface soil;soil profile
+B horizon|B 层|Soil environment|3|subsoil horizon|subsurface soil;pedogenesis
+C horizon|C 层|Soil environment|3|parent material horizon|parent material;regolith
+rhizoplane|根表|Soil environment|3|root surface|rhizosphere;root exudates
+bulk soil|非根际土|Soil environment|4|bulked soil|rhizosphere;root exudates
+root exudates|根系分泌物|Soil environment|5|root exudation|rhizosphere;carbon acquisition
+litter decomposition|凋落物分解|Biogeochemical functions|4|plant litter decomposition|soil organic matter;CAZy
+plant residue|植物残体|Soil chemistry|3|crop residue;litter|soil organic matter;litter decomposition
+pedogenic oxide|成土氧化物|Soil mineralogy|4|pedogenic oxides|reactive aluminum;reactive manganese
+weathering front|风化前缘|Soil mineralogy|3|weathering interface|regolith;silicate weathering
+chronosequence|时间序列样带|Study system|3|soil chronosequence|pedogenesis;transect
+transect|样带|Study system|5|climate transect|climate gradient;sampling design
+elevation gradient|海拔梯度|Study system|3|altitudinal gradient|climate gradient;soil temperature
+vegetation cover|植被覆盖|Study system|4|plant cover|erosion;rhizosphere
+land use|土地利用|Study system|3|land-use type|soil management;microbial community
+desert pavement|荒漠砾幕|Study system|2|desert varnish|desert soil;aeolian dust
+saline fertile island|盐生植物肥岛|Study system|3|fertile island|halophyte;soil salinity
+Firmicutes|厚壁菌门|Taxa|4|Bacillota|sporulation;Bacteria
+Bacillota|芽单胞菌门/厚壁菌门新名|Taxa|3|Firmicutes|sporulation;Bacteria
+Bacteroidetes|拟杆菌门|Taxa|4|Bacteroidota|copiotroph;Bacteria
+Bacteroidota|拟杆菌门新名|Taxa|3|Bacteroidetes|Bacteria;taxonomic composition
+Verrucomicrobia|疣微菌门|Taxa|3|Verrucomicrobiota|soil bacteria;oligotroph
+Planctomycetes|浮霉菌门|Taxa|3|Planctomycetota|soil bacteria;anammox
+Gemmatimonadetes|芽单胞菌门|Taxa|3|Gemmatimonadota|arid soil;Bacteria
+Deinococcus-Thermus|异常球菌-栖热菌门|Taxa|3|Deinococcota|desiccation tolerance;stress tolerance
+Cyanobacteria|蓝细菌门|Taxa|4|cyanobacteria|biocrust;carbon fixation
+Nitrospirae|硝化螺旋菌门|Taxa|4|Nitrospirota|nitrite oxidation;nxr
+Myxococcota|黏细菌门|Taxa|3|Myxobacteria|predatory bacteria;soil bacteria
+Patescibacteria|Patescibacteria 候选门|Taxa|3|CPR bacteria|small genomes;Bacteria
+Rokubacteria|Rokubacteria 候选门|Taxa|2|Rokubacteriales|soil bacteria;metagenomics
+Euryarchaeota|广古菌门|Taxa|3|Euryarchaea|methanogenesis;Archaea
+Ascomycota|子囊菌门|Taxa|5|ascomycetes|Fungi;ITS
+Basidiomycota|担子菌门|Taxa|4|basidiomycetes|Fungi;lignin degradation
+Glomeromycota|球囊菌门|Taxa|4|arbuscular mycorrhizal fungi|Fungi;rhizosphere
+Mortierellomycota|被孢霉门|Taxa|3|Mortierella|Fungi;soil fungi
+Rozellomycota|罗兹菌门|Taxa|2|Rozellida|Fungi;ITS
+Zygomycota|接合菌门|Taxa|2|zygomycetes|Fungi;old taxonomy
+Acidimicrobiia|酸微菌纲|Taxa|3|Acidimicrobiales|Actinobacteria;soil bacteria
+Alphaproteobacteria|α-变形菌纲|Taxa|4|Alpha Proteobacteria|Proteobacteria;rhizosphere
+Betaproteobacteria|β-变形菌纲|Taxa|3|Beta Proteobacteria|Proteobacteria;old taxonomy
+Gammaproteobacteria|γ-变形菌纲|Taxa|4|Gamma Proteobacteria|Proteobacteria;copiotroph
+Deltaproteobacteria|δ-变形菌纲|Taxa|3|Delta Proteobacteria|sulfur cycling;old taxonomy
+Bacilli|芽孢杆菌纲|Taxa|3|Bacillus class|Firmicutes;sporulation
+Clostridia|梭菌纲|Taxa|3|Clostridiales|Firmicutes;anaerobic metabolism
+Thermoleophilia|嗜热油菌纲|Taxa|3|Thermoleophilia class|Actinobacteria;arid soil
+Anaerolineae|厌氧绳菌纲|Taxa|3|Anaerolineales|Chloroflexi;subsurface soil
+Ktedonobacteria|Ktedonobacteria 纲|Taxa|2|Ktedonobacterales|Chloroflexi;soil bacteria
+Acidobacteriae|酸杆菌纲|Taxa|3|Acidobacteria class|Acidobacteria;pH
+Blastocatellia|Blastocatellia 纲|Taxa|3|Blastocatellales|Acidobacteria;arid soil
+Gemmatimonadaceae|芽单胞菌科|Taxa|2|Gemmatimonadaceae family|Gemmatimonadetes;arid soil
+Nitrososphaeraceae|亚硝化球菌科|Taxa|4|Nitrososphaera family|Nitrososphaeria;ammonia oxidation
+Nitrosopumilales|亚硝化海绵菌目|Taxa|3|Nitrosopumilus order|Archaea;ammonia oxidation
+Methanobacteria|甲烷杆菌纲|Taxa|3|Methanobacteriales|methanogenesis;Archaea
+Methanomicrobia|甲烷微菌纲|Taxa|3|Methanomicrobiales|methanogenesis;Archaea
+ammonia-oxidizing archaea|氨氧化古菌|Microbial guilds|5|AOA|amoA;Nitrososphaeria
+ammonia-oxidizing bacteria|氨氧化细菌|Microbial guilds|4|AOB|amoA;nitrification
+arbuscular mycorrhizal fungi|丛枝菌根真菌|Microbial guilds|4|AMF|Glomeromycota;rhizosphere
+ectomycorrhizal fungi|外生菌根真菌|Microbial guilds|3|ECM fungi|Basidiomycota;rhizosphere
+saprotroph|腐生营养型|Microbial guilds|4|saprotrophic fungi|Fungi;litter decomposition
+pathotroph|病原营养型|Microbial guilds|3|pathotrophic fungi|Fungi;FUNGuild
+symbiotroph|共生营养型|Microbial guilds|3|symbiotrophic fungi|Fungi;mycorrhiza
+oligotroph|寡营养型微生物|Microbial guilds|4|oligotrophic taxa|Acidobacteria;subsurface soil
+copiotroph|富营养型微生物|Microbial guilds|4|copiotrophic taxa|Proteobacteria;rhizosphere
+halophile|嗜盐微生物|Microbial guilds|3|halophilic taxa|soil salinity;osmotic stress
+acidophile|嗜酸微生物|Microbial guilds|3|acidophilic taxa|pH;Acidobacteria
+alkaliphile|嗜碱微生物|Microbial guilds|2|alkaliphilic taxa|pH;carbonate
+thermophile|嗜热微生物|Microbial guilds|2|thermophilic taxa|soil temperature;extreme environment
+psychrophile|嗜冷微生物|Microbial guilds|2|psychrophilic taxa|cold soil;soil temperature
+diazotroph|固氮微生物|Microbial guilds|4|nitrogen fixer|nifH;nitrogen fixation
+sulfate-reducing bacteria|硫酸盐还原菌|Microbial guilds|4|SRB|sulfate reduction;dsrAB
+iron-reducing bacteria|铁还原菌|Microbial guilds|4|Fe-reducing bacteria|Fe(III) reduction;multi-heme cytochrome
+nitrifier|硝化微生物|Microbial guilds|4|nitrifying microbes|nitrification;amoA
+denitrifier|反硝化微生物|Microbial guilds|4|denitrifying microbes|denitrification;nirK
+decomposer|分解者|Microbial guilds|4|decomposing microbes|litter decomposition;CAZy
+plant growth-promoting rhizobacteria|植物促生根际细菌|Microbial guilds|3|PGPR|rhizosphere;root exudates
+endophyte|内生微生物|Microbial guilds|3|endophytic microbe|plant microbiome;rhizosphere
+epiphyte|表生微生物|Microbial guilds|2|epiphytic microbe|plant surface;microbiome
+lichen|地衣|Microbial guilds|3|lichens|biocrust;Fungi
+cyanobacterial crust|蓝细菌结皮|Microbial guilds|3|cyanobacterial biocrust|biocrust;Cyanobacteria
+fungal guild|真菌功能类群|Microbial guilds|4|FUNGuild|saprotroph;pathotroph
+trophic mode|营养型|Microbial guilds|3|trophic guild|fungal guild;Fungi
+Chilean Coastal Range|智利海岸山脉|Study system|4|Coastal Cordillera|Chile;climate gradient
+Nullarbor|Nullarbor 样点|Study system|4|NB;NA site|Chile;site code
+Mediterranean climate|地中海气候|Study system|3|Mediterranean-type climate|Chile;climate gradient
+temperate rainforest|温带雨林|Study system|3|Valdivian rainforest|humid;Chile
+shrubland|灌丛|Study system|3|shrubland vegetation|arid;vegetation cover
+grassland|草地|Study system|3|grassland soil|microbial community;soil organic matter
+Ferula|阿魏属|Study system|4|Ferula sinkiangensis|rhizosphere;Xinjiang
+Xinjiang|新疆|Study system|4|Xinjiang arid region|Ferula;arid
+arid steppe|干旱草原|Study system|3|arid grassland|arid;grassland
+rhizosphere soil|根际土|Study system|4|rhizospheric soil|rhizosphere;bulk soil
+paleosol|古土壤|Study system|3|buried soil|soil profile;subsurface soil
+lacustrine sediment|湖泊沉积物|Study system|3|lake sediment|environmental DNA;sediment
+subsurface biosphere|地下生物圈|Study system|3|deep biosphere|subsurface soil;microbial community
+lithic microhabitat|岩石微生境|Study system|3|lithic habitat|Atacama Desert;microbial hotspot
+microbial hotspot|微生物热点|Ecology|3|hotspot|resource patch;microbial community
+bioweathering|生物风化|Biogeochemical functions|4|biological weathering|silicate weathering;microbes
+desert soil|荒漠土壤|Study system|4|desert soils|arid;hyperarid

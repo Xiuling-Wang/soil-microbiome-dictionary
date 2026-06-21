@@ -1,0 +1,159 @@
+# 土壤微生物生态学词典
+
+这是一个面向土壤微生物生态、环境梯度、eDNA/iDNA、扩增子和宏基因组分析的本地网页词典。词条解释是人工整理的，来源频次由脚本从本地 `/Users/xwang/Academia` 和 `/Users/xwang/Zotero/storage` 扫描得到。默认聚焦文稿、说明文件和脚本，并跳过大型数据/分析输出目录。
+
+## 使用方式
+
+### 公网分享版
+
+第一版公网入口使用公开 GitHub 仓库 + GitHub Pages。发布后分享地址形如：
+
+```text
+https://<你的用户名>.github.io/soil-microbiome-dictionary/
+```
+
+GitHub Pages 的源文件是：
+
+```text
+docs/index.html
+```
+
+### 离线兜底版
+
+面向中国大陆用户时，不要把 GitHub Pages 当成唯一入口。如果朋友打不开公网地址，可以直接发送这个文件：
+
+```text
+dist/index.html
+```
+
+这个文件把 CSS、JavaScript 和全部词条数据都嵌在一个 HTML 里，手机浏览器、文件 App、电脑浏览器或 WKWebView App 都可以打开。
+
+### 本地开发版
+
+开发版需要启动本地服务：
+
+```bash
+python3 scripts/build_terms.py
+python3 -m http.server 8000
+```
+
+然后打开：
+
+```text
+http://127.0.0.1:8000
+```
+
+同一 Wi-Fi 下，手机可以访问电脑局域网地址，例如：
+
+```text
+http://192.168.0.120:8000
+```
+
+生成公开和离线单文件版：
+
+```bash
+python3 scripts/build_terms.py
+python3 scripts/build_standalone.py
+```
+
+输出：
+
+```text
+dist/index.html
+docs/index.html
+docs/.nojekyll
+```
+
+## 功能
+
+- 按英文、中文、解释和缩写拆解搜索词条。
+- 按分类、重点词、本地高频词筛选。
+- 点击词条时自动用浏览器语音接口朗读英文术语。
+- 展开词条时保持短卡片风格：全称/缩写拆解、一句话先懂、发音/Wikipedia/百度/Bilibili。
+- 外部链接不影响词典本体离线使用。
+- 支持浏览器缓存。第一次用本地服务打开后，核心页面和词条数据会被缓存，适合电脑和手机离线/弱网使用。
+
+## GitHub Pages 发布
+
+仓库建议名：
+
+```text
+soil-microbiome-dictionary
+```
+
+发布步骤：
+
+```bash
+python3 scripts/build_terms.py
+python3 scripts/build_standalone.py
+git add .
+git commit -m "Prepare dictionary for GitHub Pages"
+git push -u origin main
+```
+
+然后在 GitHub 仓库 `Settings -> Pages` 里选择：
+
+```text
+Branch: main
+Folder: /docs
+```
+
+如果命令行已经配置好 GitHub CLI，也可以用 API 自动打开 Pages。
+
+## 国内和离线使用建议
+
+GitHub Pages 在中国大陆可能慢或不稳定，因此这个项目保留两个入口：
+
+- 公网入口：GitHub Pages，方便发链接。
+- 离线入口：`dist/index.html`，公网打不开时直接把这个文件发给朋友。
+
+词典本体不依赖 Wikipedia、YouTube、Google Fonts 或外部 CDN。Wikipedia、百度、Bilibili 只是外部参考入口；无 VPN 环境下优先使用百度或 Bilibili 链接。
+
+## 重新生成数据
+
+默认读取：
+
+- `/Users/xwang/Academia`
+- `/Users/xwang/Zotero/storage`
+
+可指定其他路径：
+
+```bash
+python3 scripts/build_terms.py \
+  --academia-root /path/to/Academia \
+  --zotero-root /path/to/Zotero/storage
+```
+
+如需把表格文件也纳入扫描：
+
+```bash
+python3 scripts/build_terms.py --include-tables
+```
+
+输出文件：
+
+- `data/terms.json`
+- `data/source_summary.json`
+- `dist/index.html`：单文件离线版
+- `docs/index.html`：GitHub Pages 发布版
+- `docs/.nojekyll`：禁用 Jekyll 处理
+
+扩展词表：
+
+- `data/extra_terms.psv`
+
+新增词条优先写入 `data/extra_terms.psv`，再运行 `python3 scripts/build_terms.py`。
+
+## 维护原则
+
+- 不改原始数据，也不写入 Academia 或 Zotero。
+- 少数核心词条放进 `scripts/build_terms.py` 的 `CATALOG`，普通扩展词条放进 `data/extra_terms.psv`，再重新运行脚本生成 JSON。
+- 宏基因组词条默认使用 “functional potential / encoded capacity” 口径，避免把 DNA 证据写成活性、速率或通量。
+
+## App 打包
+
+参考目录：
+
+- `AppBundle/`
+
+它复用了 AI 词典项目的结构：`SwiftUI + WKWebView + index.html`。打包时把 `dist/index.html` 拖进 Xcode 工程即可。
