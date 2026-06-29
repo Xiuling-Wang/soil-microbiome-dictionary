@@ -4,7 +4,7 @@
   "academiaFilesScanned": 427,
   "zoteroPdfNamesScanned": 714,
   "zoteroLocalApiUsed": true,
-  "termCount": 528,
+  "termCount": 821,
   "topLocalTerms": [
     {
       "term": "sodium",
@@ -91,10 +91,28 @@
       "total": 21814
     },
     {
+      "term": "extracellular vesicle",
+      "academia": 21126,
+      "zotero": 64,
+      "total": 21190
+    },
+    {
       "term": "available phosphorus",
       "academia": 20195,
       "zotero": 101,
       "total": 20296
+    },
+    {
+      "term": "transmission electron microscopy",
+      "academia": 17410,
+      "zotero": 49,
+      "total": 17459
+    },
+    {
+      "term": "glycoside hydrolase",
+      "academia": 14143,
+      "zotero": 67,
+      "total": 14210
     },
     {
       "term": "total phosphorus",
@@ -115,46 +133,28 @@
       "total": 10760
     },
     {
+      "term": "base saturation",
+      "academia": 9658,
+      "zotero": 22,
+      "total": 9680
+    },
+    {
       "term": "intracellular DNA",
       "academia": 8417,
       "zotero": 4,
       "total": 8421
     },
     {
+      "term": "microautoradiography",
+      "academia": 8271,
+      "zotero": 33,
+      "total": 8304
+    },
+    {
       "term": "environmental DNA",
       "academia": 7783,
       "zotero": 4,
       "total": 7787
-    },
-    {
-      "term": "reactive oxygen species",
-      "academia": 7316,
-      "zotero": 30,
-      "total": 7346
-    },
-    {
-      "term": "reactive aluminum",
-      "academia": 6898,
-      "zotero": 31,
-      "total": 6929
-    },
-    {
-      "term": "arid",
-      "academia": 6060,
-      "zotero": 25,
-      "total": 6085
-    },
-    {
-      "term": "ASV",
-      "academia": 6046,
-      "zotero": 0,
-      "total": 6046
-    },
-    {
-      "term": "MAGs",
-      "academia": 4216,
-      "zotero": 5,
-      "total": 4221
     }
   ]
 }

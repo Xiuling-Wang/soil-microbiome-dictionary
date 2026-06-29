@@ -220,6 +220,111 @@ ABBREVIATIONS = {
             ("C", "Culturable", "可培养"),
         ],
     },
+    "ATP": {
+        "fullName": "Adenosine Triphosphate",
+        "zhFullName": "三磷酸腺苷",
+        "parts": [("A", "Adenosine", "腺苷"), ("T", "Tri-", "三个"), ("P", "Phosphate", "磷酸基")],
+    },
+    "ADP": {
+        "fullName": "Adenosine Diphosphate",
+        "zhFullName": "二磷酸腺苷",
+        "parts": [("A", "Adenosine", "腺苷"), ("D", "Di-", "两个"), ("P", "Phosphate", "磷酸基")],
+    },
+    "NADH": {
+        "fullName": "Nicotinamide Adenine Dinucleotide, reduced form",
+        "zhFullName": "还原型烟酰胺腺嘌呤二核苷酸",
+        "parts": [("N", "Nicotinamide", "烟酰胺"), ("AD", "Adenine Dinucleotide", "腺嘌呤二核苷酸"), ("H", "Hydrogen", "还原态携带氢/电子")],
+    },
+    "NADPH": {
+        "fullName": "Nicotinamide Adenine Dinucleotide Phosphate, reduced form",
+        "zhFullName": "还原型烟酰胺腺嘌呤二核苷酸磷酸",
+        "parts": [("NADP", "Nicotinamide Adenine Dinucleotide Phosphate", "带磷酸的 NAD"), ("H", "Hydrogen", "还原态携带氢/电子")],
+    },
+    "rRNA": {
+        "fullName": "ribosomal RNA",
+        "zhFullName": "核糖体 RNA",
+        "parts": [("r", "ribosomal", "核糖体的"), ("RNA", "Ribonucleic Acid", "核糖核酸")],
+    },
+    "mRNA": {
+        "fullName": "messenger RNA",
+        "zhFullName": "信使 RNA",
+        "parts": [("m", "messenger", "信使"), ("RNA", "Ribonucleic Acid", "核糖核酸")],
+    },
+    "tRNA": {
+        "fullName": "transfer RNA",
+        "zhFullName": "转运 RNA",
+        "parts": [("t", "transfer", "转运"), ("RNA", "Ribonucleic Acid", "核糖核酸")],
+    },
+    "PGPR": {
+        "fullName": "Plant Growth-Promoting Rhizobacteria",
+        "zhFullName": "促植物生长根际细菌",
+        "parts": [("P", "Plant", "植物"), ("G", "Growth", "生长"), ("P", "Promoting", "促进"), ("R", "Rhizobacteria", "根际细菌")],
+    },
+    "BGC": {
+        "fullName": "Biosynthetic Gene Cluster",
+        "zhFullName": "生物合成基因簇",
+        "parts": [("B", "Biosynthetic", "生物合成的"), ("G", "Gene", "基因"), ("C", "Cluster", "簇")],
+    },
+    "PKS": {
+        "fullName": "Polyketide Synthase",
+        "zhFullName": "聚酮合酶",
+        "parts": [("P", "Polyketide", "聚酮"), ("S", "Synthase", "合酶")],
+    },
+    "NRPS": {
+        "fullName": "Nonribosomal Peptide Synthetase",
+        "zhFullName": "非核糖体肽合成酶",
+        "parts": [("NR", "Nonribosomal", "非核糖体的"), ("P", "Peptide", "肽"), ("S", "Synthetase", "合成酶")],
+    },
+    "CAZyme": {
+        "fullName": "Carbohydrate-Active Enzyme",
+        "zhFullName": "碳水化合物活性酶",
+        "parts": [("CAZ", "Carbohydrate-Active", "作用于碳水化合物"), ("yme", "enzyme", "酶")],
+    },
+    "PUL": {
+        "fullName": "Polysaccharide Utilization Locus",
+        "zhFullName": "多糖利用位点",
+        "parts": [("P", "Polysaccharide", "多糖"), ("U", "Utilization", "利用"), ("L", "Locus", "基因位点")],
+    },
+    "SIP": {
+        "fullName": "Stable Isotope Probing",
+        "zhFullName": "稳定同位素探针技术",
+        "parts": [("S", "Stable", "稳定的"), ("I", "Isotope", "同位素"), ("P", "Probing", "探针/追踪")],
+    },
+    "CFU": {
+        "fullName": "Colony-Forming Unit",
+        "zhFullName": "菌落形成单位",
+        "parts": [("C", "Colony", "菌落"), ("F", "Forming", "形成"), ("U", "Unit", "单位")],
+    },
+    "MPN": {
+        "fullName": "Most Probable Number",
+        "zhFullName": "最大可能数",
+        "parts": [("M", "Most", "最大/最可能"), ("P", "Probable", "可能的"), ("N", "Number", "数量")],
+    },
+    "EPS": {
+        "fullName": "Extracellular Polymeric Substances",
+        "zhFullName": "胞外聚合物质",
+        "parts": [("E", "Extracellular", "胞外的"), ("P", "Polymeric", "聚合物的"), ("S", "Substances", "物质")],
+    },
+    "VOC": {
+        "fullName": "Volatile Organic Compound",
+        "zhFullName": "挥发性有机化合物",
+        "parts": [("V", "Volatile", "挥发性"), ("O", "Organic", "有机"), ("C", "Compound", "化合物")],
+    },
+    "OMZ": {
+        "fullName": "Oxygen Minimum Zone",
+        "zhFullName": "最低氧带",
+        "parts": [("O", "Oxygen", "氧"), ("M", "Minimum", "最低"), ("Z", "Zone", "区域")],
+    },
+    "TEP": {
+        "fullName": "Transparent Exopolymer Particles",
+        "zhFullName": "透明胞外聚合物颗粒",
+        "parts": [("T", "Transparent", "透明"), ("E", "Exopolymer", "胞外聚合物"), ("P", "Particles", "颗粒")],
+    },
+    "AMG": {
+        "fullName": "Auxiliary Metabolic Gene",
+        "zhFullName": "辅助代谢基因",
+        "parts": [("A", "Auxiliary", "辅助的"), ("M", "Metabolic", "代谢的"), ("G", "Gene", "基因")],
+    },
     "dbRDA": {
         "fullName": "distance-based Redundancy Analysis",
         "zhFullName": "距离约束冗余分析",
@@ -586,8 +691,8 @@ def record_for(entry: Term, academia_text: str, zotero_text: str) -> dict:
     abbreviation = abbreviation_for(entry)
     plain_explanation = encyclopedia["plainExplanation"]
     if abbreviation and (
-        entry.term in {"DNA", "ASV", "OTU", "ITS", "PCR", "FISH", "CUE", "ROS", "VBNC", "dbRDA", "PERMANOVA", "VIF", "FDR", "PCA", "PCoA", "NMDS", "qPCR"}
-        or abbreviation["short"] in {"PCR", "FISH", "CUE", "ROS", "VBNC"}
+        entry.term in {"DNA", "ASV", "OTU", "ITS", "PCR", "FISH", "CUE", "ROS", "VBNC", "ATP", "ADP", "NADH", "NADPH", "rRNA", "mRNA", "tRNA", "PGPR", "BGC", "PKS", "NRPS", "CAZyme", "PUL", "SIP", "CFU", "MPN", "EPS", "VOC", "OMZ", "TEP", "AMG", "dbRDA", "PERMANOVA", "VIF", "FDR", "PCA", "PCoA", "NMDS", "qPCR"}
+        or abbreviation["short"] in {"PCR", "FISH", "CUE", "ROS", "VBNC", "ATP", "ADP", "NADH", "NADPH", "rRNA", "mRNA", "tRNA", "PGPR", "BGC", "PKS", "NRPS", "CAZyme", "PUL", "SIP", "CFU", "MPN", "EPS", "VOC", "OMZ", "TEP", "AMG"}
     ):
         plain_explanation = f"{abbreviation['short']} = {abbreviation['fullName']}（{abbreviation['zhFullName']}）。{plain_explanation}"
     return {

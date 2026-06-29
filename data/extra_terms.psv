@@ -454,3 +454,297 @@ glomalin|球囊霉素相关土壤蛋白|Soil chemistry|3|glomalin-related soil p
 dissolved organic phosphorus|溶解性有机磷|Soil chemistry|4|DOP|phosphorus;organic matter|溶解态有机磷化合物库，可被酶解或矿化后成为微生物和植物可利用磷源。
 labile carbon|易分解碳|Soil chemistry|5|labile organic carbon|root exudate;microbial respiration|容易被微生物快速利用和分解的有机碳组分。
 recalcitrant organic matter|难分解有机质|Soil chemistry|4|recalcitrant carbon|soil organic matter;turnover time|结构复杂或受矿物保护而不易被微生物分解的有机质组分。
+Gram-positive bacteria|革兰氏阳性细菌|Taxa|4|Gram-positive;G+ bacteria|cell wall;peptidoglycan|细胞壁中肽聚糖层较厚、通常没有典型外膜的细菌类群，是理解细菌结构和土壤类群差异的基础词。
+Gram-negative bacteria|革兰氏阴性细菌|Taxa|4|Gram-negative;G- bacteria|outer membrane;lipopolysaccharide|具有薄肽聚糖层和外膜的细菌类群，外膜和脂多糖会影响环境适应和宿主互作。
+peptidoglycan|肽聚糖|Functional genes|4|murein|cell wall;Gram-positive bacteria|细菌细胞壁中的网状多糖肽结构，决定细胞形状并抵抗渗透压。
+lipopolysaccharide|脂多糖|Functional genes|3|LPS|outer membrane;Gram-negative bacteria|革兰氏阴性细菌外膜的重要组分，可影响细胞表面性质和宿主免疫识别。
+outer membrane|外膜|Functional genes|3|bacterial outer membrane|Gram-negative bacteria;periplasm|革兰氏阴性细菌细胞包膜最外层结构，影响通透性、抗逆性和分子交换。
+periplasm|周质空间|Functional genes|3|periplasmic space|outer membrane;cell envelope|位于细胞质膜和外膜之间的空间，包含运输、降解和氧化还原相关蛋白。
+capsule|荚膜|Functional genes|3|bacterial capsule|biofilm;exopolysaccharide|包裹在细胞外的多糖或蛋白层，可帮助细胞抗干燥、附着和逃避免疫。
+S-layer|S 层|Functional genes|2|surface layer|cell envelope;Archaea|覆盖在许多细菌或古菌表面的规则蛋白层，影响细胞保护、附着和矿物互作。
+flagellum|鞭毛|Functional genes|3|flagella|motility;chemotaxis|驱动细菌游动的细胞表面结构，与趋化、扩散和定殖有关。
+fimbria|菌毛|Functional genes|2|fimbriae|adhesion;biofilm|短而细的表面附属结构，主要帮助细胞黏附到表面或宿主组织。
+pilus|性菌毛|Functional genes|3|pili;sex pilus|conjugation;horizontal gene transfer|细菌表面丝状结构，可参与附着、运动或接合转移 DNA。
+bioenergetics|生物能学|Biogeochemical functions|4|microbial energetics|electron transport chain;ATP|研究细胞如何从氧化还原反应或光能中获得、转换和保存能量的框架。
+proton motive force|质子动力势|Biogeochemical functions|4|PMF|electron transport chain;ATP synthase|跨膜质子浓度和电位差形成的能量势，是 ATP 合成和多种转运过程的驱动力。
+electron transport chain|电子传递链|Biogeochemical functions|5|respiratory chain|electron donor;electron acceptor|一系列膜蛋白把电子从供体传递给受体，并把能量转化为跨膜电化学梯度。
+oxidative phosphorylation|氧化磷酸化|Biogeochemical functions|4|respiratory phosphorylation|electron transport chain;ATP|呼吸链产生质子动力势并驱动 ATP 合成的过程。
+substrate-level phosphorylation|底物水平磷酸化|Biogeochemical functions|3|substrate level phosphorylation|fermentation;ATP|在代谢反应中直接把高能磷酸转移给 ADP 生成 ATP 的方式。
+ATP|三磷酸腺苷|Biogeochemical functions|5|adenosine triphosphate|energy metabolism;bioenergetics|细胞最常用的能量货币，连接分解代谢释放的能量和生物合成、转运、运动等耗能过程。
+ADP|二磷酸腺苷|Biogeochemical functions|3|adenosine diphosphate|ATP;phosphorylation|ATP 水解释放能量后的产物，可再次磷酸化生成 ATP。
+NADH|还原型 NAD|Biogeochemical functions|4|reduced NAD|electron donor;respiration|携带电子和氢的还原型辅酶，是呼吸链和发酵代谢中的关键电子载体。
+NADPH|还原型 NADP|Biogeochemical functions|4|reduced NADP|biosynthesis;oxidative stress|主要为合成代谢和抗氧化反应提供还原力的辅酶。
+FADH2|还原型 FAD|Biogeochemical functions|3|reduced FAD|TCA cycle;electron transport chain|在部分氧化反应中形成的电子载体，可把电子送入呼吸链。
+glycolysis|糖酵解|Biogeochemical functions|4|EMP pathway|glucose;fermentation|把葡萄糖分解为丙酮酸并产生少量 ATP 和还原力的中心代谢途径。
+tricarboxylic acid cycle|三羧酸循环|Biogeochemical functions|4|TCA cycle;citric acid cycle|respiration;organic carbon|把乙酰辅酶 A 完全氧化并产生还原力的中心碳代谢循环。
+pentose phosphate pathway|磷酸戊糖途径|Biogeochemical functions|3|PPP|NADPH;nucleotide synthesis|产生 NADPH 和核糖-5-磷酸的代谢途径，连接碳代谢、还原力和核苷酸合成。
+beta-oxidation|β 氧化|Biogeochemical functions|3|fatty acid oxidation|lipid;acetyl-CoA|逐步分解脂肪酸并生成乙酰辅酶 A 和还原力的代谢过程。
+photophosphorylation|光合磷酸化|Biogeochemical functions|3|light-driven phosphorylation|phototroph;ATP|光能驱动电子传递并合成 ATP 的过程，可发生在产氧或不产氧光合微生物中。
+reverse TCA cycle|反向 TCA 循环|Biogeochemical functions|4|rTCA cycle|carbon fixation;chemolithoautotroph|部分厌氧或微氧微生物用于固定二氧化碳的自养碳固定途径。
+acetogenesis|产乙酸作用|Biogeochemical functions|4|acetate formation|Wood-Ljungdahl pathway;anaerobic|在厌氧条件下把二氧化碳或有机底物转化为乙酸的代谢过程。
+acetogen|产乙酸菌|Functional guilds|4|acetogenic microbe|acetogenesis;Wood-Ljungdahl pathway|能够通过 Wood-Ljungdahl 等途径产生乙酸的厌氧微生物。
+acetoclastic methanogenesis|乙酸裂解产甲烷|Biogeochemical functions|4|acetate methanogenesis|methanogen;methane|产甲烷古菌把乙酸分解为甲烷和二氧化碳的过程。
+hydrogenotrophic methanogenesis|氢营养型产甲烷|Biogeochemical functions|4|H2-dependent methanogenesis|methanogen;CO2|产甲烷古菌利用氢气还原二氧化碳生成甲烷的过程。
+methylotrophic methanogenesis|甲基营养型产甲烷|Biogeochemical functions|3|methylotrophic methane production|methanol;methylamine|利用甲醇、甲胺等甲基化化合物产生甲烷的途径。
+methanogen|产甲烷古菌|Functional guilds|5|methanogenic archaea|methanogenesis;anaerobic|在严格厌氧条件下产生甲烷的古菌功能类群。
+methane monooxygenase|甲烷单加氧酶|Functional genes|5|MMO;pMMO;methane oxidation|methanotroph;methane|催化甲烷氧化第一步的关键酶，是识别甲烷氧化潜力的重要功能 marker。
+ammonia monooxygenase|氨单加氧酶|Functional genes|5|AMO;amoA|ammonia oxidation;nitrification|催化氨氧化第一步的关键酶，amoA 常用于追踪氨氧化微生物。
+hydroxylamine oxidoreductase|羟胺氧化还原酶|Functional genes|4|HAO|ammonia oxidation;nitrification|氨氧化过程中把羟胺进一步氧化的关键酶。
+nitrite oxidoreductase|亚硝酸盐氧化还原酶|Functional genes|4|NXR|nitrite oxidation;Nitrospirae|催化亚硝酸盐氧化为硝酸盐的关键酶。
+nitrate reductase|硝酸盐还原酶|Functional genes|4|narG;napA|denitrification;nitrate reduction|催化硝酸盐还原的酶，可参与反硝化、DNRA 或同化途径。
+nitrous oxide reductase|氧化亚氮还原酶|Functional genes|5|nosZ|denitrification;N2O|把氧化亚氮还原为氮气的关键酶，决定 N2O 是否进一步被消耗。
+nitrogenase|固氮酶|Functional genes|5|nifH|nitrogen fixation;diazotroph|催化氮气还原为氨的酶复合体，nifH 常作为固氮潜力 marker。
+sulfatase|硫酸酯酶|Functional genes|3|arylsulfatase|sulfur;organic matter|水解有机硫酸酯并释放硫酸盐的酶类，与土壤有机硫矿化有关。
+ligninase|木质素降解酶|Functional genes|4|lignin-degrading enzyme|lignin;fungi|参与木质素氧化和分解的酶类，是难分解植物残体降解的重要功能组。
+protease|蛋白酶|Functional genes|4|peptidase|nitrogen;organic matter|水解蛋白质或肽键的酶类，连接有机氮分解和微生物氮获取。
+N-acetylglucosaminidase|N-乙酰氨基葡萄糖苷酶|Functional genes|4|NAGase;chitinase-related enzyme|chitin;nitrogen|降解几丁质或肽聚糖相关底物的酶，常用于估计微生物氮获取相关酶活。
+leucine aminopeptidase|亮氨酸氨肽酶|Functional genes|4|LAP|protein;nitrogen|从肽链末端释放氨基酸的酶，常作为有机氮获取酶指标。
+chromosome|染色体|Omics|3|bacterial chromosome|genome;DNA|承载细胞主要遗传信息的 DNA 分子，在细菌中通常为单条环状染色体。
+genome|基因组|Omics|5|whole genome|DNA;gene catalog|一个生物体或病毒所包含的完整遗传信息集合。
+transposon|转座子|Omics|3|jumping gene|mobile genetic element;mutation|能够在基因组内移动的 DNA 元件，可改变基因结构和功能。
+integron|整合子|Omics|3|gene cassette integron|antimicrobial resistance;mobile element|能够捕获和表达基因盒的遗传系统，常与抗性基因传播有关。
+integrase|整合酶|Functional genes|3|site-specific integrase|integron;prophage|催化 DNA 片段整合到基因组中特定位点的酶。
+prophage|前噬菌体|Omics|3|lysogenic phage|bacteriophage;lysogenic cycle|整合在细菌基因组中或以稳定状态存在的噬菌体遗传物质。
+restriction-modification system|限制修饰系统|Functional genes|3|RM system|DNA methylation;phage defense|细菌通过限制酶和甲基化区分自身与外源 DNA 的防御系统。
+conjugation|接合作用|Omics|4|bacterial conjugation|pilus;horizontal gene transfer|细菌通过直接接触把质粒或其他 DNA 从供体转移到受体的过程。
+transformation|转化作用|Omics|4|natural transformation|competence;DNA uptake|细胞摄取环境中游离 DNA 并整合或维持的水平基因转移方式。
+transduction|转导作用|Omics|4|phage-mediated transduction|bacteriophage;horizontal gene transfer|噬菌体把细菌 DNA 从一个细胞转移到另一个细胞的过程。
+recombination|重组|Omics|3|genetic recombination|DNA repair;evolution|不同 DNA 分子或片段之间重新组合遗传信息的过程。
+mutation|突变|Omics|3|genetic mutation|evolution;adaptation|DNA 序列发生可遗传改变的事件，是微生物适应和进化的原始来源之一。
+operon|操纵子|Omics|4|gene operon|gene expression;promoter|多个功能相关基因在同一调控元件下共同转录的原核基因组织方式。
+promoter|启动子|Omics|3|gene promoter|transcription;gene expression|RNA 聚合酶识别并启动转录的 DNA 区域。
+ribosome|核糖体|Omics|3|ribosomal complex|translation;rRNA|细胞内负责把 mRNA 信息翻译成蛋白质的核糖核蛋白复合体。
+rRNA|核糖体 RNA|Omics|5|ribosomal RNA|16S rRNA gene;ribosome|核糖体的 RNA 组成部分，16S 或 18S rRNA 常用于微生物系统发育和扩增子分析。
+mRNA|信使 RNA|Omics|3|messenger RNA|transcription;gene expression|从 DNA 转录出的编码信息分子，是蛋白质翻译的直接模板。
+tRNA|转运 RNA|Omics|3|transfer RNA|translation;codon|在翻译过程中携带氨基酸并识别密码子的 RNA 分子。
+codon|密码子|Omics|3|genetic codon|translation;mRNA|mRNA 上每三个核苷酸构成的编码单位，对应一个氨基酸或终止信号。
+gene expression|基因表达|Omics|4|expression|transcription;translation|基因信息被转录或翻译并形成 RNA 或蛋白产物的过程。
+transcription|转录|Omics|4|RNA synthesis|mRNA;gene expression|以 DNA 为模板合成 RNA 的过程。
+translation|翻译|Omics|4|protein synthesis|ribosome;tRNA|核糖体根据 mRNA 密码子合成蛋白质的过程。
+reverse transcription|逆转录|Omics|3|RNA-dependent DNA synthesis|reverse transcriptase;RNA|以 RNA 为模板合成 DNA 的过程，在病毒和部分分子实验中重要。
+microbial growth rate|微生物生长速率|Statistics|3|specific growth rate|generation time;culture|单位时间内微生物数量或生物量增加的速率。
+generation time|世代时间|Statistics|3|doubling time|growth curve;microbial growth rate|微生物群体数量翻倍所需的时间。
+lag phase|延滞期|Ecology|2|adaptation phase|growth curve;culture|微生物接种到新环境后适应条件、尚未快速分裂的阶段。
+exponential phase|指数生长期|Ecology|3|log phase|growth curve;generation time|细胞以近似恒定倍增速率快速增长的阶段。
+stationary phase|稳定期|Ecology|3|stationary growth phase|nutrient limitation;stress|营养限制或废物积累使细胞增长和死亡大致平衡的阶段。
+death phase|死亡期|Ecology|2|decline phase|culture;stress|环境恶化后可培养细胞数或活细胞数下降的阶段。
+carrying capacity|环境容纳量|Ecology|3|K capacity|population growth;resource limitation|特定环境和资源条件下能够维持的最大群体规模。
+biofilm matrix|生物膜基质|Functional genes|3|EPS matrix|biofilm;exopolysaccharide|包埋细胞的胞外聚合物网络，决定生物膜结构、保护和物质扩散。
+quorum quenching|群体感应淬灭|Ecology|3|quorum sensing inhibition|quorum sensing;biocontrol|干扰微生物群体感应信号的过程，可改变生物膜、毒力或竞争关系。
+motility|运动性|Ecology|3|microbial motility|flagellum;chemotaxis|微生物主动改变位置的能力，影响营养获取、定殖和群落空间结构。
+taxis|趋性|Ecology|3|directed movement|chemotaxis;phototaxis|微生物朝向或远离某种化学、光、氧等信号的定向运动。
+heat shock protein|热休克蛋白|Functional genes|3|HSP|stress response;protein folding|在高温或其他胁迫下帮助蛋白折叠、修复或防止聚集的蛋白。
+cold shock protein|冷休克蛋白|Functional genes|2|CSP|temperature stress;adaptation|低温胁迫下帮助维持 RNA 和蛋白功能的适应性蛋白。
+spore germination|孢子萌发|Ecology|3|germination|endospore;dormancy|休眠孢子在适宜条件下恢复代谢并长出营养细胞的过程。
+resuscitation|复苏|Ecology|3|microbial resuscitation|dormancy;VBNC|休眠或低活性细胞在条件改善后恢复生长和代谢的过程。
+humification|腐殖化|Biogeochemical functions|4|humus formation|soil organic matter;humic substances|植物和微生物残体转化为较稳定腐殖质样有机质的过程。
+immobilization|固定化|Biogeochemical functions|4|nutrient immobilization|mineralization;microbial biomass|微生物把无机养分吸收并转入生物量或有机形态的过程。
+gross mineralization|总矿化速率|Biogeochemical functions|4|gross N mineralization|mineralization;15N labeling|不扣除再固定化的实际矿化通量，通常需要同位素稀释等方法估计。
+net mineralization|净矿化速率|Biogeochemical functions|4|net N mineralization|mineralization;immobilization|矿化和固定化共同作用后的无机养分净增加量。
+gross nitrification|总硝化速率|Biogeochemical functions|4|gross nitrification rate|nitrification;15N labeling|不扣除硝酸盐消耗的实际硝化产生通量。
+net nitrification|净硝化速率|Biogeochemical functions|4|net nitrification rate|nitrification;mineral nitrogen|硝化产生和硝酸盐消耗共同作用后的硝酸盐净增加量。
+nitrification inhibitor|硝化抑制剂|Soil chemistry|3|nitrification inhibition|ammonia oxidation;fertilizer|抑制氨氧化或硝化过程的化合物，可影响氮肥保留和 N2O 排放。
+complete ammonia oxidizer|完全氨氧化微生物|Functional guilds|5|comammox|Nitrospira;nitrification|能够把氨直接氧化到硝酸盐的微生物，常见代表属于 Nitrospira。
+comammox|完全氨氧化|Biogeochemical functions|5|complete ammonia oxidation|Nitrospira;nitrification|单一微生物完成从氨到硝酸盐完整硝化过程的代谢能力。
+anaerobic ammonium oxidation|厌氧氨氧化|Biogeochemical functions|5|anammox|Planctomycetes;nitrogen loss|在缺氧条件下把铵和亚硝酸盐转化为氮气的过程。
+nitrate ammonification|硝酸盐铵化|Biogeochemical functions|4|DNRA|nitrate reduction;ammonium|把硝酸盐还原为铵的过程，可在生态系统中保留活性氮。
+assimilatory sulfate reduction|同化性硫酸盐还原|Biogeochemical functions|3|sulfate assimilation|sulfur;biosynthesis|微生物把硫酸盐还原并纳入细胞含硫化合物的过程。
+dissimilatory sulfate reduction|异化性硫酸盐还原|Biogeochemical functions|4|DSR|sulfate-reducing bacteria;anaerobic|以硫酸盐作为末端电子受体并产生硫化物的厌氧呼吸过程。
+elemental sulfur|元素硫|Soil chemistry|3|S0|sulfur oxidation;sulfate reduction|零价硫形态，可作为硫氧化或硫还原过程中的中间体。
+thiosulfate|硫代硫酸盐|Soil chemistry|3|S2O3|sulfur cycling;sulfur oxidation|硫循环中常见的中间态含硫化合物，可被多种微生物氧化或还原。
+methylotroph|甲基营养微生物|Microbial guilds|4|methylotrophic microbe|one-carbon metabolism;methane oxidation|能够利用甲醇、甲胺或甲烷等一碳化合物作为碳源或能量来源的微生物。
+methylotrophy|甲基营养|Biogeochemical functions|4|C1 utilization|one-carbon metabolism;methylotroph|利用还原性一碳化合物进行生长或能量获取的代谢方式。
+one-carbon metabolism|一碳代谢|Biogeochemical functions|4|C1 metabolism|methylotrophy;methanogenesis|围绕甲烷、甲醇、甲酸、二氧化碳等一碳化合物的代谢网络。
+syntrophic acetate oxidation|互营乙酸氧化|Biogeochemical functions|4|SAO|syntrophy;methanogenesis|在产甲烷体系中由互营微生物把乙酸氧化并与氢营养型产甲烷耦合的过程。
+homoacetogenesis|同型产乙酸|Biogeochemical functions|3|homoacetogenic metabolism|acetogen;CO2|以二氧化碳和氢气等底物生成乙酸的厌氧代谢过程。
+Feammox|铁依赖厌氧氨氧化|Biogeochemical functions|4|iron-dependent anaerobic ammonium oxidation|iron reduction;nitrogen cycle|铵氧化与三价铁还原耦合的厌氧氮循环过程。
+humic substances|腐殖质类物质|Soil chemistry|4|humics|humic acid;fulvic acid|土壤中一类复杂、较稳定的有机质混合物，影响碳保存、金属络合和电子转移。
+humic acid|腐殖酸|Soil chemistry|3|humate|humic substances;soil organic matter|在碱性条件下可溶、酸化后沉淀的腐殖质组分。
+fulvic acid|富里酸|Soil chemistry|3|fulvate|humic substances;dissolved organic matter|在酸碱条件下都较可溶的腐殖质组分，常与溶解有机质和金属络合有关。
+humus|腐殖质|Soil chemistry|4|stable organic matter|humification;soil organic matter|土壤中较稳定、深色且经过转化的有机质组分。
+soil aggregate|土壤团聚体|Soil physics|5|aggregate|microaggregate;macroaggregate|矿物颗粒、有机质和微生物产物结合形成的结构单元，影响孔隙、水分和碳保护。
+soil pore|土壤孔隙|Soil physics|4|pore space|oxygen;water|土壤中空气和水分占据的空间，决定氧扩散、水分保持和微生物栖息环境。
+soil porosity|土壤孔隙度|Soil physics|4|porosity|bulk density;soil pore|土壤总体积中孔隙所占比例，影响水气运动和微生物活动。
+water-holding capacity|持水能力|Soil physics|4|water retention capacity|soil texture;microbial activity|土壤保持水分的能力，受质地、有机质和结构影响。
+permanent wilting point|永久萎蔫点|Soil physics|3|wilting point|soil water potential;plant water|植物无法从土壤中继续获得足够水分而永久萎蔫的水势条件。
+clay mineral|黏土矿物|Soil mineralogy|4|clay minerals|mineral-associated organic matter;CEC|粒径很小、表面积高的层状矿物，是养分交换和有机质保护的重要载体。
+cation exchange capacity|阳离子交换量|Soil chemistry|5|CEC|clay mineral;soil fertility|土壤吸附并交换阳离子的能力，反映养分保持和缓冲能力。
+anion exchange capacity|阴离子交换量|Soil chemistry|3|AEC|phosphate;clay mineral|土壤吸附并交换阴离子的能力，在强风化或带正电矿物表面更重要。
+base saturation|盐基饱和度|Soil chemistry|3|BS|cation exchange capacity;pH|交换位点中被钙、镁、钾、钠等盐基阳离子占据的比例。
+alkalinity|碱度|Soil chemistry|3|alkaline buffering|pH;carbonate|体系中和酸的能力，常与碳酸盐、碳酸氢盐和 pH 缓冲有关。
+salinity|盐度|Soil chemistry|4|soil salinity|electrical conductivity;osmotic stress|土壤或水体中可溶盐含量，对微生物渗透胁迫和植物生长有强影响。
+osmotic potential|渗透势|Soil physics|3|solute potential|salinity;water potential|溶质降低水自由能形成的水势组分，盐分升高会使微生物和植物取水更困难。
+matric potential|基质势|Soil physics|3|matrix potential|soil water potential;soil pore|水被土壤颗粒和孔隙吸附产生的水势组分，控制非饱和土壤中的水分可利用性。
+soil water potential|土壤水势|Soil physics|4|water potential|matric potential;osmotic potential|描述土壤水分能量状态的指标，决定水分移动和生物可利用性。
+endorhizosphere|内根际|Soil environment|3|internal rhizosphere|root;microbiome|根内部受植物组织直接影响的微生物栖息区域。
+ectorhizosphere|外根际|Soil environment|3|outer rhizosphere|root exudate;bulk soil|紧贴根表外侧、受根系分泌物影响强烈的土壤区域。
+rhizosphere priming|根际激发效应|Biogeochemical functions|5|rhizosphere priming effect|root exudate;soil organic matter|根系输入新鲜碳改变根际土壤有机质分解速率的现象。
+plant-microbe interaction|植物-微生物互作|Ecology|5|plant microbial interaction|rhizosphere;root exudate|植物与微生物之间通过养分、信号、免疫和代谢物发生的相互影响。
+PGPR|促植物生长根际细菌|Microbial guilds|4|plant growth-promoting rhizobacteria|rhizosphere;biofertilizer|能够通过固氮、溶磷、产激素或抑病等方式促进植物生长的根际细菌。
+biofertilizer|生物肥料|Microbial guilds|3|microbial fertilizer|inoculant;nutrient cycling|含有活微生物或其功能产物、用于提高养分供应或植物生长的农业投入品。
+inoculant|接种剂|Sequencing workflow|3|microbial inoculum|biofertilizer;biocontrol|人为加入土壤、植物或培养体系的目标微生物制剂。
+suppressive soil|抑病土|Soil environment|4|disease-suppressive soil|pathogen;biocontrol|即使存在病原和易感宿主也能降低病害发生的土壤。
+disease suppressiveness|抑病性|Ecology|4|soil suppressiveness|suppressive soil;microbiome|土壤微生物群落或环境条件抑制病原定殖和发病的能力。
+induced systemic resistance|诱导系统抗性|Ecology|3|ISR|PGPR;plant immunity|有益微生物诱导植物全株提高防御能力的现象。
+antibiosis|抗生作用|Ecology|3|antibiotic-mediated inhibition|biocontrol;secondary metabolite|一种微生物通过抗生物质或抑制性代谢物抑制另一种生物的作用。
+mycoparasitism|真菌寄生|Ecology|3|fungal parasitism|biocontrol;Trichoderma|一种真菌寄生或攻击另一种真菌的互作方式，常见于生物防治。
+niche exclusion|生态位排斥|Ecology|3|competitive exclusion|competition;biocontrol|一个类群占据资源或空间后限制其他类群定殖的过程。
+competition|竞争|Ecology|4|microbial competition|resource limitation;niche|微生物之间争夺资源、空间或电子受体等限制性条件的互作。
+cross-feeding|交叉喂养|Ecology|4|metabolic cross-feeding|syntrophy;metabolite|一个微生物释放的代谢产物被另一个微生物利用的互作方式。
+metabolic handoff|代谢接力|Ecology|3|metabolic hand-off|cross-feeding;syntrophy|复杂底物或中间产物在不同微生物之间逐步传递和转化的过程。
+keystone taxon|关键类群|Ecology|4|keystone species|co-occurrence network;community stability|对群落结构或功能影响大于其丰度所暗示程度的微生物类群。
+core microbiome|核心微生物组|Ecology|4|core taxa|microbial community;prevalence|在某类宿主、土壤或环境中稳定且高频出现的微生物集合。
+microbial succession|微生物演替|Ecology|4|community succession|disturbance;colonization|微生物群落组成和功能随时间或环境变化发生有序替换的过程。
+colonization resistance|定殖抗性|Ecology|3|invasion resistance|microbiome;pathogen|已有群落阻止外来微生物或病原成功定殖的能力。
+resilience|恢复力|Ecology|4|community resilience|disturbance;stability|系统受到扰动后恢复到原有状态或功能的能力。
+resistance|抵抗力|Ecology|4|community resistance|disturbance;stability|系统在扰动下维持原有组成或功能不变的能力。
+functional redundancy|功能冗余|Ecology|4|redundant functions|functional genes;resilience|多个类群具备相似功能，使功能在分类组成变化时仍可能保持稳定。
+functional resilience|功能恢复力|Ecology|4|functional recovery|resilience;ecosystem function|扰动后生态功能恢复的能力，不一定要求原有分类组成完全恢复。
+gamma diversity|区域多样性|Statistics|3|regional diversity|alpha diversity;beta diversity|一个区域或多个样点合并尺度上的总物种或 ASV 多样性。
+species richness|物种丰富度|Statistics|4|richness|alpha diversity;ASV|群落中物种、OTU 或 ASV 的数量，不包含均匀度信息。
+evenness|均匀度|Statistics|4|community evenness|Shannon diversity;Simpson diversity|群落中不同类群丰度分布是否均衡的指标。
+Shannon diversity|Shannon 多样性|Statistics|4|Shannon index|richness;evenness|同时受丰富度和均匀度影响的 alpha 多样性指数。
+Simpson diversity|Simpson 多样性|Statistics|4|Simpson index|dominance;evenness|对优势类群更敏感的多样性指数，可反映群落是否被少数类群主导。
+Bray-Curtis dissimilarity|Bray-Curtis 差异度|Statistics|5|Bray-Curtis distance|community composition;beta diversity|基于丰度差异衡量样品群落组成不相似程度的常用距离。
+UniFrac distance|UniFrac 距离|Statistics|4|weighted UniFrac;unweighted UniFrac|phylogeny;beta diversity|把系统发育树信息纳入群落差异计算的距离指标。
+indicator species|指示类群|Statistics|3|indicator taxon|differential abundance;site association|与特定环境、处理或样点组显著相关的类群。
+module|网络模块|Statistics|3|network module|co-occurrence network;modularity|网络中连接更紧密的一组节点，可提示潜在生态关联单元。
+hub taxon|枢纽类群|Statistics|3|hub node|co-occurrence network;keystone taxon|在网络中连接度或中心性较高的类群，常被用作候选关键类群。
+edge|网络边|Statistics|3|network edge|co-occurrence network;correlation|网络中两个节点之间的连接，通常代表相关性、相互作用或推断关系。
+node|网络节点|Statistics|3|network node|co-occurrence network;taxon|网络中的基本单元，在微生物网络中常代表类群、基因或环境变量。
+degree|节点度|Statistics|3|degree centrality|network;hub taxon|一个节点连接边的数量，用于描述网络中节点的连接程度。
+library size|文库大小|Sequencing workflow|4|sequencing library size|read count;normalization|一个样品获得的测序 reads 总数，会影响稀释、标准化和丰度比较。
+read count|读数计数|Sequencing workflow|4|sequence count|library size;abundance table|测序数据中分配给某样品、类群或基因的 reads 数量。
+scaffold|序列支架|Sequencing workflow|3|genomic scaffold|contig;assembly|由 contig 进一步连接形成的更长组装序列，中间可能包含未知间隙。
+co-assembly|联合组装|Sequencing workflow|4|coassembly|metagenomics;assembly|把多个样品的 reads 合并后一起组装，以提高低丰度基因组或基因的覆盖度。
+annotation pipeline|注释流程|Functional annotation|3|functional annotation pipeline|database;gene catalog|把预测基因或序列映射到分类、功能或通路数据库的一套分析步骤。
+biosynthetic gene cluster|生物合成基因簇|Functional annotation|4|BGC|secondary metabolite;genome mining|相邻排列并共同编码某类天然产物或次级代谢物合成所需酶的基因集合。
+polyketide synthase|聚酮合酶|Functional genes|4|PKS|secondary metabolite;BGC|催化聚酮类天然产物骨架合成的大型模块化或迭代酶系统。
+nonribosomal peptide synthetase|非核糖体肽合成酶|Functional genes|4|NRPS|secondary metabolite;BGC|不依赖核糖体、以模块化方式合成肽类天然产物的酶系统。
+carbohydrate-active enzyme|碳水化合物活性酶|Functional genes|5|CAZyme|glycoside hydrolase;polysaccharide|参与多糖合成、修饰或降解的一大类酶，是研究有机质分解的重要功能组。
+glycoside hydrolase|糖苷水解酶|Functional genes|5|GH|CAZyme;cellulose|水解糖苷键的酶类，是降解纤维素、半纤维素和其他多糖的核心酶族。
+GH family|GH 家族|Functional annotation|4|glycoside hydrolase family|CAZyme;database|CAZy 数据库中按序列和结构相似性划分的糖苷水解酶家族。
+polysaccharide utilization locus|多糖利用位点|Functional annotation|4|PUL|Bacteroidota;CAZyme|常见于拟杆菌类群的多基因区域，编码识别、摄取和降解特定多糖的功能模块。
+KEGG module|KEGG 模块|Functional annotation|4|KEGG pathway module|KO;functional pathway|KEGG 中由多个功能单元组成的较完整代谢模块，可用于判断通路完整性。
+MetaCyc pathway|MetaCyc 通路|Functional annotation|3|MetaCyc metabolic pathway|pathway annotation;database|MetaCyc 数据库中的代谢通路条目，用于解释基因组或宏基因组的代谢潜力。
+HMMER|HMMER 工具|Functional annotation|3|profile HMM search|Pfam;gene annotation|基于隐马尔可夫模型搜索蛋白结构域或基因家族的软件工具。
+BLAST|BLAST 比对|Functional annotation|4|Basic Local Alignment Search Tool|sequence identity;database|通过局部序列相似性寻找同源序列的经典比对工具。
+sequence identity|序列一致性|Functional annotation|4|percent identity|BLAST;homology|两条序列比对位置中完全相同的比例，用于判断相似程度但不等同于功能确认。
+e-value|期望值|Statistics|4|expect value|BLAST;sequence similarity|数据库搜索中随机出现同等或更好匹配的期望次数，越小通常表示匹配越可靠。
+false positive|假阳性|Statistics|4|type I error|multiple testing;classification|实际不存在的信号被判定为存在的错误结果。
+false negative|假阴性|Statistics|4|type II error|statistical power;classification|实际存在的信号未被检测或未被判定为存在的错误结果。
+positive control|阳性对照|Sequencing workflow|4|positive experimental control|mock community;validation|预期会产生目标信号的对照，用来确认实验或检测流程能正常工作。
+extraction blank|提取空白|Sequencing workflow|5|blank extraction control|contamination;negative control|不含样品但经历同样提取流程的空白对照，用于识别试剂或流程污染。
+PCR inhibition|PCR 抑制|Sequencing workflow|4|amplification inhibition|soil DNA;humic substances|样品中的腐殖质、盐分或其他物质阻碍 PCR 扩增，导致假阴性或扩增偏差。
+chimera|嵌合序列|Sequencing workflow|4|chimeric sequence|PCR;amplicon sequencing|PCR 过程中由两个或多个模板片段拼接形成的人工序列。
+index hopping|索引跳跃|Sequencing workflow|3|index misassignment|multiplexing;Illumina|测序时样品索引被错误分配，导致 reads 被误归到其他样品的现象。
+barcode|样品条形码|Sequencing workflow|3|sample barcode|multiplexing;demultiplexing|添加到序列上的短标签，用于区分不同样品。
+multiplexing|多样品混合测序|Sequencing workflow|3|sample multiplexing|barcode;library preparation|把多个带不同索引的样品合并到一次测序运行中的策略。
+demultiplexing|拆分样品 reads|Sequencing workflow|3|sample demultiplexing|barcode;read count|根据条形码或索引把混合测序数据分回各样品的步骤。
+quality trimming|质量修剪|Sequencing workflow|4|read trimming|quality score;denoising|去除 reads 中低质量碱基或接头序列的预处理步骤。
+dereplication|去重复|Sequencing workflow|3|sequence dereplication|amplicon sequencing;ASV|把完全相同的序列合并并记录出现次数，以减少计算冗余。
+contaminant filtering|污染物过滤|Sequencing workflow|4|contamination filtering|extraction blank;decontam|根据空白对照、频率或丰度模式识别并移除污染序列的步骤。
+rarefied table|稀释表|Statistics|3|rarefied abundance table|rarefaction;sequencing depth|把样品随机抽平到相同测序深度后得到的丰度表。
+compositionality|组成性|Statistics|5|compositional data|relative abundance;CLR|测序丰度通常只表示组成比例而非绝对数量，这会影响相关、差异和距离分析。
+zero inflation|零膨胀|Statistics|4|excess zeros|sparse matrix;microbiome data|数据中零值数量多于常规模型预期的现象，常见于微生物丰度表。
+centered log-ratio transformation|中心化对数比转换|Statistics|4|CLR transformation|Aitchison distance;compositionality|把组成数据转换到对数比空间的方法，常用于处理相对丰度的组成性问题。
+additive log-ratio transformation|加性对数比转换|Statistics|3|ALR transformation|compositionality;log-ratio|选定一个组分作参照后进行对数比转换的组成数据方法。
+phylogenetic placement|系统发育放置|Functional annotation|3|taxonomic placement|reference tree;marker gene|把未知序列放置到参考系统发育树上的方法，用于分类或进化解释。
+reference database|参考数据库|Databases|5|reference sequence database|SILVA;GTDB|用于分类或功能注释的已知序列和注释集合，版本差异会影响结果。
+taxonomic classifier|分类器|Functional annotation|4|taxonomy classifier|amplicon sequencing;reference database|根据参考数据库和算法给序列分配分类学标签的工具。
+amplicon variant table|扩增子变体表|Sequencing workflow|4|ASV table;feature table|ASV;abundance table|记录每个样品中各 ASV 或特征序列计数的矩阵。
+qPCR standard curve|qPCR 标准曲线|Sequencing workflow|4|standard curve|qPCR;copy number|用已知拷贝数模板建立 Ct 值与数量关系，用于定量目标基因。
+melt curve|熔解曲线|Sequencing workflow|3|melting curve|qPCR;specificity|qPCR 后通过扩增产物解链温度检查特异性和非特异扩增的曲线。
+copy number variation|拷贝数变异|Omics|3|CNV|gene copy number;genome|基因或片段在基因组中拷贝数量的变化，会影响基因丰度解释。
+16S rRNA gene copy number|16S rRNA 基因拷贝数|Omics|4|rrn copy number|16S rRNA gene;normalization|一个基因组中 16S rRNA 基因的拷贝数量，会影响扩增子相对丰度与细胞丰度的对应关系。
+internal transcribed spacer|内转录间隔区|Omics|4|ITS|fungi;amplicon sequencing|位于核糖体 RNA 基因之间的间隔区，常用作真菌条形码。
+stable isotope probing|稳定同位素探针技术|Sequencing workflow|5|SIP|13C labeling;active microbes|用稳定同位素标记底物并追踪被活跃微生物同化到 DNA、RNA 或脂质中的方法。
+DNA-SIP|DNA 稳定同位素探针|Sequencing workflow|4|DNA stable isotope probing|SIP;13C labeling|通过分离重同位素标记 DNA 来识别实际利用某底物的微生物。
+RNA-SIP|RNA 稳定同位素探针|Sequencing workflow|4|RNA stable isotope probing|SIP;active microbes|通过标记 RNA 识别近期活跃利用底物的微生物，响应时间通常比 DNA-SIP 更短。
+isotope tracer|同位素示踪剂|Sequencing workflow|4|isotopic tracer|13C labeling;15N labeling|用同位素标记的底物或元素追踪转化路径、速率或活跃微生物。
+13C labeling|13C 标记|Sequencing workflow|4|carbon-13 labeling|SIP;carbon cycling|用稳定碳同位素 13C 标记底物或样品，以追踪碳流向和同化过程。
+15N labeling|15N 标记|Sequencing workflow|4|nitrogen-15 labeling|nitrogen cycling;gross mineralization|用稳定氮同位素 15N 追踪氮转化、吸收和损失过程。
+microautoradiography|微放射自显影|Sequencing workflow|3|MAR|single-cell activity;isotope tracer|用放射性底物在显微尺度识别吸收底物的活跃细胞。
+MAR-FISH|微放射自显影-荧光原位杂交|Sequencing workflow|3|microautoradiography FISH|FISH;single-cell activity|把微放射自显影和 FISH 结合，以同时识别细胞身份和底物利用活性。
+fluorescence microscopy|荧光显微镜|Sequencing workflow|3|epifluorescence microscopy|FISH;cell count|用荧光信号观察细胞、探针或标记分子的显微技术。
+confocal microscopy|共聚焦显微镜|Sequencing workflow|3|CLSM|biofilm;fluorescence microscopy|通过光学切片获得三维结构信息的显微技术，常用于生物膜观察。
+scanning electron microscopy|扫描电子显微镜|Sequencing workflow|3|SEM|biofilm;cell morphology|观察样品表面超微结构的电子显微技术。
+transmission electron microscopy|透射电子显微镜|Sequencing workflow|3|TEM|cell ultrastructure;virus|通过电子穿透薄样品观察内部超微结构的技术。
+flow cytometry|流式细胞术|Sequencing workflow|4|FCM|cell sorting;cell count|让单个细胞依次通过检测器并测量散射和荧光信号的技术。
+cell sorting|细胞分选|Sequencing workflow|3|FACS|flow cytometry;single cell|根据荧光或散射信号把不同细胞群体分离出来的技术。
+dilution plating|稀释涂布|Sequencing workflow|3|serial dilution plating|plate count;CFU|把样品梯度稀释后涂布培养，用于估计可培养微生物数量。
+plate count|平板计数|Sequencing workflow|3|viable plate count|CFU;cultivation|通过培养皿上的菌落数量估算可培养活细胞数的方法。
+colony-forming unit|菌落形成单位|Sequencing workflow|4|CFU|plate count;cultivation|能够在培养基上形成一个可见菌落的细胞或细胞团单位。
+most probable number|最大可能数|Sequencing workflow|3|MPN|dilution culture;abundance|基于系列稀释阳性/阴性结果估算微生物数量的统计培养方法。
+enrichment culture|富集培养|Sequencing workflow|3|enrichment|culture;functional guild|通过特定底物或条件选择性促进目标功能微生物生长的培养策略。
+pure culture|纯培养|Sequencing workflow|3|isolate culture|cultivation;axenic culture|只含单一微生物类型的培养物，是经典生理和基因功能研究基础。
+axenic culture|无菌纯培养|Sequencing workflow|2|axenic isolate|pure culture;contamination|完全不含其他生物污染的单一生物培养体系。
+culture-independent method|非培养方法|Sequencing workflow|4|culture-independent approach|metagenomics;amplicon sequencing|不依赖分离培养而直接从环境 DNA、RNA 或其他分子信号研究微生物的方法。
+metabolite|代谢物|Omics|3|small molecule|metabolomics;secondary metabolite|细胞代谢过程中产生或消耗的小分子化合物。
+proteomics|蛋白质组学|Omics|4|protein profiling|metaproteomics;functional activity|系统测定样品中蛋白质组成和丰度的组学方法。
+metabolite profiling|代谢物谱分析|Omics|3|metabolic profiling|metabolomics;LC-MS|测量样品中多种代谢物组成和相对丰度的分析方法。
+volatile organic compound|挥发性有机化合物|Soil chemistry|3|VOC|microbial signaling;metabolite|容易挥发的有机小分子，可作为微生物信号、代谢产物或环境气体。
+osmoprotectant|渗透保护剂|Soil chemistry|3|compatible solute|osmotic stress;salinity|帮助细胞在盐分或干旱胁迫下维持蛋白和膜稳定的小分子。
+glycine betaine|甘氨酸甜菜碱|Soil chemistry|3|betaine|osmoprotectant;salinity|常见的兼容溶质，可帮助微生物和植物抵御渗透胁迫。
+exopolysaccharide|胞外多糖|Functional genes|4|EPS;extracellular polysaccharide|biofilm matrix;soil aggregate|微生物分泌到细胞外的多糖，有助于形成生物膜、团聚体和抗干旱结构。
+extracellular polysaccharide|胞外多糖|Functional genes|4|exopolysaccharide;EPS|biofilm;soil aggregation|位于细胞外的多糖聚合物，常参与黏附、保水和颗粒胶结。
+hydrophobicity|疏水性|Soil chemistry|3|water repellency|cell surface;soil organic matter|表面排斥水的性质，会影响细胞附着、土壤润湿和有机物相互作用。
+adhesion|黏附|Ecology|3|cell adhesion|biofilm;surface colonization|细胞附着到矿物、根表、颗粒或其他细胞表面的过程。
+floc|絮体|Soil physics|2|flocculate|flocculation;aggregate|由细胞、胶体或颗粒聚集形成的絮状团块。
+marine microbiome|海洋微生物组|Study system|4|ocean microbiome|bacterioplankton;marine snow|海洋环境中细菌、古菌、真菌、病毒和微型真核生物及其基因功能的集合。
+holobiont|整体生物共生体|Ecology|3|host-microbiome unit|symbiont;coral microbiome|宿主及其相关微生物共同构成的生态和功能单元。
+symbiont|共生体|Ecology|3|symbiotic microbe|host;holobiont|与宿主或其他生物长期共同生活并发生相互作用的微生物。
+epibiont|表生共生体|Ecology|2|surface-associated symbiont|biofilm;host surface|生活在宿主体表或颗粒表面的共生微生物。
+endosymbiont|内共生体|Ecology|2|intracellular symbiont|host-microbe interaction;symbiosis|生活在宿主细胞内部或组织内部的共生微生物。
+sponge microbiome|海绵微生物组|Study system|3|sponge-associated microbiome|marine microbiome;symbiosis|海绵体内外相关的微生物群落，常涉及天然产物和氮硫循环。
+coral microbiome|珊瑚微生物组|Study system|3|coral-associated microbiome|holobiont;marine microbiome|与珊瑚宿主及其黏液、组织和骨骼相关的微生物集合。
+phycosphere|藻际|Soil environment|3|algal phycosphere|microalgae;microbial interaction|藻类细胞周围受其分泌物影响的微环境，类似水体中的根际概念。
+plastisphere|塑料际|Soil environment|3|plastic-associated microbiome|biofilm;marine debris|塑料表面形成的微生物栖息环境和生物膜群落。
+hydrothermal vent|海底热液口|Study system|3|vent ecosystem|chemolithoautotroph;deep sea|海底喷出高温还原性流体的环境，是化能自养微生物的重要栖息地。
+cold seep|冷泉|Study system|3|methane seep|methane oxidation;sulfate reduction|富含甲烷或硫化物的低温海底渗漏环境，常支持化能合成生态系统。
+oxygen minimum zone|最低氧带|Study system|4|OMZ|anammox;denitrification|水体中溶解氧极低的层带，是海洋氮损失和厌氧过程活跃区域。
+deep biosphere|深部生物圈|Study system|4|subsurface biosphere|sediment;low energy|海底沉积物、岩石或地下深处的微生物栖息系统，常处于低能量和慢生长状态。
+hadal zone|超深渊带|Study system|2|hadal trench|deep sea;pressure|水深约 6000 米以下的海洋深渊环境，具有高压、低温和特殊有机质输入。
+mesopelagic zone|中层带|Study system|3|twilight zone|biological pump;marine microbiome|约 200 到 1000 米深的弱光海洋层，是颗粒有机碳再矿化的重要区域。
+bathypelagic zone|深层带|Study system|2|midnight zone|deep sea;microbial respiration|约 1000 到 4000 米深的黑暗海洋层，微生物主要依赖下沉有机质和化学能。
+pelagic zone|远洋水层|Study system|2|open water column|bacterioplankton;marine microbiome|远离海底和海岸的水体环境，是浮游微生物生活的主体空间。
+benthic zone|底栖带|Study system|2|seafloor zone|sediment;biofilm|水体底部及沉积物表层环境，常发生强烈有机质分解和氧化还原分层。
+sediment-water interface|沉积物-水界面|Study system|4|SWI|redox gradient;nutrient flux|沉积物和上覆水接触的界面，是氧、养分和微生物过程强烈耦合的位置。
+biological pump|生物泵|Biogeochemical functions|4|ocean biological carbon pump|marine snow;carbon export|海洋生物把表层固定的碳转移到深层水体和沉积物的过程。
+microbial pump|微生物碳泵|Biogeochemical functions|4|microbial carbon pump|dissolved organic matter;refractory carbon|微生物把易降解有机碳转化为较难降解溶解有机碳的过程。
+dissolved organic matter|溶解性有机质|Soil chemistry|5|DOM|dissolved organic carbon;microbial loop|能通过滤膜、以溶解或胶体状态存在的有机质，是微生物可利用碳和养分的重要来源。
+particulate organic carbon|颗粒有机碳|Soil chemistry|4|POC|marine snow;particulate organic matter|以颗粒形式存在的有机碳，可通过沉降或团聚体形成参与碳输出和保存。
+refractory dissolved organic carbon|难降解溶解有机碳|Soil chemistry|3|RDOC|microbial pump;DOM|在环境中周转很慢、难被微生物快速利用的溶解有机碳组分。
+labile dissolved organic matter|易降解溶解有机质|Soil chemistry|4|labile DOM|microbial respiration;root exudate|容易被微生物快速吸收和分解的溶解有机质。
+chromophoric dissolved organic matter|有色溶解有机质|Soil chemistry|3|CDOM|DOM;photochemistry|能够吸收光的溶解有机质组分，影响水体光环境和光化学反应。
+transparent exopolymer particles|透明胞外聚合物颗粒|Soil environment|3|TEP|marine snow;EPS|由多糖等胞外聚合物形成的透明颗粒，是海雪和微生物附着的重要基质。
+extracellular vesicle|胞外囊泡|Functional genes|3|EV|cell communication;outer membrane vesicle|细胞释放到外部的小囊泡，可携带蛋白、脂质、DNA 或信号分子。
+virus-like particle|病毒样颗粒|Taxa|3|VLP|virus;marine microbiome|形态类似病毒的颗粒，常用于显微计数海洋或土壤病毒丰度。
+lysogenic cycle|溶原周期|Ecology|3|lysogeny|prophage;bacteriophage|噬菌体基因组整合或稳定存在于宿主中、暂不裂解宿主的生活史阶段。
+lytic cycle|裂解周期|Ecology|3|viral lysis|bacteriophage;viral shunt|病毒复制并裂解宿主细胞、释放新病毒颗粒的生活史阶段。
+bacteriophage|噬菌体|Taxa|4|phage|virus;bacteria|感染细菌的病毒，是调控微生物群落和基因转移的重要因子。
+viral auxiliary metabolic gene|病毒辅助代谢基因|Functional genes|3|AMG|virus;host metabolism|病毒基因组中可能调节宿主代谢、帮助病毒复制的代谢相关基因。
+cyanophage|蓝细菌噬菌体|Taxa|3|cyanobacterial phage|cyanobacteria;virus|感染蓝细菌的噬菌体，可影响海洋初级生产和养分循环。
+protist grazing|原生生物摄食|Ecology|3|grazing by protists|top-down control;bacteria|原生生物摄食细菌或小型微生物的过程，是微生物死亡和养分再循环的重要路径。
+top-down control|自上而下控制|Ecology|3|predation control|protist grazing;virus|捕食、病毒裂解等高营养级过程对微生物群落的控制。
+bottom-up control|自下而上控制|Ecology|3|resource control|nutrient limitation;carbon availability|资源、养分和环境条件对微生物群落结构和活性的控制。
+grazing pressure|摄食压力|Ecology|3|predation pressure|protist grazing;microbial mortality|捕食者对微生物群体造成的消耗强度。
+mixoplankton|混合营养浮游生物|Microbial guilds|2|mixotrophic plankton|phototroph;phagotrophy|同时具备光合和摄食或异养能力的浮游生物类群。
+diatom|硅藻|Taxa|3|diatoms|phytoplankton;silica|具有硅质细胞壁的光合微藻，是水体初级生产和碳输出的重要贡献者。
+dinoflagellate|甲藻|Taxa|3|dinoflagellates|phytoplankton;harmful algal bloom|具有两条鞭毛的微型真核藻类，包括光合、异养和共生类型。
+coccolithophore|颗石藻|Taxa|2|coccolithophores|calcification;marine carbon|形成碳酸钙鳞片的海洋微藻，与碳酸盐泵和海洋碳循环有关。
+microalgae|微藻|Taxa|3|microalga|phytoplankton;photosynthesis|显微尺度的光合真核生物或蓝细菌类群，是水体初级生产基础。
+actinomycete|放线菌|Taxa|4|actinomycetes|Streptomyces;secondary metabolite|具有丝状生长特征的细菌类群，许多成员产生抗生素和其他天然产物。
+Streptomyces|链霉菌属|Taxa|4|Streptomyces spp.|actinomycete;antibiotic biosynthesis|放线菌中重要属，因产生大量抗生素和次级代谢产物而经典。
+Micromonospora|小单孢菌属|Taxa|3|Micromonospora spp.|actinomycete;natural product|常见放线菌属之一，可产生多种生物活性天然产物。
+Salinispora|盐孢菌属|Taxa|3|Salinispora spp.|marine actinomycete;natural product|海洋放线菌属，以产生独特天然产物和药物先导化合物而受到关注。
+natural product|天然产物|Functional genes|3|microbial natural product|secondary metabolite;BGC|生物产生的具有特定结构和活性的化合物，许多抗生素和信号分子属于此类。
+antibiotic biosynthesis|抗生素生物合成|Functional genes|3|antibiotic production|secondary metabolite;BGC|微生物通过特定基因簇合成抗生素类次级代谢物的过程。
+secondary metabolism|次级代谢|Biogeochemical functions|3|specialized metabolism|secondary metabolite;stress|不直接支撑基础生长但影响竞争、防御、信号和适应的代谢活动。
+allelopathy|化感作用|Ecology|3|chemical interference|secondary metabolite;competition|一种生物释放化学物质影响另一种生物生长或行为的作用。
+antimicrobial resistance|抗微生物药物抗性|Functional genes|4|AMR|resistome;antibiotic|微生物抵抗抗生素或其他抗微生物物质抑制的能力。
+resistome|抗性组|Omics|4|antibiotic resistance gene pool|AMR;metagenomics|样品或群落中所有抗性基因及其潜在传播元件的集合。
+pathogenicity island|致病岛|Omics|3|PAI|virulence factor;horizontal gene transfer|细菌基因组中富含毒力基因、常由水平转移获得的 DNA 区域。
+mobile genetic element|可移动遗传元件|Omics|4|MGE|transposon;plasmid|能够在基因组内或细胞间移动的 DNA 元件，促进基因传播和适应。
+plasmidome|质粒组|Omics|3|plasmid community|plasmid;mobile genetic element|一个样品或群落中质粒遗传物质的集合。
+integrative conjugative element|整合接合元件|Omics|3|ICE|conjugation;mobile genetic element|能整合到染色体并通过接合转移的可移动遗传元件。
