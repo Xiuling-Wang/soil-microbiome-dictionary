@@ -1,6 +1,6 @@
 # 土壤微生物生态学词典
 
-这是一个面向土壤微生物生态、环境梯度、eDNA/iDNA、扩增子和宏基因组分析的本地网页词典。词条解释是人工整理的，来源频次由脚本从本地 `/Users/xwang/Academia` 和 `/Users/xwang/Zotero/storage` 扫描得到。默认聚焦文稿、说明文件和脚本，并跳过大型数据/分析输出目录。
+这是一个面向土壤微生物生态、环境梯度、eDNA/iDNA、扩增子和宏基因组分析的本地网页词典。词条解释是人工整理的，来源频次由脚本从本地 `/Users/xwang/Academia` 和 `/Users/xwang/Zotero/storage` 扫描得到。默认聚焦文稿、说明文件和脚本，并跳过大型数据/分析输出目录。部分扩展词参考了 `/Users/xwang/Book教材课程/Microorganism` 下的微生物学、土壤微生物学和海洋微生物组教材，但释义使用自写短解释，不摘录教材原文。
 
 ## 使用方式
 
@@ -142,7 +142,7 @@ python3 scripts/build_terms.py --include-tables
 
 - `data/extra_terms.psv`
 
-新增词条优先写入 `data/extra_terms.psv`，再运行 `python3 scripts/build_terms.py`。
+新增词条优先写入 `data/extra_terms.psv`，再运行 `python3 scripts/build_terms.py`。`definition` 列是可选短定义；旧格式行没有这个列也能继续生成。
 
 ## 维护原则
 

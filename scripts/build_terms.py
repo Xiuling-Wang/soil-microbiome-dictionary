@@ -182,6 +182,44 @@ ABBREVIATIONS = {
             ("R", "Reaction", "反应"),
         ],
     },
+    "FISH": {
+        "fullName": "Fluorescence In Situ Hybridization",
+        "zhFullName": "荧光原位杂交",
+        "parts": [
+            ("F", "Fluorescence", "荧光"),
+            ("I", "In Situ", "原位"),
+            ("S", "Situ", "位置/原位语境"),
+            ("H", "Hybridization", "杂交"),
+        ],
+    },
+    "CUE": {
+        "fullName": "Carbon Use Efficiency",
+        "zhFullName": "碳利用效率",
+        "parts": [
+            ("C", "Carbon", "碳"),
+            ("U", "Use", "利用"),
+            ("E", "Efficiency", "效率"),
+        ],
+    },
+    "ROS": {
+        "fullName": "Reactive Oxygen Species",
+        "zhFullName": "活性氧",
+        "parts": [
+            ("R", "Reactive", "活性的"),
+            ("O", "Oxygen", "氧"),
+            ("S", "Species", "物种/化学种"),
+        ],
+    },
+    "VBNC": {
+        "fullName": "Viable But Nonculturable",
+        "zhFullName": "存活但不可培养状态",
+        "parts": [
+            ("V", "Viable", "仍然存活"),
+            ("B", "But", "但是"),
+            ("N", "Non-", "不能/非"),
+            ("C", "Culturable", "可培养"),
+        ],
+    },
     "dbRDA": {
         "fullName": "distance-based Redundancy Analysis",
         "zhFullName": "距离约束冗余分析",
@@ -451,7 +489,7 @@ def read_extra_terms(path: Path) -> list[Term]:
         aliases = split_list(item.get("aliases", ""))
         description = CATEGORY_DESCRIPTIONS.get(category, "这是土壤微生物生态学和数据分析中的相关术语。")
         related_text = "、".join(related[:3]) if related else "你的研究主题"
-        definition = f"{term}（{zh}）属于{category}术语。{description}"
+        definition = item.get("definition", "").strip() or f"{term}（{zh}）属于{category}术语。{description}"
         context = f"在你的土壤微生物生态、eDNA/iDNA、扩增子或宏基因组项目中，它常与{related_text}一起出现，可帮助解释样品差异、环境梯度或功能潜力。"
         if category in {"Biogeochemical functions", "Functional genes", "Functional guilds", "Microbial guilds"}:
             note = "如果证据来自 DNA 或宏基因组，建议写作功能潜力、编码能力或候选机制，不要直接写成过程速率或实际活性。"
@@ -547,7 +585,10 @@ def record_for(entry: Term, academia_text: str, zotero_text: str) -> dict:
     encyclopedia = encyclopedia_for(entry)
     abbreviation = abbreviation_for(entry)
     plain_explanation = encyclopedia["plainExplanation"]
-    if abbreviation and entry.term in {"DNA", "ASV", "OTU", "ITS", "PCR", "dbRDA", "PERMANOVA", "VIF", "FDR", "PCA", "PCoA", "NMDS", "qPCR"}:
+    if abbreviation and (
+        entry.term in {"DNA", "ASV", "OTU", "ITS", "PCR", "FISH", "CUE", "ROS", "VBNC", "dbRDA", "PERMANOVA", "VIF", "FDR", "PCA", "PCoA", "NMDS", "qPCR"}
+        or abbreviation["short"] in {"PCR", "FISH", "CUE", "ROS", "VBNC"}
+    ):
         plain_explanation = f"{abbreviation['short']} = {abbreviation['fullName']}（{abbreviation['zhFullName']}）。{plain_explanation}"
     return {
         "id": term_id(entry.term),

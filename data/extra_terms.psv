@@ -1,4 +1,4 @@
-term|zh|category|importance|aliases|related
+term|zh|category|importance|aliases|related|definition
 DNA|脱氧核糖核酸|Omics|5|Deoxyribonucleic Acid|eDNA;iDNA;DNA extraction
 Hellinger transformation|Hellinger 转换|Statistics|5|Hellinger transform|Bray-Curtis;dbRDA
 Wisconsin standardization|Wisconsin 标准化|Statistics|4|Wisconsin double standardization|community matrix;vegan
@@ -372,3 +372,85 @@ lithic microhabitat|岩石微生境|Study system|3|lithic habitat|Atacama Desert
 microbial hotspot|微生物热点|Ecology|3|hotspot|resource patch;microbial community
 bioweathering|生物风化|Biogeochemical functions|4|biological weathering|silicate weathering;microbes
 desert soil|荒漠土壤|Study system|4|desert soils|arid;hyperarid
+active transport|主动运输|Ecology|3|active uptake|membrane transport;nutrient uptake|细胞利用能量把离子或小分子逆浓度梯度转运，是理解营养限制和离子胁迫下微生物生长的基础概念。
+adaptive immunity|适应性免疫|Ecology|2|acquired immunity|pathogen;host interaction|由特异性识别和免疫记忆构成的宿主防御系统，在环境微生物词典中主要作为病原微生物和宿主互作背景词。
+aerobic respiration|好氧呼吸|Biogeochemical functions|4|oxic respiration|oxygen;electron acceptor|以氧作为末端电子受体的能量代谢过程，是解释氧化土壤和表层环境中有机碳分解的重要概念。
+anaerobic respiration|厌氧呼吸|Biogeochemical functions|4|anaerobic energy metabolism|anoxic;electron acceptor|在缺氧环境中使用硝酸盐、铁、硫酸盐或二氧化碳等电子受体的呼吸过程。
+anoxygenic photosynthesis|不产氧光合作用|Biogeochemical functions|4|anoxygenic phototrophy|phototroph;bacteriochlorophyll|利用光能但不以水为电子供体、也不释放氧气的光合代谢，在硫循环和缺氧光照环境中很重要。
+autotrophy|自养|Microbial guilds|4|autotrophic growth|carbon fixation;chemolithotrophy|以二氧化碳等无机碳作为主要碳源的生长方式，可由光能或无机化学能驱动。
+auxotroph|营养缺陷型|Microbial guilds|2|auxotrophy|cross-feeding;syntrophy|不能自行合成某些必需代谢物、需要从环境或其他微生物获得的生物型。
+bacteriochlorophyll|细菌叶绿素|Functional genes|3|bacterial chlorophyll|anoxygenic photosynthesis;phototroph|存在于光合细菌中的捕光色素，常提示不产氧光合作用相关的光能利用潜力。
+bacteriocin|细菌素|Functional genes|3|antimicrobial peptide|competition;secondary metabolite|细菌产生的抑菌蛋白或肽类物质，反映微生物之间的竞争和拮抗作用。
+basal respiration|基础呼吸|Biogeochemical functions|4|soil basal respiration|microbial respiration;soil organic matter|不额外添加底物条件下测得的土壤呼吸，常作为微生物活性和可分解碳供应的粗略指标。
+biocontrol|生物防治|Microbial guilds|3|biological control|pathogen;siderophore|利用微生物或其代谢产物抑制病原、害虫或不利生物的过程。
+biomineralization|生物矿化|Biogeochemical functions|4|microbial mineral precipitation|mineral;microbe-mineral interaction|生物活动促进矿物沉淀、溶解或转化的过程，连接微生物代谢与土壤矿物形成。
+bioremediation|生物修复|Biogeochemical functions|4|microbial remediation|contaminant;redox|利用微生物代谢降解、固定或转化污染物的环境修复策略。
+biosurfactant|生物表面活性剂|Functional genes|3|microbial surfactant|biofilm;hydrocarbon degradation|微生物产生的降低表面张力的代谢物，可影响疏水底物利用、迁移和生物膜形成。
+chemolithoautotroph|化能无机自养微生物|Microbial guilds|4|chemolithoautotrophic microbe|chemolithotrophy;carbon fixation|通过氧化无机电子供体获得能量并固定二氧化碳的微生物。
+chemoorganotroph|化能有机营养微生物|Microbial guilds|4|chemoorganotrophic microbe|organic carbon;heterotrophy|通过氧化有机化合物获得能量和电子的微生物，是土壤有机质分解中的主体类群之一。
+chemoorganotrophy|化能有机营养|Biogeochemical functions|4|chemoorganotrophic metabolism|organic matter;microbial respiration|以有机物作为能量和电子来源的代谢方式，支撑大多数异养微生物的生长。
+cometabolism|共代谢|Biogeochemical functions|3|co-metabolism|bioremediation;enzyme|微生物在利用一种底物生长时顺带转化另一种不能直接支持生长的化合物。
+competence|感受态|Sequencing workflow|2|natural competence|horizontal gene transfer;DNA uptake|细胞能够摄取外源 DNA 的状态，是转化和水平基因转移的前提。
+dark carbon fixation|暗碳固定|Biogeochemical functions|4|dark CO2 fixation|chemolithoautotrophy;subsurface soil|不依赖光照的二氧化碳固定过程，常由化能自养微生物在土壤或沉积物中完成。
+ectomycorrhiza|外生菌根|Microbial guilds|4|ectomycorrhizal fungi|mycorrhizal fungi;root|真菌菌丝包裹植物根尖并形成菌套和哈蒂氏网的共生类型，常见于森林生态系统。
+electron acceptor|电子受体|Biogeochemical functions|5|terminal electron acceptor|redox;anaerobic respiration|在氧化还原反应中接受电子的物质，决定缺氧土壤中硝酸盐、铁、硫酸盐或二氧化碳等过程的方向。
+electron donor|电子供体|Biogeochemical functions|5|reducing substrate|redox;energy metabolism|在氧化还原反应中提供电子的物质，常决定微生物可获得的能量来源。
+endospore|内生孢子|Microbial guilds|3|bacterial spore|stress tolerance;Firmicutes|部分细菌形成的高度耐受休眠结构，可在干旱、热、辐射或营养贫乏条件下长期存活。
+enzyme kinetics|酶动力学|Statistics|3|Michaelis-Menten kinetics|enzyme activity;substrate affinity|描述酶反应速率如何随底物浓度变化的框架，可用于解释 Vmax、Km 和底物限制。
+eutrophication|富营养化|Biogeochemical functions|3|nutrient enrichment|nitrogen;phosphorus|氮、磷等营养盐过量输入导致初级生产和微生物过程异常增强的生态状态。
+facultative anaerobe|兼性厌氧微生物|Microbial guilds|3|facultative anaerobic microbe|oxygen;anaerobic respiration|既能在有氧条件下生长，也能在缺氧条件下切换到发酵或厌氧呼吸的微生物。
+fermentation|发酵|Biogeochemical functions|4|fermentative metabolism|anaerobic;organic acids|不使用外部电子受体、通过有机中间体再氧化 NADH 的能量代谢方式。
+flocculation|絮凝|Soil chemistry|3|floc formation|aggregation;colloid|胶体或细胞颗粒聚集成絮状团块的过程，会影响土壤结构、沉降和微生物附着。
+fluorescence in situ hybridization|荧光原位杂交|Sequencing workflow|4|FISH|phylogenetic probe;microscopy|用荧光标记探针在原位识别特定微生物或基因信号的显微技术。
+genome mining|基因组挖掘|Functional annotation|4|biosynthetic gene cluster mining|secondary metabolite;metagenomics|从基因组或宏基因组序列中寻找潜在功能基因簇、代谢途径或天然产物线索的方法。
+hydrolytic enzyme|水解酶|Functional genes|4|hydrolase|extracellular enzyme activity;organic matter|通过加水断裂大分子化学键的酶类，是有机质初步分解和养分释放的重要功能组。
+microbial carbon use efficiency|微生物碳利用效率|Biogeochemical functions|5|CUE;carbon use efficiency|microbial growth;respiration|微生物把吸收碳分配到生物量增长而不是呼吸损失的比例，是连接分解和碳稳定化的关键参数。
+microbial loop|微食物环|Ecology|3|microbial food loop|dissolved organic carbon;bacterioplankton|微生物吸收溶解有机物并把碳和养分重新带回食物网的过程，在水体和海洋微生物组中尤其重要。
+microbial mat|微生物席|Microbial guilds|3|microbial mat community|cyanobacteria;redox gradient|由多层微生物群落构成的膜状结构，常形成明显的光、氧和硫化物梯度。
+microbial respiration|微生物呼吸|Biogeochemical functions|5|soil respiration|CO2;organic matter decomposition|微生物分解底物并释放二氧化碳或使用其他电子受体获得能量的过程。
+microcosm|微宇宙实验|Sequencing workflow|3|microcosm experiment|incubation;controlled experiment|在可控小体系中模拟土壤、沉积物或水体环境的实验设计。
+mixotroph|混合营养微生物|Microbial guilds|3|mixotrophy|autotrophy;heterotrophy|能在不同条件下组合使用自养和异养资源的微生物或生态策略。
+organotroph|有机营养微生物|Microbial guilds|3|organotrophic microbe|organic carbon;chemoorganotrophy|以有机化合物作为电子供体的微生物类群。
+osmolyte|渗透调节物质|Soil chemistry|3|compatible solute|salinity;drought stress|细胞用于平衡渗透压、保护蛋白和膜结构的小分子物质。
+pathogen|病原微生物|Microbial guilds|2|microbial pathogen|disease;host|能够导致宿主疾病的微生物，在土壤和植物根际研究中常与抑病性和生物防治相连。
+phototroph|光能营养微生物|Microbial guilds|3|phototrophic microbe|photosynthesis;cyanobacteria|利用光能作为能量来源的微生物，包括产氧和不产氧光合类群。
+polymerase chain reaction|聚合酶链式反应|Sequencing workflow|5|PCR|amplicon sequencing;primer|通过循环变性、退火和延伸扩增特定 DNA 片段的基础分子生物学技术。
+quorum sensing|群体感应|Ecology|3|cell-cell signaling|biofilm;secondary metabolite|微生物通过小分子信号感知群体密度并调控生物膜、毒力或代谢表达的机制。
+reactive oxygen species|活性氧|Soil chemistry|3|ROS|oxidative stress;redox|具有高反应性的含氧分子或自由基，可造成氧化胁迫，也参与矿物和有机质反应。
+reductive dehalogenation|还原脱卤|Biogeochemical functions|3|organohalide respiration|bioremediation;anaerobic respiration|在还原条件下移除有机卤代物中的卤素，是污染物厌氧降解的重要途径。
+rhizodeposition|根际沉积|Soil environment|4|root-derived carbon|root exudate;rhizosphere|植物根系向周围土壤释放可溶性碳、黏液、脱落细胞和残体的过程。
+root exudate|根系分泌物|Soil environment|5|root exudates|rhizosphere;labile carbon|植物根释放到根际的可溶性有机物，是驱动根际微生物富集和功能变化的直接资源。
+secondary metabolite|次级代谢产物|Functional genes|4|specialized metabolite|biosynthetic gene cluster;genome mining|不直接构成基础生长但影响竞争、信号、防御或互作的微生物代谢产物。
+siderophore|铁载体|Functional genes|4|iron chelator|iron;biocontrol|微生物分泌的高亲和力铁结合分子，可促进铁获取并影响竞争和植物互作。
+syntrophy|互营共生|Ecology|4|syntrophic interaction|anaerobic;cross-feeding|两个或多个微生物通过代谢产物交换共同完成单独难以进行的反应。
+terminal electron acceptor|末端电子受体|Biogeochemical functions|5|TEA|redox;anaerobic respiration|呼吸链末端接受电子的物质，决定氧化还原序列和缺氧环境中的主导代谢。
+turnover time|周转时间|Statistics|3|residence time|soil organic matter;decomposition|一个库中物质被更新或替换所需的平均时间，常用于解释碳、氮和微生物生物量动态。
+viable but nonculturable|存活但不可培养状态|Microbial guilds|3|VBNC|stress;cultivation bias|微生物仍具活性但不能在常规培养条件下形成菌落的状态。
+viruses|病毒|Taxa|3|virus|viral shunt;phage|依赖宿主复制的非细胞遗传实体，可通过裂解、基因转移和宿主调控影响微生物群落。
+viral shunt|病毒旁路|Ecology|3|virus-mediated lysis|microbial loop;dissolved organic matter|病毒裂解释放细胞内容物，把颗粒态生物量转回溶解有机质库的过程。
+nitrite-oxidizing bacteria|亚硝酸盐氧化细菌|Functional guilds|5|NOB|nitrite oxidation;Nitrospirae|把亚硝酸盐氧化为硝酸盐的功能类群，是硝化过程的第二步主体。
+methane oxidation|甲烷氧化|Biogeochemical functions|4|methanotrophy|methanotroph;greenhouse gas|微生物把甲烷氧化为甲醇、甲醛并继续代谢的过程，可降低甲烷排放。
+iron-oxidizing bacteria|铁氧化细菌|Functional guilds|4|Fe-oxidizing bacteria|iron;redox|利用亚铁氧化获得能量或参与铁循环的微生物类群。
+extracellular enzyme activity|胞外酶活性|Functional genes|5|EEA|hydrolytic enzyme;soil organic matter|微生物分泌到细胞外的酶对有机质底物的潜在分解能力。
+enzyme stoichiometry|酶化学计量|Statistics|4|ecoenzymatic stoichiometry|carbon;nitrogen;phosphorus|用不同元素获取相关酶活性的比例推断微生物对碳、氮、磷资源限制的相对需求。
+priming effect|激发效应|Biogeochemical functions|5|soil priming|root exudate;soil organic matter|新鲜碳输入改变原有土壤有机质分解速率的现象，可为正激发或负激发。
+CUE|碳利用效率|Biogeochemical functions|5|carbon use efficiency;microbial carbon use efficiency|microbial growth;respiration|CUE 表示微生物吸收的碳有多少进入生物量而不是以呼吸形式损失。
+marine snow|海雪|Soil environment|3|marine aggregates|particle-associated bacteria;microbial loop|海洋中由有机碎屑、胶体和微生物组成的下沉颗粒，是海洋碳输出的重要载体。
+particle-associated bacteria|颗粒附着细菌|Microbial guilds|3|particle-attached bacteria|marine snow;biofilm|附着在有机或矿物颗粒表面的细菌，常具有较强的大分子分解和互作特征。
+free-living bacteria|自由生活细菌|Microbial guilds|3|planktonic bacteria|bacterioplankton;marine microbiome|不附着在颗粒或宿主上的细菌，在水体和孔隙水中以悬浮状态生活。
+bacterioplankton|细菌浮游生物|Microbial guilds|3|planktonic bacteria|marine microbiome;microbial loop|生活在水体中的细菌群落，是海洋和湖泊微食物环的核心组成。
+picocyanobacteria|微微型蓝细菌|Taxa|3|picocyanobacterium|Prochlorococcus;Synechococcus|体型很小的蓝细菌类群，是许多海洋系统中重要的光合微生物。
+Prochlorococcus|原绿球藻|Taxa|3|Prochlorococcus spp.|picocyanobacteria;marine microbiome|开放海洋中极为丰富的微型蓝细菌，是海洋初级生产的重要贡献者。
+Synechococcus|聚球藻|Taxa|3|Synechococcus spp.|picocyanobacteria;cyanobacteria|广泛分布于海洋和淡水的蓝细菌类群，常用于理解光合微生物生态位分化。
+SAR11|SAR11 类群|Taxa|3|Pelagibacterales|bacterioplankton;oligotroph|海洋中极高丰度的寡营养细菌谱系，代表低营养环境下的小基因组生活策略。
+Roseobacter|玫瑰杆菌类群|Taxa|3|Roseobacter clade|marine microbiome;sulfur cycling|海洋中常见的异养细菌类群，参与有机硫、藻类互作和颗粒降解。
+Alteromonas|交替单胞菌属|Taxa|2|Alteromonas spp.|marine bacteria;copiotroph|海洋中常见的富营养响应型细菌，常在有机质脉冲后快速增长。
+Vibrio|弧菌属|Taxa|2|Vibrio spp.|pathogen;marine microbiome|海洋和河口环境中常见的细菌属，包括自由生活、共生和病原型成员。
+Acidobacteriota|酸杆菌门|Taxa|4|Acidobacteria|soil bacteria;oligotroph|土壤中常见且多样的细菌门，常与酸性、寡营养或慢生长策略相关。
+Gemmatimonadota|芽单胞菌门|Taxa|3|Gemmatimonadetes|soil bacteria;dry soil|常见于土壤的细菌门，在干旱或低水分环境中经常被报道。
+mycorrhizal fungi|菌根真菌|Microbial guilds|5|mycorrhizae|root;plant-microbe interaction|与植物根形成互利共生、帮助吸收养分并获得植物碳的真菌类群。
+arbuscular mycorrhiza|丛枝菌根|Microbial guilds|5|AM fungi;arbuscular mycorrhizal fungi|root;phosphorus|真菌进入根皮层细胞形成丛枝结构的菌根类型，常与植物磷获取有关。
+glomalin|球囊霉素相关土壤蛋白|Soil chemistry|3|glomalin-related soil protein|arbuscular mycorrhiza;soil aggregation|常与丛枝菌根真菌相关的土壤蛋白类指标，常被用来讨论团聚体和碳稳定。
+dissolved organic phosphorus|溶解性有机磷|Soil chemistry|4|DOP|phosphorus;organic matter|溶解态有机磷化合物库，可被酶解或矿化后成为微生物和植物可利用磷源。
+labile carbon|易分解碳|Soil chemistry|5|labile organic carbon|root exudate;microbial respiration|容易被微生物快速利用和分解的有机碳组分。
+recalcitrant organic matter|难分解有机质|Soil chemistry|4|recalcitrant carbon|soil organic matter;turnover time|结构复杂或受矿物保护而不易被微生物分解的有机质组分。
