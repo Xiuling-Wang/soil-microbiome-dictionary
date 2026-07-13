@@ -1,4 +1,4 @@
-const CACHE_NAME = "soil-microbiome-dictionary-v8";
+const CACHE_NAME = "soil-microbiome-dictionary-v9";
 const OFFLINE_ASSETS = [
   "./",
   "./index.html",

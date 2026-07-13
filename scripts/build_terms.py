@@ -164,6 +164,25 @@ ALIAS_REMOVALS = {
 }
 
 
+# Web Speech engines frequently collapse uppercase strings into words or
+# numbers. These overrides cover common names that researchers pronounce as
+# words; every other primary abbreviation is spelled one character at a time.
+PRONUNCIATION_OVERRIDES = {
+    "COG": "cog",
+    "DADA2": "dada two",
+    "DNA-SIP": "D. N. A. S. I. P.",
+    "DRAM": "dram",
+    "GTDB-Tk": "G. T. D. B. toolkit",
+    "KEGG orthology": "keg orthology",
+    "MAGs": "mags",
+    "MIMAG": "my mag",
+    "PERMANOVA": "per manova",
+    "PERMDISP": "perm disp",
+    "PFAM": "P fam",
+    "QIIME 2": "chime two",
+}
+
+
 @dataclass(frozen=True)
 class Term:
     term: str
@@ -1161,6 +1180,29 @@ def abbreviation_for(entry: Term) -> dict | None:
     return None
 
 
+def pronunciation_for(entry: Term, abbreviation: dict | None) -> str:
+    override = PRONUNCIATION_OVERRIDES.get(entry.term)
+    if override:
+        return override
+    if not abbreviation:
+        return entry.term
+
+    term_token = re.sub(r"[^a-z0-9]", "", entry.term.lower())
+    short_token = re.sub(r"[^a-z0-9]", "", abbreviation["short"].lower())
+    is_primary_abbreviation = term_token in {short_token, f"{short_token}s"}
+    if not is_primary_abbreviation:
+        return entry.term
+
+    characters = re.findall(r"[A-Za-z]|\d+", abbreviation["short"])
+    spoken = []
+    for character in characters:
+        if character.isdigit():
+            spoken.append(character)
+        else:
+            spoken.append(f"{character.upper()}.")
+    return " ".join(spoken)
+
+
 def record_for(entry: Term, academia_counts: dict[str, int], zotero_counts: dict[str, int]) -> dict:
     aliases = list(dict.fromkeys((entry.term, *entry.aliases)))
     if entry.term == "Mantel test":
@@ -1175,7 +1217,7 @@ def record_for(entry: Term, academia_counts: dict[str, int], zotero_counts: dict
     return {
         "id": entry_id,
         "term": entry.term,
-        "pronunciation": entry.term,
+        "pronunciation": pronunciation_for(entry, abbreviation),
         "zh": entry.zh,
         "category": entry.category,
         "importance": entry.importance,

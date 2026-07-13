@@ -7,6 +7,12 @@ const state = {
   query: "",
 };
 
+const speechState = {
+  voices: [],
+  runId: 0,
+  speakingTermId: null,
+};
+
 const listEl = document.querySelector("#termList");
 const searchEl = document.querySelector("#searchInput");
 const termCountEl = document.querySelector("#termCount");
@@ -31,6 +37,29 @@ const categoryLabels = {
   "Microbial guilds": "微生物类群",
   "Biogeochemical functions": "生物地化",
   "Study system": "研究区与生态系统",
+};
+
+const voicePreferences = {
+  "en-US": [
+    "Samantha",
+    "Ava",
+    "Zoe",
+    "Allison",
+    "Google US English",
+    "Microsoft Aria",
+    "Microsoft Jenny",
+    "Karen",
+    "Daniel",
+  ],
+  "zh-CN": [
+    "Tingting",
+    "Yu-shu",
+    "Meijia",
+    "Xiaoxiao",
+    "Yunxi",
+    "Google 普通话",
+    "Microsoft Xiaoxiao",
+  ],
 };
 
 function escapeHtml(value) {
@@ -144,10 +173,13 @@ function renderList() {
                     <p>${escapeHtml(term.plainExplanation || term.definition)}</p>
                   </section>
                   <div class="term-actions">
-                    <button class="icon-button" data-speak="${escapeHtml(term.id)}" type="button" title="发音">🔊 发音</button>
-                    <a class="link-button" href="${escapeHtml(term.links.wikipedia)}" target="_blank" rel="noreferrer">Wikipedia</a>
-                    <a class="link-button" href="${escapeHtml(term.links.baidu)}" target="_blank" rel="noreferrer">百度</a>
-                    <a class="link-button" href="${escapeHtml(term.links.bilibili)}" target="_blank" rel="noreferrer">Bilibili</a>
+                    <button class="icon-button" data-speak="${escapeHtml(term.id)}" type="button" title="朗读英文和中文">
+                      <span class="speaker-mark" aria-hidden="true">▶</span>
+                      <span class="speech-label">朗读英文 + 中文</span>
+                    </button>
+                    <a class="link-button" href="${escapeHtml(term.links.wikipedia)}" target="_blank" rel="noreferrer">Wikipedia ↗</a>
+                    <a class="link-button" href="${escapeHtml(term.links.baidu)}" target="_blank" rel="noreferrer">百度 ↗</a>
+                    <a class="link-button" href="${escapeHtml(term.links.bilibili)}" target="_blank" rel="noreferrer">Bilibili ↗</a>
                   </div>
                 </div>
               `
@@ -181,15 +213,118 @@ function speakSelected() {
   speakTerm(state.selectedId);
 }
 
+function refreshVoices() {
+  if (!("speechSynthesis" in window)) return;
+  speechState.voices = window.speechSynthesis.getVoices();
+}
+
+function preferredVoice(locale) {
+  refreshVoices();
+  const language = locale.split("-")[0].toLowerCase();
+  const preferredNames = voicePreferences[locale] || [];
+  const candidates = speechState.voices.filter((voice) => voice.lang.toLowerCase().startsWith(language));
+  if (!candidates.length) return null;
+
+  return candidates
+    .map((voice) => {
+      const voiceLocale = voice.lang.toLowerCase();
+      const name = voice.name.toLowerCase();
+      const preferredIndex = preferredNames.findIndex((item) => name.includes(item.toLowerCase()));
+      let score = voiceLocale === locale.toLowerCase() ? 100 : 40;
+      if (locale === "zh-CN" && (voiceLocale.startsWith("zh-cn") || voiceLocale.startsWith("zh-hans"))) score += 50;
+      if (preferredIndex >= 0) score += 90 - preferredIndex;
+      if (voice.localService) score += 8;
+      if (voice.default) score += 4;
+      if (name.includes("compact") || name.includes("novelty")) score -= 30;
+      return { voice, score };
+    })
+    .sort((a, b) => b.score - a.score)[0].voice;
+}
+
+function isPrimaryAbbreviation(term) {
+  const short = term.abbreviation?.short;
+  if (!short) return false;
+  const termToken = term.term.replace(/[^a-z0-9]/gi, "").toLowerCase();
+  const shortToken = short.replace(/[^a-z0-9]/gi, "").toLowerCase();
+  return termToken === shortToken || termToken === `${shortToken}s`;
+}
+
+function speechPlanFor(term) {
+  const plan = [
+    {
+      text: term.pronunciation || term.term,
+      lang: "en-US",
+      rate: 0.9,
+    },
+  ];
+
+  if (isPrimaryAbbreviation(term) && term.abbreviation.fullName) {
+    plan.push({
+      text: term.abbreviation.fullName,
+      lang: "en-US",
+      rate: 0.88,
+    });
+  }
+
+  const visibleChinese = term.zh || term.abbreviation?.zhFullName;
+  const chinese =
+    isPrimaryAbbreviation(term) && /^[A-Za-z0-9]/.test(visibleChinese)
+      ? term.abbreviation?.zhFullName || visibleChinese
+      : visibleChinese;
+  if (chinese) {
+    plan.push({
+      text: chinese,
+      lang: "zh-CN",
+      rate: 0.92,
+    });
+  }
+  return plan;
+}
+
+function utteranceFor(segment) {
+  const utterance = new SpeechSynthesisUtterance(segment.text);
+  const voice = preferredVoice(segment.lang);
+  utterance.lang = voice?.lang || segment.lang;
+  utterance.voice = voice;
+  utterance.rate = segment.rate;
+  utterance.pitch = 1;
+  utterance.volume = 1;
+  return utterance;
+}
+
+function updateSpeechButton(termId, speaking) {
+  const button = listEl.querySelector(`[data-speak="${termId}"]`);
+  if (!button) return;
+  button.classList.toggle("speaking", speaking);
+  button.title = speaking ? "正在朗读英文和中文" : "朗读英文和中文";
+  const label = button.querySelector(".speech-label");
+  if (label) label.textContent = speaking ? "正在朗读…" : "朗读英文 + 中文";
+}
+
 function speakTerm(termId) {
   const term = state.terms.find((item) => item.id === termId);
   if (!term || !("speechSynthesis" in window)) return;
 
+  const previousTermId = speechState.speakingTermId;
+  const runId = speechState.runId + 1;
+  speechState.runId = runId;
+  speechState.speakingTermId = termId;
+  if (previousTermId) updateSpeechButton(previousTermId, false);
   window.speechSynthesis.cancel();
-  const utterance = new SpeechSynthesisUtterance(term.pronunciation || term.term);
-  utterance.lang = "en-US";
-  utterance.rate = 0.82;
-  window.speechSynthesis.speak(utterance);
+  const plan = speechPlanFor(term);
+  const utterances = plan.map(utteranceFor);
+  utterances[0].onstart = () => {
+    if (speechState.runId === runId) updateSpeechButton(termId, true);
+  };
+  const finish = () => {
+    if (speechState.runId !== runId) return;
+    speechState.speakingTermId = null;
+    updateSpeechButton(termId, false);
+  };
+  const finalUtterance = utterances[utterances.length - 1];
+  finalUtterance.onend = finish;
+  finalUtterance.onerror = finish;
+  utterances.forEach((utterance) => window.speechSynthesis.speak(utterance));
 }
 
 function render() {
@@ -217,14 +352,20 @@ async function init() {
   }
   state.terms = payload.terms || [];
   state.selectedId = null;
-  termCountEl.textContent = `${state.terms.length} terms`;
+  termCountEl.textContent = `${state.terms.length} 个专业词条`;
 
   const embeddedSummary = window.__SOURCE_SUMMARY__;
   try {
     const summary = embeddedSummary || (await fetch("data/source_summary.json").then((res) => res.json()));
-    sourceCountEl.textContent = `${summary.academiaFilesScanned} Academia files · ${summary.zoteroPdfNamesScanned} Zotero PDFs`;
+    sourceCountEl.textContent = `${summary.academiaFilesScanned} 份项目文件 · ${summary.zoteroPdfNamesScanned} 篇文献`;
+    sourceCountEl.title = `${summary.academiaFilesScanned} 份 Academia 文件 · ${summary.zoteroPdfNamesScanned} 份 Zotero 文献`;
   } catch {
-    sourceCountEl.textContent = "local corpus";
+    sourceCountEl.textContent = "本地研究语料";
+  }
+
+  if ("speechSynthesis" in window) {
+    refreshVoices();
+    window.speechSynthesis.addEventListener?.("voiceschanged", refreshVoices);
   }
 
   searchEl.addEventListener("input", (event) => {
@@ -246,8 +387,8 @@ async function init() {
 
     const termId = summary.dataset.id;
     state.selectedId = termId;
-    speakTerm(termId);
     render();
+    speakTerm(termId);
 
     requestAnimationFrame(() => {
       const activeItem = listEl.querySelector(`.term-item[data-id="${termId}"]`);

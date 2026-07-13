@@ -59,6 +59,14 @@ REQUIRED_TERMS = {
     "Nahuelbuta",
 }
 
+REQUIRED_PRONUNCIATIONS = {
+    "ASV": "A. S. V.",
+    "DNA": "D. N. A.",
+    "DRAM": "dram",
+    "OTU": "O. T. U.",
+    "QIIME 2": "chime two",
+}
+
 FORBIDDEN_VISIBLE_SYNONYMS = {
     "Nullarbor",
     "internal transcribed spacer",
@@ -101,6 +109,7 @@ def main() -> None:
         leaked = FORBIDDEN_LONG_CARD_FIELDS & item.keys()
         require(not leaked, f"{item['term']}: long-card fields leaked into public data: {sorted(leaked)}")
         require(1 <= item["importance"] <= 5, f"{item['term']}: importance outside 1-5")
+        require(item["pronunciation"].strip(), f"{item['term']}: missing pronunciation")
         require(len(item["definition"].strip()) >= 18, f"{item['term']}: definition is too short")
         require("属于" not in item["plainExplanation"] or "术语" not in item["plainExplanation"], f"{item['term']}: template explanation")
         counts = item["sourceCounts"]
@@ -114,6 +123,12 @@ def main() -> None:
     visible = set(english)
     require(not (REQUIRED_TERMS - visible), f"missing required terms: {sorted(REQUIRED_TERMS - visible)}")
     require(not (FORBIDDEN_VISIBLE_SYNONYMS & visible), f"unmerged synonyms: {sorted(FORBIDDEN_VISIBLE_SYNONYMS & visible)}")
+    by_term = {item["term"]: item for item in terms}
+    for term, expected in REQUIRED_PRONUNCIATIONS.items():
+        require(
+            by_term[term]["pronunciation"] == expected,
+            f"{term}: expected pronunciation {expected!r}",
+        )
     print(f"validated {len(terms)} curated terms")
 
 

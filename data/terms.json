@@ -35,9 +35,9 @@
         "cell associated DNA"
       ],
       "sourceCounts": {
-        "academia": 46,
+        "academia": 50,
         "zotero": 0,
-        "total": 46
+        "total": 50
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=cell-associated+DNA",
@@ -81,9 +81,9 @@
         "adsorption of DNA"
       ],
       "sourceCounts": {
-        "academia": 32,
+        "academia": 33,
         "zotero": 0,
-        "total": 32
+        "total": 33
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=DNA+adsorption",
@@ -127,9 +127,9 @@
         "DNA pool"
       ],
       "sourceCounts": {
-        "academia": 147,
+        "academia": 152,
         "zotero": 1,
-        "total": 148
+        "total": 153
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=DNA+fraction",
@@ -174,9 +174,9 @@
         "eDNA/iDNA separation"
       ],
       "sourceCounts": {
-        "academia": 38,
+        "academia": 41,
         "zotero": 1,
-        "total": 39
+        "total": 42
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=DNA+pool+separation",
@@ -215,9 +215,9 @@
         "eDNA"
       ],
       "sourceCounts": {
-        "academia": 225,
+        "academia": 232,
         "zotero": 46,
-        "total": 271
+        "total": 278
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=extracellular+DNA",
@@ -261,9 +261,9 @@
         "eDNA fraction"
       ],
       "sourceCounts": {
-        "academia": 30,
+        "academia": 33,
         "zotero": 0,
-        "total": 30
+        "total": 33
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=extracellular+DNA+fraction",
@@ -348,9 +348,9 @@
         "iDNA"
       ],
       "sourceCounts": {
-        "academia": 218,
+        "academia": 225,
         "zotero": 11,
-        "total": 229
+        "total": 236
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=intracellular+DNA",
@@ -395,9 +395,9 @@
         "cell-associated fraction"
       ],
       "sourceCounts": {
-        "academia": 57,
+        "academia": 61,
         "zotero": 0,
-        "total": 57
+        "total": 61
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=intracellular+DNA+fraction",
@@ -489,9 +489,9 @@
         "adsorbed DNA"
       ],
       "sourceCounts": {
-        "academia": 25,
+        "academia": 28,
         "zotero": 0,
-        "total": 25
+        "total": 28
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=mineral-bound+DNA",
@@ -583,9 +583,9 @@
       },
       "searchTerms": [],
       "sourceCounts": {
-        "academia": 82,
+        "academia": 86,
         "zotero": 6,
-        "total": 88
+        "total": 92
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=relic+DNA",
@@ -676,9 +676,9 @@
         "unfractionated DNA"
       ],
       "sourceCounts": {
-        "academia": 88,
+        "academia": 92,
         "zotero": 3,
-        "total": 91
+        "total": 95
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=total+DNA",
@@ -768,9 +768,9 @@
         "DNA Preservation"
       ],
       "sourceCounts": {
-        "academia": 56,
+        "academia": 59,
         "zotero": 3,
-        "total": 59
+        "total": 62
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=DNA+preservation",
@@ -809,9 +809,9 @@
         "eDNA"
       ],
       "sourceCounts": {
-        "academia": 214,
+        "academia": 221,
         "zotero": 11,
-        "total": 225
+        "total": 232
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=environmental+DNA",
@@ -859,9 +859,9 @@
         "16S rRNA"
       ],
       "sourceCounts": {
-        "academia": 95,
+        "academia": 99,
         "zotero": 4,
-        "total": 99
+        "total": 103
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=16S+rRNA+gene",
@@ -873,7 +873,7 @@
     {
       "id": "asv",
       "term": "ASV",
-      "pronunciation": "ASV",
+      "pronunciation": "A. S. V.",
       "zh": "扩增子序列变体",
       "category": "Omics",
       "importance": 5,
@@ -905,9 +905,9 @@
         "amplicon sequence variant"
       ],
       "sourceCounts": {
-        "academia": 219,
+        "academia": 226,
         "zotero": 0,
-        "total": 219
+        "total": 226
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=ASV",
@@ -965,7 +965,7 @@
     {
       "id": "dna",
       "term": "DNA",
-      "pronunciation": "DNA",
+      "pronunciation": "D. N. A.",
       "zh": "脱氧核糖核酸",
       "category": "Omics",
       "importance": 5,
@@ -997,9 +997,9 @@
         "Deoxyribonucleic Acid"
       ],
       "sourceCounts": {
-        "academia": 265,
+        "academia": 273,
         "zotero": 127,
-        "total": 392
+        "total": 400
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=DNA",
@@ -1023,9 +1023,9 @@
         "functional capacity"
       ],
       "sourceCounts": {
-        "academia": 54,
+        "academia": 58,
         "zotero": 0,
-        "total": 54
+        "total": 58
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=encoded+functional+potential",
@@ -1049,9 +1049,9 @@
         "gene reservoir"
       ],
       "sourceCounts": {
-        "academia": 24,
+        "academia": 27,
         "zotero": 0,
-        "total": 24
+        "total": 27
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=functional+gene+reservoir",
@@ -1074,9 +1074,9 @@
         "encoded capacity"
       ],
       "sourceCounts": {
-        "academia": 58,
+        "academia": 61,
         "zotero": 0,
-        "total": 58
+        "total": 61
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=functional+potential",
@@ -1099,9 +1099,9 @@
         "gene catalogue"
       ],
       "sourceCounts": {
-        "academia": 65,
+        "academia": 69,
         "zotero": 0,
-        "total": 65
+        "total": 69
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=gene+catalog",
@@ -1124,9 +1124,9 @@
         "whole genome"
       ],
       "sourceCounts": {
-        "academia": 120,
+        "academia": 124,
         "zotero": 18,
-        "total": 138
+        "total": 142
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=genome",
@@ -1149,9 +1149,9 @@
         "genome resolved metagenomics"
       ],
       "sourceCounts": {
-        "academia": 25,
+        "academia": 28,
         "zotero": 0,
-        "total": 25
+        "total": 28
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=genome-resolved+metagenomics",
@@ -1188,7 +1188,7 @@
     {
       "id": "its",
       "term": "ITS",
-      "pronunciation": "ITS",
+      "pronunciation": "I. T. S.",
       "zh": "内转录间隔区",
       "category": "Omics",
       "importance": 5,
@@ -1220,9 +1220,9 @@
         "internal transcribed spacer"
       ],
       "sourceCounts": {
-        "academia": 165,
+        "academia": 173,
         "zotero": 20,
-        "total": 185
+        "total": 193
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=ITS",
@@ -1245,9 +1245,9 @@
         "genome abundance"
       ],
       "sourceCounts": {
-        "academia": 27,
+        "academia": 30,
         "zotero": 0,
-        "total": 27
+        "total": 30
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=MAG+abundance",
@@ -1259,7 +1259,7 @@
     {
       "id": "mags",
       "term": "MAGs",
-      "pronunciation": "MAGs",
+      "pronunciation": "mags",
       "zh": "宏基因组组装基因组",
       "category": "Omics",
       "importance": 5,
@@ -1292,9 +1292,9 @@
         "metagenome-assembled genome"
       ],
       "sourceCounts": {
-        "academia": 99,
+        "academia": 103,
         "zotero": 1,
-        "total": 100
+        "total": 104
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=MAGs",
@@ -1317,9 +1317,9 @@
         "metagenomic"
       ],
       "sourceCounts": {
-        "academia": 160,
+        "academia": 167,
         "zotero": 35,
-        "total": 195
+        "total": 202
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=metagenomics",
@@ -1342,9 +1342,9 @@
         "NR gene catalog"
       ],
       "sourceCounts": {
-        "academia": 13,
+        "academia": 16,
         "zotero": 0,
-        "total": 13
+        "total": 16
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=non-redundant+gene+catalog",
@@ -1356,7 +1356,7 @@
     {
       "id": "rrna",
       "term": "rRNA",
-      "pronunciation": "rRNA",
+      "pronunciation": "R. R. N. A.",
       "zh": "核糖体 RNA",
       "category": "Omics",
       "importance": 5,
@@ -1383,9 +1383,9 @@
         "ribosomal RNA"
       ],
       "sourceCounts": {
-        "academia": 109,
+        "academia": 113,
         "zotero": 6,
-        "total": 115
+        "total": 119
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=rRNA",
@@ -1433,9 +1433,9 @@
         "amplicon"
       ],
       "sourceCounts": {
-        "academia": 96,
+        "academia": 100,
         "zotero": 8,
-        "total": 104
+        "total": 108
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=amplicon+sequencing",
@@ -1483,9 +1483,9 @@
         "expression"
       ],
       "sourceCounts": {
-        "academia": 81,
+        "academia": 86,
         "zotero": 3,
-        "total": 84
+        "total": 89
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=gene+expression",
@@ -1508,9 +1508,9 @@
         "protein family"
       ],
       "sourceCounts": {
-        "academia": 27,
+        "academia": 28,
         "zotero": 0,
-        "total": 27
+        "total": 28
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=gene+family",
@@ -1533,9 +1533,9 @@
         "homologous gene"
       ],
       "sourceCounts": {
-        "academia": 17,
+        "academia": 20,
         "zotero": 0,
-        "total": 17
+        "total": 20
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=homolog",
@@ -1583,9 +1583,9 @@
         "meta-transcriptomics"
       ],
       "sourceCounts": {
-        "academia": 24,
+        "academia": 27,
         "zotero": 0,
-        "total": 24
+        "total": 27
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=metatranscriptomics",
@@ -1597,7 +1597,7 @@
     {
       "id": "mimag",
       "term": "MIMAG",
-      "pronunciation": "MIMAG",
+      "pronunciation": "my mag",
       "zh": "宏基因组组装基因组最低信息标准",
       "category": "Omics",
       "importance": 4,
@@ -1624,9 +1624,9 @@
         "Minimum Information about a Metagenome-Assembled Genome"
       ],
       "sourceCounts": {
-        "academia": 23,
+        "academia": 26,
         "zotero": 1,
-        "total": 24
+        "total": 27
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=MIMAG",
@@ -1735,7 +1735,7 @@
     {
       "id": "otu",
       "term": "OTU",
-      "pronunciation": "OTU",
+      "pronunciation": "O. T. U.",
       "zh": "操作分类单元",
       "category": "Omics",
       "importance": 4,
@@ -1842,9 +1842,9 @@
         "RNA synthesis"
       ],
       "sourceCounts": {
-        "academia": 30,
+        "academia": 33,
         "zotero": 0,
-        "total": 30
+        "total": 33
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=transcription",
@@ -1892,9 +1892,9 @@
         "natural transformation"
       ],
       "sourceCounts": {
-        "academia": 79,
+        "academia": 83,
         "zotero": 6,
-        "total": 85
+        "total": 89
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=transformation",
@@ -2067,9 +2067,9 @@
         "small molecule"
       ],
       "sourceCounts": {
-        "academia": 21,
+        "academia": 24,
         "zotero": 4,
-        "total": 25
+        "total": 28
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=metabolite",
@@ -2142,9 +2142,9 @@
         "meta-proteomics"
       ],
       "sourceCounts": {
-        "academia": 14,
+        "academia": 17,
         "zotero": 0,
-        "total": 14
+        "total": 17
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=metaproteomics",
@@ -2156,7 +2156,7 @@
     {
       "id": "mrna",
       "term": "mRNA",
-      "pronunciation": "mRNA",
+      "pronunciation": "M. R. N. A.",
       "zh": "信使 RNA",
       "category": "Omics",
       "importance": 3,
@@ -2183,9 +2183,9 @@
         "messenger RNA"
       ],
       "sourceCounts": {
-        "academia": 21,
+        "academia": 22,
         "zotero": 0,
-        "total": 21
+        "total": 22
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=mRNA",
@@ -2472,7 +2472,7 @@
     {
       "id": "trna",
       "term": "tRNA",
-      "pronunciation": "tRNA",
+      "pronunciation": "T. R. N. A.",
       "zh": "转运 RNA",
       "category": "Omics",
       "importance": 3,
@@ -2538,7 +2538,7 @@
     {
       "id": "dram",
       "term": "DRAM",
-      "pronunciation": "DRAM",
+      "pronunciation": "dram",
       "zh": "微生物代谢注释与重建工具",
       "category": "Functional annotation",
       "importance": 5,
@@ -2575,9 +2575,9 @@
         "Distilled and Refined Annotation of Metabolism"
       ],
       "sourceCounts": {
-        "academia": 49,
+        "academia": 53,
         "zotero": 1,
-        "total": 50
+        "total": 54
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=DRAM",
@@ -2600,9 +2600,9 @@
         "eggnog mapper"
       ],
       "sourceCounts": {
-        "academia": 20,
+        "academia": 24,
         "zotero": 1,
-        "total": 21
+        "total": 25
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=eggNOG-mapper",
@@ -2614,7 +2614,7 @@
     {
       "id": "kegg-orthology",
       "term": "KEGG orthology",
-      "pronunciation": "KEGG orthology",
+      "pronunciation": "keg orthology",
       "zh": "KEGG 同源功能单元",
       "category": "Functional annotation",
       "importance": 5,
@@ -2642,9 +2642,9 @@
         "K number"
       ],
       "sourceCounts": {
-        "academia": 27,
+        "academia": 30,
         "zotero": 0,
-        "total": 27
+        "total": 30
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=KEGG+orthology",
@@ -2717,9 +2717,9 @@
         "module completeness"
       ],
       "sourceCounts": {
-        "academia": 31,
+        "academia": 34,
         "zotero": 0,
-        "total": 31
+        "total": 34
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=pathway+completeness",
@@ -2813,9 +2813,9 @@
         "carbohydrate-active enzymes"
       ],
       "sourceCounts": {
-        "academia": 58,
+        "academia": 62,
         "zotero": 1,
-        "total": 59
+        "total": 63
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=CAZy",
@@ -2836,9 +2836,9 @@
       "abbreviation": null,
       "searchTerms": [],
       "sourceCounts": {
-        "academia": 53,
+        "academia": 57,
         "zotero": 2,
-        "total": 55
+        "total": 59
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=eggNOG",
@@ -2936,9 +2936,9 @@
         "functional module"
       ],
       "sourceCounts": {
-        "academia": 7,
+        "academia": 10,
         "zotero": 0,
-        "total": 7
+        "total": 10
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=metabolic+module",
@@ -3071,7 +3071,7 @@
     {
       "id": "cog",
       "term": "COG",
-      "pronunciation": "COG",
+      "pronunciation": "cog",
       "zh": "直系同源基因簇",
       "category": "Functional annotation",
       "importance": 3,
@@ -3103,9 +3103,9 @@
         "Clusters of Orthologous Groups"
       ],
       "sourceCounts": {
-        "academia": 32,
+        "academia": 35,
         "zotero": 0,
-        "total": 32
+        "total": 35
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=COG",
@@ -3167,7 +3167,7 @@
     {
       "id": "pfam",
       "term": "PFAM",
-      "pronunciation": "PFAM",
+      "pronunciation": "P fam",
       "zh": "蛋白结构域家族库",
       "category": "Functional annotation",
       "importance": 3,
@@ -3194,9 +3194,9 @@
         "Pfam"
       ],
       "sourceCounts": {
-        "academia": 34,
+        "academia": 37,
         "zotero": 1,
-        "total": 35
+        "total": 38
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=PFAM",
@@ -3219,9 +3219,9 @@
         "taxonomic placement"
       ],
       "sourceCounts": {
-        "academia": 44,
+        "academia": 47,
         "zotero": 0,
-        "total": 44
+        "total": 47
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=phylogenetic+placement",
@@ -3245,9 +3245,9 @@
         "amoA"
       ],
       "sourceCounts": {
-        "academia": 65,
+        "academia": 69,
         "zotero": 1,
-        "total": 66
+        "total": 70
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=ammonia+monooxygenase",
@@ -3270,9 +3270,9 @@
         "ammonia monooxygenase subunit A"
       ],
       "sourceCounts": {
-        "academia": 56,
+        "academia": 60,
         "zotero": 1,
-        "total": 57
+        "total": 61
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=amoA",
@@ -3362,9 +3362,9 @@
         "marker gene"
       ],
       "sourceCounts": {
-        "academia": 53,
+        "academia": 56,
         "zotero": 1,
-        "total": 54
+        "total": 57
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=functional+marker+gene",
@@ -3438,9 +3438,9 @@
         "nitrogenase reductase"
       ],
       "sourceCounts": {
-        "academia": 12,
+        "academia": 15,
         "zotero": 0,
-        "total": 12
+        "total": 15
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=nifH",
@@ -3513,9 +3513,9 @@
         "nifH"
       ],
       "sourceCounts": {
-        "academia": 13,
+        "academia": 16,
         "zotero": 0,
-        "total": 13
+        "total": 16
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=nitrogenase",
@@ -3689,9 +3689,9 @@
         "cellulose-degrading enzyme"
       ],
       "sourceCounts": {
-        "academia": 17,
+        "academia": 18,
         "zotero": 1,
-        "total": 18
+        "total": 19
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=cellulase",
@@ -3761,9 +3761,9 @@
         "extracellular polysaccharide"
       ],
       "sourceCounts": {
-        "academia": 19,
+        "academia": 22,
         "zotero": 0,
-        "total": 19
+        "total": 22
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=exopolysaccharide",
@@ -3811,9 +3811,9 @@
         "HAO"
       ],
       "sourceCounts": {
-        "academia": 66,
+        "academia": 70,
         "zotero": 2,
-        "total": 68
+        "total": 72
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=hydroxylamine+oxidoreductase",
@@ -3886,9 +3886,9 @@
         "methyl-coenzyme M reductase"
       ],
       "sourceCounts": {
-        "academia": 18,
+        "academia": 19,
         "zotero": 0,
-        "total": 18
+        "total": 19
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=mcrA",
@@ -3987,9 +3987,9 @@
         "periplasmic nitrate reductase"
       ],
       "sourceCounts": {
-        "academia": 19,
+        "academia": 22,
         "zotero": 0,
-        "total": 19
+        "total": 22
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=napA",
@@ -4012,9 +4012,9 @@
         "nitrate reductase alpha subunit"
       ],
       "sourceCounts": {
-        "academia": 15,
+        "academia": 18,
         "zotero": 0,
-        "total": 15
+        "total": 18
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=narG",
@@ -4038,9 +4038,9 @@
         "napA"
       ],
       "sourceCounts": {
-        "academia": 38,
+        "academia": 42,
         "zotero": 0,
-        "total": 38
+        "total": 42
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=nitrate+reductase",
@@ -4209,9 +4209,9 @@
         "murein"
       ],
       "sourceCounts": {
-        "academia": 29,
+        "academia": 30,
         "zotero": 0,
-        "total": 29
+        "total": 30
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=peptidoglycan",
@@ -4284,9 +4284,9 @@
         "particulate methane monooxygenase"
       ],
       "sourceCounts": {
-        "academia": 49,
+        "academia": 53,
         "zotero": 0,
-        "total": 49
+        "total": 53
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=pmoA",
@@ -4400,9 +4400,9 @@
         "specialized metabolite"
       ],
       "sourceCounts": {
-        "academia": 19,
+        "academia": 22,
         "zotero": 3,
-        "total": 22
+        "total": 25
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=secondary+metabolite",
@@ -4425,9 +4425,9 @@
         "iron chelator"
       ],
       "sourceCounts": {
-        "academia": 18,
+        "academia": 21,
         "zotero": 0,
-        "total": 18
+        "total": 21
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=siderophore",
@@ -4547,9 +4547,9 @@
         "ARG"
       ],
       "sourceCounts": {
-        "academia": 46,
+        "academia": 47,
         "zotero": 4,
-        "total": 50
+        "total": 51
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=antibiotic+resistance+genes",
@@ -4824,9 +4824,9 @@
         "flagella"
       ],
       "sourceCounts": {
-        "academia": 18,
+        "academia": 19,
         "zotero": 0,
-        "total": 18
+        "total": 19
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=flagellum",
@@ -4874,9 +4874,9 @@
         "H2ase"
       ],
       "sourceCounts": {
-        "academia": 15,
+        "academia": 18,
         "zotero": 0,
-        "total": 15
+        "total": 18
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=hydrogenase",
@@ -5175,9 +5175,9 @@
         "sex pilus"
       ],
       "sourceCounts": {
-        "academia": 19,
+        "academia": 20,
         "zotero": 0,
-        "total": 19
+        "total": 20
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=pilus",
@@ -5446,9 +5446,9 @@
         "surface layer"
       ],
       "sourceCounts": {
-        "academia": 58,
+        "academia": 62,
         "zotero": 0,
-        "total": 58
+        "total": 62
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=S-layer",
@@ -5523,9 +5523,9 @@
         "adjusted R²"
       ],
       "sourceCounts": {
-        "academia": 64,
+        "academia": 69,
         "zotero": 0,
-        "total": 64
+        "total": 69
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=adjusted+R-squared",
@@ -5573,9 +5573,9 @@
         "betadisper"
       ],
       "sourceCounts": {
-        "academia": 49,
+        "academia": 53,
         "zotero": 0,
-        "total": 49
+        "total": 53
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=beta+dispersion",
@@ -5598,9 +5598,9 @@
         "vegan betadisper"
       ],
       "sourceCounts": {
-        "academia": 48,
+        "academia": 52,
         "zotero": 0,
-        "total": 48
+        "total": 52
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=betadisper",
@@ -5650,9 +5650,9 @@
         "Bray Curtis distance"
       ],
       "sourceCounts": {
-        "academia": 97,
+        "academia": 101,
         "zotero": 0,
-        "total": 97
+        "total": 101
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=Bray-Curtis+dissimilarity",
@@ -5675,9 +5675,9 @@
         "multicollinearity"
       ],
       "sourceCounts": {
-        "academia": 63,
+        "academia": 68,
         "zotero": 0,
-        "total": 63
+        "total": 68
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=collinearity",
@@ -5726,9 +5726,9 @@
         "compositionality"
       ],
       "sourceCounts": {
-        "academia": 25,
+        "academia": 28,
         "zotero": 0,
-        "total": 25
+        "total": 28
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=compositional+data",
@@ -5765,7 +5765,7 @@
     {
       "id": "dbrda",
       "term": "dbRDA",
-      "pronunciation": "dbRDA",
+      "pronunciation": "D. B. R. D. A.",
       "zh": "距离约束冗余分析",
       "category": "Statistics",
       "importance": 5,
@@ -5793,9 +5793,9 @@
         "capscale"
       ],
       "sourceCounts": {
-        "academia": 131,
+        "academia": 139,
         "zotero": 1,
-        "total": 132
+        "total": 140
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=dbRDA",
@@ -5818,9 +5818,9 @@
         "soil depth effect"
       ],
       "sourceCounts": {
-        "academia": 38,
+        "academia": 43,
         "zotero": 0,
-        "total": 38
+        "total": 43
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=depth+effect",
@@ -5843,9 +5843,9 @@
         "effect magnitude"
       ],
       "sourceCounts": {
-        "academia": 40,
+        "academia": 44,
         "zotero": 0,
-        "total": 40
+        "total": 44
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=effect+size",
@@ -5868,9 +5868,9 @@
         "environmental fitting"
       ],
       "sourceCounts": {
-        "academia": 35,
+        "academia": 38,
         "zotero": 0,
-        "total": 35
+        "total": 38
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=envfit",
@@ -5882,7 +5882,7 @@
     {
       "id": "fdr",
       "term": "FDR",
-      "pronunciation": "FDR",
+      "pronunciation": "F. D. R.",
       "zh": "错误发现率",
       "category": "Statistics",
       "importance": 5,
@@ -5914,9 +5914,9 @@
         "false discovery rate"
       ],
       "sourceCounts": {
-        "academia": 48,
+        "academia": 52,
         "zotero": 3,
-        "total": 51
+        "total": 55
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=FDR",
@@ -5939,9 +5939,9 @@
         "DNA fraction effect"
       ],
       "sourceCounts": {
-        "academia": 23,
+        "academia": 27,
         "zotero": 0,
-        "total": 23
+        "total": 27
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=fraction+effect",
@@ -5964,9 +5964,9 @@
         "heat map"
       ],
       "sourceCounts": {
-        "academia": 91,
+        "academia": 94,
         "zotero": 0,
-        "total": 91
+        "total": 94
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=heatmap",
@@ -5989,9 +5989,9 @@
         "Hellinger transform"
       ],
       "sourceCounts": {
-        "academia": 22,
+        "academia": 26,
         "zotero": 0,
-        "total": 22
+        "total": 26
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=Hellinger+transformation",
@@ -6014,9 +6014,9 @@
         "rdacca.hp"
       ],
       "sourceCounts": {
-        "academia": 88,
+        "academia": 95,
         "zotero": 1,
-        "total": 89
+        "total": 96
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=hierarchical+partitioning",
@@ -6103,7 +6103,7 @@
     {
       "id": "nmds",
       "term": "NMDS",
-      "pronunciation": "NMDS",
+      "pronunciation": "N. M. D. S.",
       "zh": "非度量多维尺度分析",
       "category": "Statistics",
       "importance": 5,
@@ -6136,9 +6136,9 @@
         "metaMDS"
       ],
       "sourceCounts": {
-        "academia": 68,
+        "academia": 72,
         "zotero": 0,
-        "total": 68
+        "total": 72
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=NMDS",
@@ -6162,9 +6162,9 @@
         "p value"
       ],
       "sourceCounts": {
-        "academia": 70,
+        "academia": 74,
         "zotero": 0,
-        "total": 70
+        "total": 74
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=p-value",
@@ -6252,7 +6252,7 @@
     {
       "id": "pcoa",
       "term": "PCoA",
-      "pronunciation": "PCoA",
+      "pronunciation": "P. C. O. A.",
       "zh": "主坐标分析",
       "category": "Statistics",
       "importance": 5,
@@ -6284,9 +6284,9 @@
         "principal coordinates analysis"
       ],
       "sourceCounts": {
-        "academia": 26,
+        "academia": 29,
         "zotero": 0,
-        "total": 26
+        "total": 29
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=PCoA",
@@ -6298,7 +6298,7 @@
     {
       "id": "permdisp",
       "term": "PERMDISP",
-      "pronunciation": "PERMDISP",
+      "pronunciation": "perm disp",
       "zh": "置换多元离散度检验",
       "category": "Statistics",
       "importance": 5,
@@ -6325,9 +6325,9 @@
         "permutational analysis of multivariate dispersions"
       ],
       "sourceCounts": {
-        "academia": 50,
+        "academia": 54,
         "zotero": 0,
-        "total": 50
+        "total": 54
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=PERMDISP",
@@ -6350,9 +6350,9 @@
         "permutation"
       ],
       "sourceCounts": {
-        "academia": 42,
+        "academia": 46,
         "zotero": 0,
-        "total": 42
+        "total": 46
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=permutation+test",
@@ -6375,9 +6375,9 @@
         "feature prevalence"
       ],
       "sourceCounts": {
-        "academia": 42,
+        "academia": 45,
         "zotero": 3,
-        "total": 45
+        "total": 48
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=prevalence",
@@ -6400,9 +6400,9 @@
         "pseudo-replication"
       ],
       "sourceCounts": {
-        "academia": 16,
+        "academia": 19,
         "zotero": 0,
-        "total": 16
+        "total": 19
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=pseudoreplication",
@@ -6450,9 +6450,9 @@
         "constrained permutation"
       ],
       "sourceCounts": {
-        "academia": 10,
+        "academia": 11,
         "zotero": 0,
-        "total": 10
+        "total": 11
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=restricted+permutation",
@@ -6550,9 +6550,9 @@
         "variance partitioning"
       ],
       "sourceCounts": {
-        "academia": 60,
+        "academia": 64,
         "zotero": 1,
-        "total": 61
+        "total": 65
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=variation+partitioning",
@@ -6575,9 +6575,9 @@
         "standard score"
       ],
       "sourceCounts": {
-        "academia": 35,
+        "academia": 38,
         "zotero": 0,
-        "total": 35
+        "total": 38
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=z-score",
@@ -6600,9 +6600,9 @@
         "Aitchison"
       ],
       "sourceCounts": {
-        "academia": 38,
+        "academia": 42,
         "zotero": 0,
-        "total": 38
+        "total": 42
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=Aitchison+distance",
@@ -6720,9 +6720,9 @@
         "CLR"
       ],
       "sourceCounts": {
-        "academia": 30,
+        "academia": 34,
         "zotero": 0,
-        "total": 30
+        "total": 34
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=centered+log-ratio+transformation",
@@ -6821,9 +6821,9 @@
         "within-group dispersion"
       ],
       "sourceCounts": {
-        "academia": 63,
+        "academia": 68,
         "zotero": 1,
-        "total": 64
+        "total": 69
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=dispersion",
@@ -6896,9 +6896,9 @@
         "community evenness"
       ],
       "sourceCounts": {
-        "academia": 60,
+        "academia": 65,
         "zotero": 0,
-        "total": 60
+        "total": 65
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=evenness",
@@ -6971,9 +6971,9 @@
         "missing data imputation"
       ],
       "sourceCounts": {
-        "academia": 29,
+        "academia": 33,
         "zotero": 0,
-        "total": 29
+        "total": 33
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=imputation",
@@ -7048,9 +7048,9 @@
         "Mental test"
       ],
       "sourceCounts": {
-        "academia": 36,
+        "academia": 39,
         "zotero": 0,
-        "total": 36
+        "total": 39
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=Mantel+test",
@@ -7098,9 +7098,9 @@
         "variable selection"
       ],
       "sourceCounts": {
-        "academia": 4,
+        "academia": 5,
         "zotero": 0,
-        "total": 4
+        "total": 5
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=model+selection",
@@ -7199,9 +7199,9 @@
         "observed species"
       ],
       "sourceCounts": {
-        "academia": 42,
+        "academia": 46,
         "zotero": 0,
-        "total": 42
+        "total": 46
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=observed+richness",
@@ -7213,7 +7213,7 @@
     {
       "id": "pca",
       "term": "PCA",
-      "pronunciation": "PCA",
+      "pronunciation": "P. C. A.",
       "zh": "主成分分析",
       "category": "Statistics",
       "importance": 4,
@@ -7259,7 +7259,7 @@
     {
       "id": "permanova",
       "term": "PERMANOVA",
-      "pronunciation": "PERMANOVA",
+      "pronunciation": "per manova",
       "zh": "置换多元方差分析",
       "category": "Statistics",
       "importance": 4,
@@ -7286,9 +7286,9 @@
         "adonis2"
       ],
       "sourceCounts": {
-        "academia": 127,
+        "academia": 131,
         "zotero": 0,
-        "total": 127
+        "total": 131
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=PERMANOVA",
@@ -7311,9 +7311,9 @@
         "procrustes"
       ],
       "sourceCounts": {
-        "academia": 32,
+        "academia": 37,
         "zotero": 0,
-        "total": 32
+        "total": 37
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=Procrustes+analysis",
@@ -7412,9 +7412,9 @@
         "R²"
       ],
       "sourceCounts": {
-        "academia": 15,
+        "academia": 16,
         "zotero": 0,
-        "total": 15
+        "total": 16
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=R-squared",
@@ -7426,7 +7426,7 @@
     {
       "id": "rda",
       "term": "RDA",
-      "pronunciation": "RDA",
+      "pronunciation": "R. D. A.",
       "zh": "冗余分析",
       "category": "Statistics",
       "importance": 4,
@@ -7453,9 +7453,9 @@
         "redundancy analysis"
       ],
       "sourceCounts": {
-        "academia": 77,
+        "academia": 81,
         "zotero": 1,
-        "total": 78
+        "total": 82
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=RDA",
@@ -7478,9 +7478,9 @@
         "Shannon diversity"
       ],
       "sourceCounts": {
-        "academia": 66,
+        "academia": 71,
         "zotero": 0,
-        "total": 66
+        "total": 71
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=Shannon+index",
@@ -7528,9 +7528,9 @@
         "Spearman's rho"
       ],
       "sourceCounts": {
-        "academia": 13,
+        "academia": 16,
         "zotero": 0,
-        "total": 13
+        "total": 16
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=Spearman+correlation",
@@ -7553,9 +7553,9 @@
         "richness"
       ],
       "sourceCounts": {
-        "academia": 21,
+        "academia": 22,
         "zotero": 1,
-        "total": 22
+        "total": 23
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=species+richness",
@@ -7600,9 +7600,9 @@
         "TMM"
       ],
       "sourceCounts": {
-        "academia": 17,
+        "academia": 21,
         "zotero": 0,
-        "total": 17
+        "total": 21
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=TMM+normalization",
@@ -7721,9 +7721,9 @@
         "VIF"
       ],
       "sourceCounts": {
-        "academia": 92,
+        "academia": 97,
         "zotero": 0,
-        "total": 92
+        "total": 97
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=variance+inflation+factor",
@@ -7835,7 +7835,7 @@
     {
       "id": "aic",
       "term": "AIC",
-      "pronunciation": "AIC",
+      "pronunciation": "A. I. C.",
       "zh": "赤池信息准则",
       "category": "Statistics",
       "importance": 3,
@@ -7906,7 +7906,7 @@
     {
       "id": "bic",
       "term": "BIC",
-      "pronunciation": "BIC",
+      "pronunciation": "B. I. C.",
       "zh": "贝叶斯信息准则",
       "category": "Statistics",
       "importance": 3,
@@ -7963,9 +7963,9 @@
         "bootstrapping"
       ],
       "sourceCounts": {
-        "academia": 27,
+        "academia": 30,
         "zotero": 0,
-        "total": 27
+        "total": 30
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=bootstrap",
@@ -7977,7 +7977,7 @@
     {
       "id": "cca",
       "term": "CCA",
-      "pronunciation": "CCA",
+      "pronunciation": "C. C. A.",
       "zh": "典范对应分析",
       "category": "Statistics",
       "importance": 3,
@@ -8004,9 +8004,9 @@
         "canonical correspondence analysis"
       ],
       "sourceCounts": {
-        "academia": 72,
+        "academia": 76,
         "zotero": 0,
-        "total": 72
+        "total": 76
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=CCA",
@@ -8094,7 +8094,7 @@
     {
       "id": "dca",
       "term": "DCA",
-      "pronunciation": "DCA",
+      "pronunciation": "D. C. A.",
       "zh": "去趋势对应分析",
       "category": "Statistics",
       "importance": 3,
@@ -8171,9 +8171,9 @@
         "network edge"
       ],
       "sourceCounts": {
-        "academia": 47,
+        "academia": 50,
         "zotero": 1,
-        "total": 48
+        "total": 51
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=edge",
@@ -8523,9 +8523,9 @@
         "network module"
       ],
       "sourceCounts": {
-        "academia": 84,
+        "academia": 88,
         "zotero": 0,
-        "total": 84
+        "total": 88
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=module",
@@ -8648,9 +8648,9 @@
         "Pielou's evenness"
       ],
       "sourceCounts": {
-        "academia": 41,
+        "academia": 46,
         "zotero": 0,
-        "total": 41
+        "total": 46
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=Pielou+evenness",
@@ -8748,9 +8748,9 @@
         "rarefy"
       ],
       "sourceCounts": {
-        "academia": 103,
+        "academia": 109,
         "zotero": 1,
-        "total": 104
+        "total": 110
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=rarefaction",
@@ -8773,9 +8773,9 @@
         "rarefied abundance table"
       ],
       "sourceCounts": {
-        "academia": 32,
+        "academia": 36,
         "zotero": 0,
-        "total": 32
+        "total": 36
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=rarefied+table",
@@ -8848,9 +8848,9 @@
         "residence time"
       ],
       "sourceCounts": {
-        "academia": 33,
+        "academia": 37,
         "zotero": 0,
-        "total": 33
+        "total": 37
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=turnover+time",
@@ -8898,9 +8898,9 @@
         "weighted gene co-expression network analysis"
       ],
       "sourceCounts": {
-        "academia": 58,
+        "academia": 61,
         "zotero": 3,
-        "total": 61
+        "total": 64
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=WGCNA",
@@ -8912,7 +8912,7 @@
     {
       "id": "auc",
       "term": "AUC",
-      "pronunciation": "AUC",
+      "pronunciation": "A. U. C.",
       "zh": "曲线下面积",
       "category": "Statistics",
       "importance": 2,
@@ -9019,9 +9019,9 @@
         "Venn"
       ],
       "sourceCounts": {
-        "academia": 56,
+        "academia": 61,
         "zotero": 3,
-        "total": 59
+        "total": 64
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=Venn+diagram",
@@ -9044,9 +9044,9 @@
         "microbiome"
       ],
       "sourceCounts": {
-        "academia": 138,
+        "academia": 144,
         "zotero": 157,
-        "total": 295
+        "total": 301
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=microbial+community",
@@ -9119,9 +9119,9 @@
         "spatial variability"
       ],
       "sourceCounts": {
-        "academia": 32,
+        "academia": 35,
         "zotero": 3,
-        "total": 35
+        "total": 38
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=spatial+heterogeneity",
@@ -9145,9 +9145,9 @@
         "richness"
       ],
       "sourceCounts": {
-        "academia": 128,
+        "academia": 133,
         "zotero": 0,
-        "total": 128
+        "total": 133
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=alpha+diversity",
@@ -9170,9 +9170,9 @@
         "community dissimilarity"
       ],
       "sourceCounts": {
-        "academia": 70,
+        "academia": 74,
         "zotero": 1,
-        "total": 71
+        "total": 75
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=beta+diversity",
@@ -9195,9 +9195,9 @@
         "microbial biofilm"
       ],
       "sourceCounts": {
-        "academia": 23,
+        "academia": 24,
         "zotero": 8,
-        "total": 31
+        "total": 32
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=biofilm",
@@ -9220,9 +9220,9 @@
         "cooccurrence network"
       ],
       "sourceCounts": {
-        "academia": 58,
+        "academia": 61,
         "zotero": 3,
-        "total": 61
+        "total": 64
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=co-occurrence+network",
@@ -9245,9 +9245,9 @@
         "microbial competition"
       ],
       "sourceCounts": {
-        "academia": 36,
+        "academia": 40,
         "zotero": 0,
-        "total": 36
+        "total": 40
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=competition",
@@ -9295,9 +9295,9 @@
         "metabolic cross-feeding"
       ],
       "sourceCounts": {
-        "academia": 14,
+        "academia": 17,
         "zotero": 0,
-        "total": 14
+        "total": 17
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=cross-feeding",
@@ -9345,9 +9345,9 @@
         "microbial dormancy"
       ],
       "sourceCounts": {
-        "academia": 22,
+        "academia": 25,
         "zotero": 5,
-        "total": 27
+        "total": 30
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=dormancy",
@@ -9370,9 +9370,9 @@
         "ecological discrimination"
       ],
       "sourceCounts": {
-        "academia": 15,
+        "academia": 18,
         "zotero": 0,
-        "total": 15
+        "total": 18
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=ecological+resolution",
@@ -9416,9 +9416,9 @@
         "EPS"
       ],
       "sourceCounts": {
-        "academia": 17,
+        "academia": 20,
         "zotero": 1,
-        "total": 18
+        "total": 21
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=extracellular+polymeric+substances",
@@ -9441,9 +9441,9 @@
         "redundant functions"
       ],
       "sourceCounts": {
-        "academia": 48,
+        "academia": 52,
         "zotero": 4,
-        "total": 52
+        "total": 56
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=functional+redundancy",
@@ -9512,9 +9512,9 @@
         "HGT"
       ],
       "sourceCounts": {
-        "academia": 20,
+        "academia": 21,
         "zotero": 0,
-        "total": 20
+        "total": 21
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=horizontal+gene+transfer",
@@ -9563,9 +9563,9 @@
         "metabolic flexibility"
       ],
       "sourceCounts": {
-        "academia": 40,
+        "academia": 43,
         "zotero": 0,
-        "total": 40
+        "total": 43
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=metabolic+versatility",
@@ -9663,9 +9663,9 @@
         "rare taxa"
       ],
       "sourceCounts": {
-        "academia": 50,
+        "academia": 54,
         "zotero": 0,
-        "total": 50
+        "total": 54
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=rare+biosphere",
@@ -9688,9 +9688,9 @@
         "community resilience"
       ],
       "sourceCounts": {
-        "academia": 50,
+        "academia": 54,
         "zotero": 14,
-        "total": 64
+        "total": 68
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=resilience",
@@ -9713,9 +9713,9 @@
         "community resistance"
       ],
       "sourceCounts": {
-        "academia": 63,
+        "academia": 67,
         "zotero": 19,
-        "total": 82
+        "total": 86
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=resistance",
@@ -10388,9 +10388,9 @@
         "spore formation"
       ],
       "sourceCounts": {
-        "academia": 16,
+        "academia": 19,
         "zotero": 0,
-        "total": 16
+        "total": 19
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=sporulation",
@@ -10663,9 +10663,9 @@
         "metagenomic assembly"
       ],
       "sourceCounts": {
-        "academia": 93,
+        "academia": 98,
         "zotero": 20,
-        "total": 113
+        "total": 118
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=assembly",
@@ -10713,9 +10713,9 @@
         "metagenomic binning"
       ],
       "sourceCounts": {
-        "academia": 27,
+        "academia": 30,
         "zotero": 4,
-        "total": 31
+        "total": 34
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=binning",
@@ -10786,9 +10786,9 @@
         "sample contamination"
       ],
       "sourceCounts": {
-        "academia": 54,
+        "academia": 57,
         "zotero": 5,
-        "total": 59
+        "total": 62
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=contamination",
@@ -10836,9 +10836,9 @@
         "abundance table"
       ],
       "sourceCounts": {
-        "academia": 22,
+        "academia": 23,
         "zotero": 0,
-        "total": 22
+        "total": 23
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=count+table",
@@ -10861,9 +10861,9 @@
         "read coverage"
       ],
       "sourceCounts": {
-        "academia": 89,
+        "academia": 93,
         "zotero": 0,
-        "total": 89
+        "total": 93
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=coverage",
@@ -10875,7 +10875,7 @@
     {
       "id": "dada2",
       "term": "DADA2",
-      "pronunciation": "DADA2",
+      "pronunciation": "dada two",
       "zh": "DADA2 去噪流程",
       "category": "Sequencing workflow",
       "importance": 5,
@@ -10912,9 +10912,9 @@
         "Divisive Amplicon Denoising Algorithm"
       ],
       "sourceCounts": {
-        "academia": 64,
+        "academia": 68,
         "zotero": 1,
-        "total": 65
+        "total": 69
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=DADA2",
@@ -10937,9 +10937,9 @@
         "sequence denoising"
       ],
       "sourceCounts": {
-        "academia": 31,
+        "academia": 34,
         "zotero": 0,
-        "total": 31
+        "total": 34
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=denoising",
@@ -10983,9 +10983,9 @@
         "DNA isolation"
       ],
       "sourceCounts": {
-        "academia": 82,
+        "academia": 86,
         "zotero": 11,
-        "total": 93
+        "total": 97
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=DNA+extraction",
@@ -11008,9 +11008,9 @@
         "blank extraction control"
       ],
       "sourceCounts": {
-        "academia": 13,
+        "academia": 16,
         "zotero": 0,
-        "total": 13
+        "total": 16
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=extraction+blank",
@@ -11034,9 +11034,9 @@
         "OTU table"
       ],
       "sourceCounts": {
-        "academia": 90,
+        "academia": 94,
         "zotero": 0,
-        "total": 90
+        "total": 94
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=feature+table",
@@ -11109,9 +11109,9 @@
         "genome completeness"
       ],
       "sourceCounts": {
-        "academia": 14,
+        "academia": 16,
         "zotero": 0,
-        "total": 14
+        "total": 16
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=MAG+completeness",
@@ -11159,9 +11159,9 @@
         "no-template control"
       ],
       "sourceCounts": {
-        "academia": 38,
+        "academia": 41,
         "zotero": 0,
-        "total": 38
+        "total": 41
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=negative+control",
@@ -11206,9 +11206,9 @@
         "PCR amplification"
       ],
       "sourceCounts": {
-        "academia": 85,
+        "academia": 89,
         "zotero": 6,
-        "total": 91
+        "total": 95
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=polymerase+chain+reaction",
@@ -11281,9 +11281,9 @@
         "mapping"
       ],
       "sourceCounts": {
-        "academia": 73,
+        "academia": 77,
         "zotero": 6,
-        "total": 79
+        "total": 83
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=read+mapping",
@@ -11382,9 +11382,9 @@
         "proportional abundance"
       ],
       "sourceCounts": {
-        "academia": 148,
+        "academia": 153,
         "zotero": 0,
-        "total": 148
+        "total": 153
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=relative+abundance",
@@ -11396,7 +11396,7 @@
     {
       "id": "rpk",
       "term": "RPK",
-      "pronunciation": "RPK",
+      "pronunciation": "R. P. K.",
       "zh": "每千碱基读段数",
       "category": "Sequencing workflow",
       "importance": 5,
@@ -11428,9 +11428,9 @@
         "reads per kilobase"
       ],
       "sourceCounts": {
-        "academia": 52,
+        "academia": 55,
         "zotero": 0,
-        "total": 52
+        "total": 55
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=RPK",
@@ -11453,9 +11453,9 @@
         "read depth"
       ],
       "sourceCounts": {
-        "academia": 72,
+        "academia": 77,
         "zotero": 0,
-        "total": 72
+        "total": 77
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=sequencing+depth",
@@ -11478,9 +11478,9 @@
         "shotgun metagenomics"
       ],
       "sourceCounts": {
-        "academia": 45,
+        "academia": 48,
         "zotero": 3,
-        "total": 48
+        "total": 51
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=shotgun+sequencing",
@@ -11524,9 +11524,9 @@
         "SIP"
       ],
       "sourceCounts": {
-        "academia": 46,
+        "academia": 50,
         "zotero": 1,
-        "total": 47
+        "total": 51
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=stable+isotope+probing",
@@ -11549,9 +11549,9 @@
         "taxonomy assignment"
       ],
       "sourceCounts": {
-        "academia": 32,
+        "academia": 35,
         "zotero": 0,
-        "total": 32
+        "total": 35
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=taxonomic+assignment",
@@ -11624,9 +11624,9 @@
         "absolute quantification"
       ],
       "sourceCounts": {
-        "academia": 42,
+        "academia": 46,
         "zotero": 0,
-        "total": 42
+        "total": 46
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=absolute+abundance",
@@ -11674,9 +11674,9 @@
         "ASV table"
       ],
       "sourceCounts": {
-        "academia": 89,
+        "academia": 93,
         "zotero": 0,
-        "total": 89
+        "total": 93
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=amplicon+variant+table",
@@ -11957,7 +11957,7 @@
     {
       "id": "dna-sip",
       "term": "DNA-SIP",
-      "pronunciation": "DNA-SIP",
+      "pronunciation": "D. N. A. S. I. P.",
       "zh": "DNA 稳定同位素探针",
       "category": "Sequencing workflow",
       "importance": 4,
@@ -11989,9 +11989,9 @@
         "DNA stable isotope probing"
       ],
       "sourceCounts": {
-        "academia": 17,
+        "academia": 18,
         "zotero": 0,
-        "total": 17
+        "total": 18
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=DNA-SIP",
@@ -12074,7 +12074,7 @@
     {
       "id": "gtdb-tk",
       "term": "GTDB-Tk",
-      "pronunciation": "GTDB-Tk",
+      "pronunciation": "G. T. D. B. toolkit",
       "zh": "GTDB-Tk 分类工具",
       "category": "Sequencing workflow",
       "importance": 4,
@@ -12102,9 +12102,9 @@
         "Genome Taxonomy Database Toolkit"
       ],
       "sourceCounts": {
-        "academia": 30,
+        "academia": 34,
         "zotero": 1,
-        "total": 31
+        "total": 35
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=GTDB-Tk",
@@ -12152,9 +12152,9 @@
         "library prep"
       ],
       "sourceCounts": {
-        "academia": 66,
+        "academia": 70,
         "zotero": 0,
-        "total": 66
+        "total": 70
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=library+preparation",
@@ -12177,9 +12177,9 @@
         "sequencing library size"
       ],
       "sourceCounts": {
-        "academia": 5,
+        "academia": 6,
         "zotero": 0,
-        "total": 5
+        "total": 6
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=library+size",
@@ -12348,9 +12348,9 @@
         "paired end sequencing"
       ],
       "sourceCounts": {
-        "academia": 56,
+        "academia": 60,
         "zotero": 0,
-        "total": 56
+        "total": 60
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=paired-end+reads",
@@ -12398,9 +12398,9 @@
         "positive experimental control"
       ],
       "sourceCounts": {
-        "academia": 13,
+        "academia": 16,
         "zotero": 0,
-        "total": 13
+        "total": 16
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=positive+control",
@@ -12412,7 +12412,7 @@
     {
       "id": "qiime-2",
       "term": "QIIME 2",
-      "pronunciation": "QIIME 2",
+      "pronunciation": "chime two",
       "zh": "QIIME 2 微生物组流程",
       "category": "Sequencing workflow",
       "importance": 4,
@@ -12454,7 +12454,7 @@
     {
       "id": "qpcr",
       "term": "qPCR",
-      "pronunciation": "qPCR",
+      "pronunciation": "Q. P. C. R.",
       "zh": "定量 PCR",
       "category": "Sequencing workflow",
       "importance": 4,
@@ -12481,9 +12481,9 @@
         "quantitative PCR"
       ],
       "sourceCounts": {
-        "academia": 83,
+        "academia": 87,
         "zotero": 3,
-        "total": 86
+        "total": 90
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=qPCR",
@@ -12506,9 +12506,9 @@
         "standard curve"
       ],
       "sourceCounts": {
-        "academia": 31,
+        "academia": 34,
         "zotero": 0,
-        "total": 31
+        "total": 34
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=qPCR+standard+curve",
@@ -12581,9 +12581,9 @@
         "sequence count"
       ],
       "sourceCounts": {
-        "academia": 27,
+        "academia": 30,
         "zotero": 0,
-        "total": 27
+        "total": 30
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=read+count",
@@ -12607,9 +12607,9 @@
         "Phred score"
       ],
       "sourceCounts": {
-        "academia": 15,
+        "academia": 18,
         "zotero": 0,
-        "total": 15
+        "total": 18
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=read+quality",
@@ -12669,7 +12669,7 @@
     {
       "id": "tpm",
       "term": "TPM",
-      "pronunciation": "TPM",
+      "pronunciation": "T. P. M.",
       "zh": "每百万转录本标准化值",
       "category": "Sequencing workflow",
       "importance": 4,
@@ -12701,9 +12701,9 @@
         "transcripts per million"
       ],
       "sourceCounts": {
-        "academia": 45,
+        "academia": 48,
         "zotero": 0,
-        "total": 45
+        "total": 48
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=TPM",
@@ -12726,9 +12726,9 @@
         "sample barcode"
       ],
       "sourceCounts": {
-        "academia": 57,
+        "academia": 61,
         "zotero": 0,
-        "total": 57
+        "total": 61
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=barcode",
@@ -12815,7 +12815,7 @@
     {
       "id": "ddpcr",
       "term": "ddPCR",
-      "pronunciation": "ddPCR",
+      "pronunciation": "D. D. P. C. R.",
       "zh": "数字滴度 PCR",
       "category": "Sequencing workflow",
       "importance": 3,
@@ -12867,9 +12867,9 @@
         "sample demultiplexing"
       ],
       "sourceCounts": {
-        "academia": 23,
+        "academia": 26,
         "zotero": 0,
-        "total": 23
+        "total": 26
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=demultiplexing",
@@ -12942,9 +12942,9 @@
         "enrichment"
       ],
       "sourceCounts": {
-        "academia": 87,
+        "academia": 91,
         "zotero": 2,
-        "total": 89
+        "total": 93
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=enrichment+culture",
@@ -13117,9 +13117,9 @@
         "MAR"
       ],
       "sourceCounts": {
-        "academia": 26,
+        "academia": 29,
         "zotero": 6,
-        "total": 32
+        "total": 35
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=microautoradiography",
@@ -13142,9 +13142,9 @@
         "microcosm experiment"
       ],
       "sourceCounts": {
-        "academia": 19,
+        "academia": 20,
         "zotero": 0,
-        "total": 19
+        "total": 20
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=microcosm",
@@ -13288,9 +13288,9 @@
         "gene prediction"
       ],
       "sourceCounts": {
-        "academia": 27,
+        "academia": 31,
         "zotero": 0,
-        "total": 27
+        "total": 31
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=Prodigal",
@@ -13327,7 +13327,7 @@
     {
       "id": "rpkm",
       "term": "RPKM",
-      "pronunciation": "RPKM",
+      "pronunciation": "R. P. K. M.",
       "zh": "每千碱基每百万 reads",
       "category": "Sequencing workflow",
       "importance": 3,
@@ -13429,9 +13429,9 @@
         "metaSPAdes"
       ],
       "sourceCounts": {
-        "academia": 17,
+        "academia": 21,
         "zotero": 0,
-        "total": 17
+        "total": 21
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=SPAdes",
@@ -13518,7 +13518,7 @@
     {
       "id": "gtdb",
       "term": "GTDB",
-      "pronunciation": "GTDB",
+      "pronunciation": "G. T. D. B.",
       "zh": "基因组分类数据库",
       "category": "Databases",
       "importance": 5,
@@ -13550,9 +13550,9 @@
         "Genome Taxonomy Database"
       ],
       "sourceCounts": {
-        "academia": 68,
+        "academia": 73,
         "zotero": 1,
-        "total": 69
+        "total": 74
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=GTDB",
@@ -13600,9 +13600,9 @@
         "SILVA rRNA database"
       ],
       "sourceCounts": {
-        "academia": 30,
+        "academia": 33,
         "zotero": 0,
-        "total": 30
+        "total": 33
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=SILVA+database",
@@ -13700,9 +13700,9 @@
         "climatic gradient"
       ],
       "sourceCounts": {
-        "academia": 117,
+        "academia": 121,
         "zotero": 18,
-        "total": 135
+        "total": 139
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=climate+gradient",
@@ -13750,9 +13750,9 @@
         "mineral nutrient water axis"
       ],
       "sourceCounts": {
-        "academia": 24,
+        "academia": 27,
         "zotero": 0,
-        "total": 24
+        "total": 27
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=mineral-nutrient-water+axis",
@@ -13776,9 +13776,9 @@
         "pedogenesis"
       ],
       "sourceCounts": {
-        "academia": 82,
+        "academia": 86,
         "zotero": 5,
-        "total": 87
+        "total": 91
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=pedogenic+development",
@@ -13799,9 +13799,9 @@
       "abbreviation": null,
       "searchTerms": [],
       "sourceCounts": {
-        "academia": 63,
+        "academia": 67,
         "zotero": 111,
-        "total": 174
+        "total": 178
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=rhizosphere",
@@ -13825,9 +13825,9 @@
         "root exudate"
       ],
       "sourceCounts": {
-        "academia": 20,
+        "academia": 23,
         "zotero": 14,
-        "total": 34
+        "total": 37
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=root+exudates",
@@ -13850,9 +13850,9 @@
         "depth"
       ],
       "sourceCounts": {
-        "academia": 284,
+        "academia": 291,
         "zotero": 62,
-        "total": 346
+        "total": 353
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=soil+depth",
@@ -13875,9 +13875,9 @@
         "moisture"
       ],
       "sourceCounts": {
-        "academia": 148,
+        "academia": 154,
         "zotero": 37,
-        "total": 185
+        "total": 191
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=soil+moisture",
@@ -13900,9 +13900,9 @@
         "profile"
       ],
       "sourceCounts": {
-        "academia": 128,
+        "academia": 132,
         "zotero": 11,
-        "total": 139
+        "total": 143
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=soil+profile",
@@ -13950,9 +13950,9 @@
         "biological soil crust"
       ],
       "sourceCounts": {
-        "academia": 21,
+        "academia": 24,
         "zotero": 10,
-        "total": 31
+        "total": 34
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=biocrust",
@@ -13975,9 +13975,9 @@
         "bulked soil"
       ],
       "sourceCounts": {
-        "academia": 24,
+        "academia": 25,
         "zotero": 0,
-        "total": 24
+        "total": 25
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=bulk+soil",
@@ -14017,9 +14017,9 @@
         "EC"
       ],
       "sourceCounts": {
-        "academia": 110,
+        "academia": 116,
         "zotero": 0,
-        "total": 110
+        "total": 116
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=electrical+conductivity",
@@ -14088,9 +14088,9 @@
         "MAP"
       ],
       "sourceCounts": {
-        "academia": 135,
+        "academia": 140,
         "zotero": 4,
-        "total": 139
+        "total": 144
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=mean+annual+precipitation",
@@ -14134,9 +14134,9 @@
         "MAT"
       ],
       "sourceCounts": {
-        "academia": 55,
+        "academia": 58,
         "zotero": 1,
-        "total": 56
+        "total": 59
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=mean+annual+temperature",
@@ -14159,9 +14159,9 @@
         "oxygen limitation"
       ],
       "sourceCounts": {
-        "academia": 53,
+        "academia": 57,
         "zotero": 6,
-        "total": 59
+        "total": 63
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=oxygen+availability",
@@ -14255,9 +14255,9 @@
         "temperature"
       ],
       "sourceCounts": {
-        "academia": 108,
+        "academia": 112,
         "zotero": 38,
-        "total": 146
+        "total": 150
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=soil+temperature",
@@ -14280,9 +14280,9 @@
         "subsoil"
       ],
       "sourceCounts": {
-        "academia": 58,
+        "academia": 62,
         "zotero": 1,
-        "total": 59
+        "total": 63
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=subsurface+soil",
@@ -14330,9 +14330,9 @@
         "topsoil"
       ],
       "sourceCounts": {
-        "academia": 73,
+        "academia": 77,
         "zotero": 10,
-        "total": 83
+        "total": 87
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=surface+soil",
@@ -14505,9 +14505,9 @@
         "soil erosion"
       ],
       "sourceCounts": {
-        "academia": 53,
+        "academia": 57,
         "zotero": 8,
-        "total": 61
+        "total": 65
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=erosion",
@@ -14530,9 +14530,9 @@
         "ET"
       ],
       "sourceCounts": {
-        "academia": 21,
+        "academia": 22,
         "zotero": 3,
-        "total": 24
+        "total": 25
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=evapotranspiration",
@@ -14777,9 +14777,9 @@
         "CN ratio"
       ],
       "sourceCounts": {
-        "academia": 56,
+        "academia": 60,
         "zotero": 0,
-        "total": 56
+        "total": 60
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=C%3AN+ratio",
@@ -14848,9 +14848,9 @@
         "DOM"
       ],
       "sourceCounts": {
-        "academia": 43,
+        "academia": 47,
         "zotero": 1,
-        "total": 44
+        "total": 48
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=dissolved+organic+matter",
@@ -14898,9 +14898,9 @@
         "mineral stabilization"
       ],
       "sourceCounts": {
-        "academia": 29,
+        "academia": 32,
         "zotero": 0,
-        "total": 29
+        "total": 32
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=mineral+protection",
@@ -14939,9 +14939,9 @@
         "MAOM"
       ],
       "sourceCounts": {
-        "academia": 31,
+        "academia": 34,
         "zotero": 1,
-        "total": 32
+        "total": 35
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=mineral-associated+organic+matter",
@@ -14964,9 +14964,9 @@
         "NO3"
       ],
       "sourceCounts": {
-        "academia": 124,
+        "academia": 133,
         "zotero": 4,
-        "total": 128
+        "total": 137
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=nitrate",
@@ -15014,9 +15014,9 @@
         "soil pH"
       ],
       "sourceCounts": {
-        "academia": 158,
+        "academia": 163,
         "zotero": 44,
-        "total": 202
+        "total": 207
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=pH",
@@ -15040,9 +15040,9 @@
         "Al oxides"
       ],
       "sourceCounts": {
-        "academia": 66,
+        "academia": 72,
         "zotero": 0,
-        "total": 66
+        "total": 72
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=reactive+aluminum",
@@ -15066,9 +15066,9 @@
         "Mn oxides"
       ],
       "sourceCounts": {
-        "academia": 83,
+        "academia": 90,
         "zotero": 0,
-        "total": 83
+        "total": 90
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=reactive+manganese",
@@ -15137,9 +15137,9 @@
         "SOM"
       ],
       "sourceCounts": {
-        "academia": 72,
+        "academia": 76,
         "zotero": 16,
-        "total": 88
+        "total": 92
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=soil+organic+matter",
@@ -15162,9 +15162,9 @@
         "salinity"
       ],
       "sourceCounts": {
-        "academia": 81,
+        "academia": 85,
         "zotero": 16,
-        "total": 97
+        "total": 101
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=soil+salinity",
@@ -15233,9 +15233,9 @@
         "TOC"
       ],
       "sourceCounts": {
-        "academia": 60,
+        "academia": 65,
         "zotero": 0,
-        "total": 60
+        "total": 65
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=total+organic+carbon",
@@ -15258,9 +15258,9 @@
         "NH4"
       ],
       "sourceCounts": {
-        "academia": 107,
+        "academia": 115,
         "zotero": 0,
-        "total": 107
+        "total": 115
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=ammonium",
@@ -15284,9 +15284,9 @@
         "AP"
       ],
       "sourceCounts": {
-        "academia": 52,
+        "academia": 56,
         "zotero": 0,
-        "total": 52
+        "total": 56
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=available+phosphorus",
@@ -15380,9 +15380,9 @@
         "humics"
       ],
       "sourceCounts": {
-        "academia": 25,
+        "academia": 26,
         "zotero": 3,
-        "total": 28
+        "total": 29
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=humic+substances",
@@ -15405,9 +15405,9 @@
         "stable organic matter"
       ],
       "sourceCounts": {
-        "academia": 24,
+        "academia": 25,
         "zotero": 0,
-        "total": 24
+        "total": 25
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=humus",
@@ -15501,9 +15501,9 @@
         "necromass"
       ],
       "sourceCounts": {
-        "academia": 57,
+        "academia": 61,
         "zotero": 7,
-        "total": 64
+        "total": 68
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=microbial+necromass",
@@ -15617,9 +15617,9 @@
         "SO4"
       ],
       "sourceCounts": {
-        "academia": 59,
+        "academia": 63,
         "zotero": 4,
-        "total": 63
+        "total": 67
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=sulfate",
@@ -15692,9 +15692,9 @@
         "BS"
       ],
       "sourceCounts": {
-        "academia": 24,
+        "academia": 25,
         "zotero": 0,
-        "total": 24
+        "total": 25
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=base+saturation",
@@ -15717,9 +15717,9 @@
         "Ca"
       ],
       "sourceCounts": {
-        "academia": 27,
+        "academia": 28,
         "zotero": 3,
-        "total": 30
+        "total": 31
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=calcium",
@@ -15767,9 +15767,9 @@
         "Cl"
       ],
       "sourceCounts": {
-        "academia": 24,
+        "academia": 25,
         "zotero": 0,
-        "total": 24
+        "total": 25
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=chloride",
@@ -16088,9 +16088,9 @@
         "nitrification inhibition"
       ],
       "sourceCounts": {
-        "academia": 16,
+        "academia": 17,
         "zotero": 0,
-        "total": 16
+        "total": 17
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=nitrification+inhibitor",
@@ -16114,9 +16114,9 @@
         "litter"
       ],
       "sourceCounts": {
-        "academia": 55,
+        "academia": 59,
         "zotero": 19,
-        "total": 74
+        "total": 78
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=plant+residue",
@@ -16139,9 +16139,9 @@
         "K"
       ],
       "sourceCounts": {
-        "academia": 33,
+        "academia": 36,
         "zotero": 6,
-        "total": 39
+        "total": 42
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=potassium",
@@ -16235,9 +16235,9 @@
         "Na"
       ],
       "sourceCounts": {
-        "academia": 62,
+        "academia": 66,
         "zotero": 1,
-        "total": 63
+        "total": 67
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=sodium",
@@ -16285,9 +16285,9 @@
         "TP"
       ],
       "sourceCounts": {
-        "academia": 28,
+        "academia": 31,
         "zotero": 0,
-        "total": 28
+        "total": 31
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=total+phosphorus",
@@ -16356,9 +16356,9 @@
         "aggregate"
       ],
       "sourceCounts": {
-        "academia": 47,
+        "academia": 50,
         "zotero": 9,
-        "total": 56
+        "total": 59
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=soil+aggregate",
@@ -16381,9 +16381,9 @@
         "texture"
       ],
       "sourceCounts": {
-        "academia": 70,
+        "academia": 74,
         "zotero": 10,
-        "total": 80
+        "total": 84
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=soil+texture",
@@ -16431,9 +16431,9 @@
         "soil bulk density"
       ],
       "sourceCounts": {
-        "academia": 26,
+        "academia": 27,
         "zotero": 0,
-        "total": 26
+        "total": 27
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=bulk+density",
@@ -16456,9 +16456,9 @@
         "clay fraction"
       ],
       "sourceCounts": {
-        "academia": 73,
+        "academia": 77,
         "zotero": 6,
-        "total": 79
+        "total": 83
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=clay",
@@ -16779,9 +16779,9 @@
         "sand fraction"
       ],
       "sourceCounts": {
-        "academia": 27,
+        "academia": 28,
         "zotero": 0,
-        "total": 27
+        "total": 28
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=sand",
@@ -16905,9 +16905,9 @@
         "DCB-extractable iron"
       ],
       "sourceCounts": {
-        "academia": 25,
+        "academia": 28,
         "zotero": 1,
-        "total": 26
+        "total": 29
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=dithionite-extractable+iron",
@@ -16930,9 +16930,9 @@
         "Mn oxides"
       ],
       "sourceCounts": {
-        "academia": 46,
+        "academia": 50,
         "zotero": 0,
-        "total": 46
+        "total": 50
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=manganese+oxides",
@@ -16956,9 +16956,9 @@
         "oxalate extractable Al"
       ],
       "sourceCounts": {
-        "academia": 65,
+        "academia": 71,
         "zotero": 0,
-        "total": 65
+        "total": 71
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=oxalate-extractable+aluminum",
@@ -16981,9 +16981,9 @@
         "soil parent material"
       ],
       "sourceCounts": {
-        "academia": 65,
+        "academia": 69,
         "zotero": 0,
-        "total": 65
+        "total": 69
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=parent+material",
@@ -17106,9 +17106,9 @@
         "clay mineral"
       ],
       "sourceCounts": {
-        "academia": 50,
+        "academia": 54,
         "zotero": 4,
-        "total": 54
+        "total": 58
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=clay+minerals",
@@ -17157,9 +17157,9 @@
         "oxalate extractable Fe"
       ],
       "sourceCounts": {
-        "academia": 66,
+        "academia": 72,
         "zotero": 0,
-        "total": 66
+        "total": 72
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=oxalate-extractable+iron",
@@ -17182,9 +17182,9 @@
         "pedogenic oxides"
       ],
       "sourceCounts": {
-        "academia": 22,
+        "academia": 23,
         "zotero": 0,
-        "total": 22
+        "total": 23
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=pedogenic+oxide",
@@ -17232,9 +17232,9 @@
         "rock substrate"
       ],
       "sourceCounts": {
-        "academia": 56,
+        "academia": 60,
         "zotero": 9,
-        "total": 65
+        "total": 69
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=bedrock",
@@ -17282,9 +17282,9 @@
         "granitic rock"
       ],
       "sourceCounts": {
-        "academia": 25,
+        "academia": 26,
         "zotero": 0,
-        "total": 25
+        "total": 26
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=granite",
@@ -17382,9 +17382,9 @@
         "archaeal"
       ],
       "sourceCounts": {
-        "academia": 212,
+        "academia": 219,
         "zotero": 120,
-        "total": 332
+        "total": 339
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=Archaea",
@@ -17407,9 +17407,9 @@
         "ascomycetes"
       ],
       "sourceCounts": {
-        "academia": 24,
+        "academia": 25,
         "zotero": 1,
-        "total": 25
+        "total": 26
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=Ascomycota",
@@ -17432,9 +17432,9 @@
         "bacterial"
       ],
       "sourceCounts": {
-        "academia": 177,
+        "academia": 183,
         "zotero": 267,
-        "total": 444
+        "total": 450
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=Bacteria",
@@ -17457,9 +17457,9 @@
         "fungal"
       ],
       "sourceCounts": {
-        "academia": 81,
+        "academia": 85,
         "zotero": 143,
-        "total": 224
+        "total": 228
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=Fungi",
@@ -17482,9 +17482,9 @@
         "Acidobacteria"
       ],
       "sourceCounts": {
-        "academia": 80,
+        "academia": 84,
         "zotero": 9,
-        "total": 89
+        "total": 93
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=Acidobacteriota",
@@ -17505,9 +17505,9 @@
       "abbreviation": null,
       "searchTerms": [],
       "sourceCounts": {
-        "academia": 65,
+        "academia": 69,
         "zotero": 4,
-        "total": 69
+        "total": 73
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=Actinobacteria",
@@ -17530,9 +17530,9 @@
         "actinomycetes"
       ],
       "sourceCounts": {
-        "academia": 24,
+        "academia": 27,
         "zotero": 7,
-        "total": 31
+        "total": 34
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=actinomycete",
@@ -17555,9 +17555,9 @@
         "Alpha Proteobacteria"
       ],
       "sourceCounts": {
-        "academia": 39,
+        "academia": 42,
         "zotero": 0,
-        "total": 39
+        "total": 42
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=Alphaproteobacteria",
@@ -17605,9 +17605,9 @@
         "basidiomycetes"
       ],
       "sourceCounts": {
-        "academia": 22,
+        "academia": 23,
         "zotero": 0,
-        "total": 22
+        "total": 23
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=Basidiomycota",
@@ -17628,9 +17628,9 @@
       "abbreviation": null,
       "searchTerms": [],
       "sourceCounts": {
-        "academia": 60,
+        "academia": 64,
         "zotero": 2,
-        "total": 62
+        "total": 66
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=Chloroflexi",
@@ -17803,9 +17803,9 @@
         "Nitrososphaera"
       ],
       "sourceCounts": {
-        "academia": 99,
+        "academia": 103,
         "zotero": 4,
-        "total": 103
+        "total": 107
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=Nitrososphaeria",
@@ -17851,9 +17851,9 @@
       "abbreviation": null,
       "searchTerms": [],
       "sourceCounts": {
-        "academia": 76,
+        "academia": 80,
         "zotero": 6,
-        "total": 82
+        "total": 86
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=Proteobacteria",
@@ -17899,9 +17899,9 @@
       "abbreviation": null,
       "searchTerms": [],
       "sourceCounts": {
-        "academia": 41,
+        "academia": 45,
         "zotero": 7,
-        "total": 48
+        "total": 52
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=Thaumarchaeota",
@@ -17924,9 +17924,9 @@
         "Acidimicrobiales"
       ],
       "sourceCounts": {
-        "academia": 23,
+        "academia": 24,
         "zotero": 0,
-        "total": 23
+        "total": 24
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=Acidimicrobiia",
@@ -18024,9 +18024,9 @@
         "Firmicutes"
       ],
       "sourceCounts": {
-        "academia": 60,
+        "academia": 64,
         "zotero": 0,
-        "total": 60
+        "total": 64
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=Bacillota",
@@ -18049,9 +18049,9 @@
         "Bacteroidetes"
       ],
       "sourceCounts": {
-        "academia": 31,
+        "academia": 32,
         "zotero": 0,
-        "total": 31
+        "total": 32
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=Bacteroidota",
@@ -18074,9 +18074,9 @@
         "Beta Proteobacteria"
       ],
       "sourceCounts": {
-        "academia": 25,
+        "academia": 28,
         "zotero": 1,
-        "total": 26
+        "total": 29
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=Betaproteobacteria",
@@ -18147,9 +18147,9 @@
       "abbreviation": null,
       "searchTerms": [],
       "sourceCounts": {
-        "academia": 87,
+        "academia": 95,
         "zotero": 0,
-        "total": 87
+        "total": 95
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=Crenarchaeota",
@@ -18222,9 +18222,9 @@
         "Delta Proteobacteria"
       ],
       "sourceCounts": {
-        "academia": 13,
+        "academia": 16,
         "zotero": 3,
-        "total": 16
+        "total": 19
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=Deltaproteobacteria",
@@ -18297,9 +18297,9 @@
         "Euryarchaea"
       ],
       "sourceCounts": {
-        "academia": 34,
+        "academia": 35,
         "zotero": 0,
-        "total": 34
+        "total": 35
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=Euryarchaeota",
@@ -18322,9 +18322,9 @@
         "Gemmatimonadetes"
       ],
       "sourceCounts": {
-        "academia": 75,
+        "academia": 79,
         "zotero": 0,
-        "total": 75
+        "total": 79
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=Gemmatimonadota",
@@ -18347,9 +18347,9 @@
         "Methanobacteriales"
       ],
       "sourceCounts": {
-        "academia": 40,
+        "academia": 44,
         "zotero": 0,
-        "total": 40
+        "total": 44
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=Methanobacteria",
@@ -18372,9 +18372,9 @@
         "Methanomicrobiales"
       ],
       "sourceCounts": {
-        "academia": 19,
+        "academia": 20,
         "zotero": 0,
-        "total": 19
+        "total": 20
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=Methanomicrobia",
@@ -18572,9 +18572,9 @@
         "Planctomycetota"
       ],
       "sourceCounts": {
-        "academia": 59,
+        "academia": 63,
         "zotero": 0,
-        "total": 59
+        "total": 63
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=Planctomycetes",
@@ -18747,9 +18747,9 @@
         "Verrucomicrobiota"
       ],
       "sourceCounts": {
-        "academia": 59,
+        "academia": 63,
         "zotero": 0,
-        "total": 59
+        "total": 63
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=Verrucomicrobia",
@@ -18797,9 +18797,9 @@
         "virus"
       ],
       "sourceCounts": {
-        "academia": 23,
+        "academia": 26,
         "zotero": 4,
-        "total": 27
+        "total": 30
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=viruses",
@@ -18872,9 +18872,9 @@
         "Gemmatimonadaceae family"
       ],
       "sourceCounts": {
-        "academia": 22,
+        "academia": 23,
         "zotero": 0,
-        "total": 22
+        "total": 23
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=Gemmatimonadaceae",
@@ -18997,9 +18997,9 @@
         "zygomycetes"
       ],
       "sourceCounts": {
-        "academia": 17,
+        "academia": 18,
         "zotero": 0,
-        "total": 17
+        "total": 18
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=Zygomycota",
@@ -19022,9 +19022,9 @@
         "methanogenic archaea"
       ],
       "sourceCounts": {
-        "academia": 46,
+        "academia": 50,
         "zotero": 5,
-        "total": 51
+        "total": 55
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=methanogen",
@@ -19122,9 +19122,9 @@
         "methanotrophy"
       ],
       "sourceCounts": {
-        "academia": 20,
+        "academia": 21,
         "zotero": 1,
-        "total": 21
+        "total": 22
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=methanotroph",
@@ -19163,9 +19163,9 @@
         "AOA"
       ],
       "sourceCounts": {
-        "academia": 87,
+        "academia": 93,
         "zotero": 8,
-        "total": 95
+        "total": 101
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=ammonia-oxidizing+archaea",
@@ -19254,9 +19254,9 @@
         "AOB"
       ],
       "sourceCounts": {
-        "academia": 35,
+        "academia": 39,
         "zotero": 3,
-        "total": 38
+        "total": 42
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=ammonia-oxidizing+bacteria",
@@ -19568,9 +19568,9 @@
         "methylotrophic microbe"
       ],
       "sourceCounts": {
-        "academia": 15,
+        "academia": 16,
         "zotero": 0,
-        "total": 15
+        "total": 16
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=methylotroph",
@@ -19632,7 +19632,7 @@
     {
       "id": "pgpr",
       "term": "PGPR",
-      "pronunciation": "PGPR",
+      "pronunciation": "P. G. P. R.",
       "zh": "促植物生长根际细菌",
       "category": "Microbial guilds",
       "importance": 4,
@@ -20069,9 +20069,9 @@
         "mixotrophy"
       ],
       "sourceCounts": {
-        "academia": 32,
+        "academia": 36,
         "zotero": 3,
-        "total": 35
+        "total": 39
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=mixotroph",
@@ -20470,9 +20470,9 @@
         "aerobic ammonia oxidation"
       ],
       "sourceCounts": {
-        "academia": 48,
+        "academia": 52,
         "zotero": 1,
-        "total": 49
+        "total": 53
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=ammonia+oxidation",
@@ -20484,7 +20484,7 @@
     {
       "id": "atp",
       "term": "ATP",
-      "pronunciation": "ATP",
+      "pronunciation": "A. T. P.",
       "zh": "三磷酸腺苷",
       "category": "Biogeochemical functions",
       "importance": 5,
@@ -20516,9 +20516,9 @@
         "adenosine triphosphate"
       ],
       "sourceCounts": {
-        "academia": 26,
+        "academia": 27,
         "zotero": 3,
-        "total": 29
+        "total": 30
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=ATP",
@@ -20556,7 +20556,7 @@
     {
       "id": "cue",
       "term": "CUE",
-      "pronunciation": "CUE",
+      "pronunciation": "C. U. E.",
       "zh": "碳利用效率",
       "category": "Biogeochemical functions",
       "importance": 5,
@@ -20614,9 +20614,9 @@
         "denitrifying process"
       ],
       "sourceCounts": {
-        "academia": 31,
+        "academia": 34,
         "zotero": 3,
-        "total": 34
+        "total": 37
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=denitrification",
@@ -20637,9 +20637,9 @@
       "abbreviation": null,
       "searchTerms": [],
       "sourceCounts": {
-        "academia": 44,
+        "academia": 48,
         "zotero": 0,
-        "total": 44
+        "total": 48
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=electron+acceptor",
@@ -20662,9 +20662,9 @@
         "reducing substrate"
       ],
       "sourceCounts": {
-        "academia": 18,
+        "academia": 19,
         "zotero": 0,
-        "total": 18
+        "total": 19
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=electron+donor",
@@ -20712,9 +20712,9 @@
         "soil respiration"
       ],
       "sourceCounts": {
-        "academia": 20,
+        "academia": 23,
         "zotero": 8,
-        "total": 28
+        "total": 31
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=microbial+respiration",
@@ -20737,9 +20737,9 @@
         "nitrifying process"
       ],
       "sourceCounts": {
-        "academia": 72,
+        "academia": 76,
         "zotero": 1,
-        "total": 73
+        "total": 77
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=nitrification",
@@ -20762,9 +20762,9 @@
         "N cycle"
       ],
       "sourceCounts": {
-        "academia": 41,
+        "academia": 44,
         "zotero": 9,
-        "total": 50
+        "total": 53
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=nitrogen+cycling",
@@ -20787,9 +20787,9 @@
         "N fixation"
       ],
       "sourceCounts": {
-        "academia": 68,
+        "academia": 72,
         "zotero": 4,
-        "total": 72
+        "total": 76
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=nitrogen+fixation",
@@ -20862,9 +20862,9 @@
         "TEA"
       ],
       "sourceCounts": {
-        "academia": 20,
+        "academia": 21,
         "zotero": 1,
-        "total": 21
+        "total": 22
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=terminal+electron+acceptor",
@@ -20912,9 +20912,9 @@
         "acetate formation"
       ],
       "sourceCounts": {
-        "academia": 18,
+        "academia": 21,
         "zotero": 0,
-        "total": 18
+        "total": 21
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=acetogenesis",
@@ -20937,9 +20937,9 @@
         "oxic respiration"
       ],
       "sourceCounts": {
-        "academia": 22,
+        "academia": 23,
         "zotero": 0,
-        "total": 22
+        "total": 23
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=aerobic+respiration",
@@ -20962,9 +20962,9 @@
         "anaerobic energy metabolism"
       ],
       "sourceCounts": {
-        "academia": 17,
+        "academia": 18,
         "zotero": 0,
-        "total": 17
+        "total": 18
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=anaerobic+respiration",
@@ -21187,9 +21187,9 @@
         "carbon degradation"
       ],
       "sourceCounts": {
-        "academia": 20,
+        "academia": 23,
         "zotero": 3,
-        "total": 23
+        "total": 26
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=carbon+acquisition",
@@ -21212,9 +21212,9 @@
         "CO2 fixation"
       ],
       "sourceCounts": {
-        "academia": 68,
+        "academia": 72,
         "zotero": 0,
-        "total": 68
+        "total": 72
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=carbon+fixation",
@@ -21237,9 +21237,9 @@
         "chemolithotrophic"
       ],
       "sourceCounts": {
-        "academia": 45,
+        "academia": 50,
         "zotero": 6,
-        "total": 51
+        "total": 56
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=chemolithotrophy",
@@ -21338,9 +21338,9 @@
         "desiccation tolerant"
       ],
       "sourceCounts": {
-        "academia": 41,
+        "academia": 45,
         "zotero": 0,
-        "total": 41
+        "total": 45
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=desiccation+tolerance",
@@ -21375,7 +21375,7 @@
     {
       "id": "dnra",
       "term": "DNRA",
-      "pronunciation": "DNRA",
+      "pronunciation": "D. N. R. A.",
       "zh": "异化硝酸盐还原为铵",
       "category": "Biogeochemical functions",
       "importance": 4,
@@ -21408,9 +21408,9 @@
         "nitrate ammonification"
       ],
       "sourceCounts": {
-        "academia": 16,
+        "academia": 19,
         "zotero": 0,
-        "total": 16
+        "total": 19
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=DNRA",
@@ -21433,9 +21433,9 @@
         "EET"
       ],
       "sourceCounts": {
-        "academia": 17,
+        "academia": 18,
         "zotero": 1,
-        "total": 18
+        "total": 19
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=extracellular+electron+transfer",
@@ -21458,9 +21458,9 @@
         "ferric iron reduction"
       ],
       "sourceCounts": {
-        "academia": 32,
+        "academia": 36,
         "zotero": 3,
-        "total": 35
+        "total": 39
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=Fe%28III%29+reduction",
@@ -21508,9 +21508,9 @@
         "fermentative metabolism"
       ],
       "sourceCounts": {
-        "academia": 37,
+        "academia": 41,
         "zotero": 3,
-        "total": 40
+        "total": 44
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=fermentation",
@@ -21733,9 +21733,9 @@
         "plant litter decomposition"
       ],
       "sourceCounts": {
-        "academia": 36,
+        "academia": 40,
         "zotero": 6,
-        "total": 42
+        "total": 46
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=litter+decomposition",
@@ -21808,9 +21808,9 @@
         "methane production"
       ],
       "sourceCounts": {
-        "academia": 44,
+        "academia": 48,
         "zotero": 0,
-        "total": 44
+        "total": 48
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=methanogenesis",
@@ -21883,9 +21883,9 @@
         "organic matter mineralization"
       ],
       "sourceCounts": {
-        "academia": 62,
+        "academia": 66,
         "zotero": 5,
-        "total": 67
+        "total": 71
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=mineralization",
@@ -21897,7 +21897,7 @@
     {
       "id": "nadh",
       "term": "NADH",
-      "pronunciation": "NADH",
+      "pronunciation": "N. A. D. H.",
       "zh": "还原型 NAD",
       "category": "Biogeochemical functions",
       "importance": 4,
@@ -21943,7 +21943,7 @@
     {
       "id": "nadph",
       "term": "NADPH",
-      "pronunciation": "NADPH",
+      "pronunciation": "N. A. D. P. H.",
       "zh": "还原型 NADP",
       "category": "Biogeochemical functions",
       "importance": 4,
@@ -22070,9 +22070,9 @@
         "C1 metabolism"
       ],
       "sourceCounts": {
-        "academia": 25,
+        "academia": 28,
         "zotero": 0,
-        "total": 25
+        "total": 28
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=one-carbon+metabolism",
@@ -22095,9 +22095,9 @@
         "osmoprotection"
       ],
       "sourceCounts": {
-        "academia": 25,
+        "academia": 28,
         "zotero": 0,
-        "total": 25
+        "total": 28
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=osmotic+stress",
@@ -22145,9 +22145,9 @@
         "oxidative damage"
       ],
       "sourceCounts": {
-        "academia": 60,
+        "academia": 64,
         "zotero": 0,
-        "total": 60
+        "total": 64
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=oxidative+stress",
@@ -22245,9 +22245,9 @@
         "stress response"
       ],
       "sourceCounts": {
-        "academia": 76,
+        "academia": 81,
         "zotero": 3,
-        "total": 79
+        "total": 84
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=stress+tolerance",
@@ -22270,9 +22270,9 @@
         "dissimilatory sulfate reduction"
       ],
       "sourceCounts": {
-        "academia": 20,
+        "academia": 23,
         "zotero": 0,
-        "total": 20
+        "total": 23
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=sulfate+reduction",
@@ -22296,9 +22296,9 @@
         "S cycle"
       ],
       "sourceCounts": {
-        "academia": 41,
+        "academia": 44,
         "zotero": 1,
-        "total": 42
+        "total": 45
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=sulfur+cycling",
@@ -22321,9 +22321,9 @@
         "S oxidation"
       ],
       "sourceCounts": {
-        "academia": 16,
+        "academia": 19,
         "zotero": 0,
-        "total": 16
+        "total": 19
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=sulfur+oxidation",
@@ -22386,7 +22386,7 @@
     {
       "id": "adp",
       "term": "ADP",
-      "pronunciation": "ADP",
+      "pronunciation": "A. D. P.",
       "zh": "二磷酸腺苷",
       "category": "Biogeochemical functions",
       "importance": 3,
@@ -22468,9 +22468,9 @@
         "nitrate assimilation"
       ],
       "sourceCounts": {
-        "academia": 16,
+        "academia": 19,
         "zotero": 0,
-        "total": 16
+        "total": 19
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=assimilatory+nitrate+reduction",
@@ -22543,9 +22543,9 @@
         "carbon monoxide oxidation"
       ],
       "sourceCounts": {
-        "academia": 19,
+        "academia": 22,
         "zotero": 0,
-        "total": 19
+        "total": 22
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=CO+oxidation",
@@ -22718,9 +22718,9 @@
         "lignin decomposition"
       ],
       "sourceCounts": {
-        "academia": 23,
+        "academia": 26,
         "zotero": 1,
-        "total": 24
+        "total": 27
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=lignin+degradation",
@@ -23018,9 +23018,9 @@
         "ureolysis"
       ],
       "sourceCounts": {
-        "academia": 8,
+        "academia": 11,
         "zotero": 0,
-        "total": 8
+        "total": 11
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=urea+hydrolysis",
@@ -23068,9 +23068,9 @@
         "arid humid gradient"
       ],
       "sourceCounts": {
-        "academia": 69,
+        "academia": 74,
         "zotero": 0,
-        "total": 69
+        "total": 74
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=arid-to-humid+gradient",
@@ -23119,9 +23119,9 @@
         "Chilean Coastal Range"
       ],
       "sourceCounts": {
-        "academia": 101,
+        "academia": 105,
         "zotero": 15,
-        "total": 116
+        "total": 120
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=Chilean+Coastal+Cordillera",
@@ -23145,9 +23145,9 @@
         "depth-stratified sampling"
       ],
       "sourceCounts": {
-        "academia": 14,
+        "academia": 17,
         "zotero": 0,
-        "total": 14
+        "total": 17
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=depth-resolved+sampling",
@@ -23171,9 +23171,9 @@
         "La Campana National Park"
       ],
       "sourceCounts": {
-        "academia": 96,
+        "academia": 101,
         "zotero": 0,
-        "total": 96
+        "total": 101
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=La+Campana",
@@ -23198,9 +23198,9 @@
         "Nahuelbuta National Park"
       ],
       "sourceCounts": {
-        "academia": 144,
+        "academia": 150,
         "zotero": 0,
-        "total": 144
+        "total": 150
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=Nahuelbuta",
@@ -23225,9 +23225,9 @@
         "AZ"
       ],
       "sourceCounts": {
-        "academia": 96,
+        "academia": 101,
         "zotero": 0,
-        "total": 96
+        "total": 101
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=Pan+de+Az%C3%BAcar",
@@ -23250,9 +23250,9 @@
         "SG"
       ],
       "sourceCounts": {
-        "academia": 96,
+        "academia": 101,
         "zotero": 1,
-        "total": 97
+        "total": 102
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=Santa+Gracia",
@@ -23276,9 +23276,9 @@
         "vertical soil gradient"
       ],
       "sourceCounts": {
-        "academia": 15,
+        "academia": 18,
         "zotero": 0,
-        "total": 15
+        "total": 18
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=soil-depth+gradient",
@@ -23301,9 +23301,9 @@
         "climate transect"
       ],
       "sourceCounts": {
-        "academia": 77,
+        "academia": 82,
         "zotero": 0,
-        "total": 77
+        "total": 82
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=transect",
@@ -23324,9 +23324,9 @@
       "abbreviation": null,
       "searchTerms": [],
       "sourceCounts": {
-        "academia": 148,
+        "academia": 153,
         "zotero": 30,
-        "total": 178
+        "total": 183
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=arid",
@@ -23349,9 +23349,9 @@
         "Atacama"
       ],
       "sourceCounts": {
-        "academia": 87,
+        "academia": 91,
         "zotero": 24,
-        "total": 111
+        "total": 115
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=Atacama+Desert",
@@ -23374,9 +23374,9 @@
         "desert soils"
       ],
       "sourceCounts": {
-        "academia": 58,
+        "academia": 62,
         "zotero": 11,
-        "total": 69
+        "total": 73
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=desert+soil",
@@ -23424,9 +23424,9 @@
         "hyper-arid"
       ],
       "sourceCounts": {
-        "academia": 66,
+        "academia": 70,
         "zotero": 20,
-        "total": 86
+        "total": 90
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=hyperarid",
@@ -23520,9 +23520,9 @@
         "rhizospheric soil"
       ],
       "sourceCounts": {
-        "academia": 21,
+        "academia": 22,
         "zotero": 17,
-        "total": 38
+        "total": 39
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=rhizosphere+soil",
@@ -23545,9 +23545,9 @@
         "SWI"
       ],
       "sourceCounts": {
-        "academia": 13,
+        "academia": 16,
         "zotero": 1,
-        "total": 14
+        "total": 17
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=sediment-water+interface",
@@ -23570,9 +23570,9 @@
         "plant cover"
       ],
       "sourceCounts": {
-        "academia": 45,
+        "academia": 49,
         "zotero": 1,
-        "total": 46
+        "total": 50
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=vegetation+cover",
@@ -23645,9 +23645,9 @@
         "soil chronosequence"
       ],
       "sourceCounts": {
-        "academia": 19,
+        "academia": 22,
         "zotero": 1,
-        "total": 20
+        "total": 23
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=chronosequence",
@@ -23720,9 +23720,9 @@
         "altitudinal gradient"
       ],
       "sourceCounts": {
-        "academia": 38,
+        "academia": 42,
         "zotero": 2,
-        "total": 40
+        "total": 44
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=elevation+gradient",
@@ -23745,9 +23745,9 @@
         "grassland soil"
       ],
       "sourceCounts": {
-        "academia": 32,
+        "academia": 33,
         "zotero": 18,
-        "total": 50
+        "total": 51
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=grassland",
@@ -23768,9 +23768,9 @@
       "abbreviation": null,
       "searchTerms": [],
       "sourceCounts": {
-        "academia": 159,
+        "academia": 164,
         "zotero": 8,
-        "total": 167
+        "total": 172
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=humid",
@@ -23843,9 +23843,9 @@
         "land-use type"
       ],
       "sourceCounts": {
-        "academia": 28,
+        "academia": 31,
         "zotero": 19,
-        "total": 47
+        "total": 50
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=land+use",
@@ -23893,9 +23893,9 @@
         "Mediterranean-type climate"
       ],
       "sourceCounts": {
-        "academia": 50,
+        "academia": 54,
         "zotero": 1,
-        "total": 51
+        "total": 55
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=Mediterranean+climate",
@@ -23993,9 +23993,9 @@
         "semi-arid"
       ],
       "sourceCounts": {
-        "academia": 101,
+        "academia": 105,
         "zotero": 17,
-        "total": 118
+        "total": 122
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=semiarid",
@@ -24018,9 +24018,9 @@
         "shrubland vegetation"
       ],
       "sourceCounts": {
-        "academia": 25,
+        "academia": 26,
         "zotero": 0,
-        "total": 25
+        "total": 26
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=shrubland",
@@ -24068,9 +24068,9 @@
         "deep biosphere"
       ],
       "sourceCounts": {
-        "academia": 22,
+        "academia": 25,
         "zotero": 10,
-        "total": 32
+        "total": 35
       },
       "links": {
         "wikipedia": "https://en.wikipedia.org/w/index.php?search=subsurface+biosphere",

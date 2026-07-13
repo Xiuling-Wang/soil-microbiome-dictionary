@@ -1,8 +1,8 @@
 {
   "academiaRoot": "/Users/xwang/Academia",
   "zoteroRoot": "/Users/xwang/Zotero/storage",
-  "academiaFilesDiscovered": 505,
-  "academiaFilesScanned": 466,
+  "academiaFilesDiscovered": 516,
+  "academiaFilesScanned": 478,
   "zoteroPdfNamesScanned": 721,
   "zoteroLocalApiUsed": true,
   "zoteroLocalApiItemsScanned": 2137,
@@ -11,153 +11,153 @@
   "topLocalTerms": [
     {
       "term": "Bacteria",
-      "academia": 177,
+      "academia": 183,
       "zotero": 267,
-      "total": 444
+      "total": 450
     },
     {
       "term": "DNA",
-      "academia": 265,
+      "academia": 273,
       "zotero": 127,
-      "total": 392
+      "total": 400
     },
     {
       "term": "soil depth",
-      "academia": 284,
+      "academia": 291,
       "zotero": 62,
-      "total": 346
+      "total": 353
     },
     {
       "term": "Archaea",
-      "academia": 212,
+      "academia": 219,
       "zotero": 120,
-      "total": 332
+      "total": 339
     },
     {
       "term": "microbial community",
-      "academia": 138,
+      "academia": 144,
       "zotero": 157,
-      "total": 295
+      "total": 301
     },
     {
       "term": "extracellular DNA",
-      "academia": 225,
+      "academia": 232,
       "zotero": 46,
-      "total": 271
+      "total": 278
     },
     {
       "term": "intracellular DNA",
-      "academia": 218,
+      "academia": 225,
       "zotero": 11,
-      "total": 229
+      "total": 236
     },
     {
       "term": "environmental DNA",
-      "academia": 214,
+      "academia": 221,
       "zotero": 11,
-      "total": 225
+      "total": 232
     },
     {
       "term": "Fungi",
-      "academia": 81,
+      "academia": 85,
       "zotero": 143,
-      "total": 224
+      "total": 228
     },
     {
       "term": "ASV",
-      "academia": 219,
+      "academia": 226,
       "zotero": 0,
-      "total": 219
+      "total": 226
     },
     {
       "term": "pH",
-      "academia": 158,
+      "academia": 163,
       "zotero": 44,
-      "total": 202
+      "total": 207
     },
     {
       "term": "metagenomics",
-      "academia": 160,
+      "academia": 167,
       "zotero": 35,
-      "total": 195
+      "total": 202
     },
     {
       "term": "ITS",
-      "academia": 165,
+      "academia": 173,
       "zotero": 20,
-      "total": 185
+      "total": 193
     },
     {
       "term": "soil moisture",
-      "academia": 148,
+      "academia": 154,
       "zotero": 37,
-      "total": 185
+      "total": 191
     },
     {
       "term": "arid",
-      "academia": 148,
+      "academia": 153,
       "zotero": 30,
-      "total": 178
+      "total": 183
     },
     {
       "term": "rhizosphere",
-      "academia": 63,
+      "academia": 67,
       "zotero": 111,
-      "total": 174
+      "total": 178
     },
     {
       "term": "humid",
-      "academia": 159,
+      "academia": 164,
       "zotero": 8,
-      "total": 167
+      "total": 172
     },
     {
       "term": "DNA fraction",
-      "academia": 147,
+      "academia": 152,
       "zotero": 1,
-      "total": 148
+      "total": 153
     },
     {
       "term": "relative abundance",
-      "academia": 148,
+      "academia": 153,
       "zotero": 0,
-      "total": 148
+      "total": 153
     },
     {
       "term": "soil temperature",
-      "academia": 108,
+      "academia": 112,
       "zotero": 38,
-      "total": 146
+      "total": 150
     },
     {
       "term": "Nahuelbuta",
-      "academia": 144,
+      "academia": 150,
       "zotero": 0,
+      "total": 150
+    },
+    {
+      "term": "mean annual precipitation",
+      "academia": 140,
+      "zotero": 4,
       "total": 144
     },
     {
       "term": "soil profile",
-      "academia": 128,
+      "academia": 132,
       "zotero": 11,
-      "total": 139
-    },
-    {
-      "term": "mean annual precipitation",
-      "academia": 135,
-      "zotero": 4,
-      "total": 139
+      "total": 143
     },
     {
       "term": "genome",
-      "academia": 120,
+      "academia": 124,
       "zotero": 18,
-      "total": 138
+      "total": 142
     },
     {
-      "term": "climate gradient",
-      "academia": 117,
-      "zotero": 18,
-      "total": 135
+      "term": "dbRDA",
+      "academia": 139,
+      "zotero": 1,
+      "total": 140
     }
   ]
 }
