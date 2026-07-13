@@ -1,0 +1,98 @@
+term|zh|category|importance|aliases|related|definition
+cell-associated DNA|细胞相关 DNA|DNA pools|5|cell associated DNA|intracellular DNA;putatively living community|与完整细胞或细胞结构共同回收的 DNA，比总 DNA 更接近近期细胞群落，但仍不能单独证明细胞存活或活性。
+DNA pool separation|DNA 库分离|DNA pools|5|DNA fractionation;eDNA/iDNA separation|extracellular DNA;intracellular DNA|在提取或前处理阶段把胞外与细胞相关 DNA 分开，以比较不同保存状态和时间尺度的遗传信号。
+relic-DNA depletion|遗留 DNA 去除|DNA pools|5|relic DNA depletion|extracellular DNA removal;DNA preservation|在扩增或测序前尽量降低死亡细胞或胞外遗留 DNA 的贡献，使结果更接近近期细胞相关群落。
+extracellular DNA removal|胞外 DNA 去除|DNA pools|5|eDNA removal|DNase treatment;DNA pool separation|在裂解完整细胞前利用洗涤、吸附或核酸酶处理减少样品中的胞外 DNA。
+mineral-bound DNA|矿物结合 DNA|DNA pools|5|mineral associated DNA;adsorbed DNA|DNA adsorption;clay minerals|吸附或共沉淀在黏土、铁铝氧化物等矿物表面的 DNA，通常更不易被核酸酶降解。
+DNA adsorption|DNA 吸附|DNA pools|5|adsorption of DNA|clay minerals;DNA preservation|DNA 通过静电作用、阳离子桥联或配体交换结合到矿物和有机质表面的过程。
+DNA desorption|DNA 解吸|DNA pools|4|desorption of DNA|DNA adsorption;DNA extraction|已结合在颗粒表面的 DNA 重新释放到溶液中的过程，受 pH、磷酸盐、离子强度和竞争吸附影响。
+nuclease resistance|核酸酶抗性|DNA pools|4|DNase resistance|DNA preservation;mineral-bound DNA|DNA 因矿物吸附、胞外基质或结构保护而不易被 DNase 等核酸酶降解的性质。
+legacy DNA signal|历史遗留 DNA 信号|DNA pools|5|legacy signal;relic signal|relic DNA;temporal integration|由过去群落或死亡细胞保存下来的序列信号，可能使当前样品反映较长时间尺度而非即时状态。
+putatively living community|推定存活群落|DNA pools|5|putatively live community|cell-associated DNA;intracellular DNA|根据细胞相关 DNA 或其他间接证据推定仍可能存活的群落；“推定”强调它不是培养或活性测定的直接证明。
+extracellular DNA fraction|胞外 DNA 组分|DNA pools|5|eDNA fraction|extracellular DNA;DNA pool separation|分离流程中主要包含细胞外游离、吸附或保存 DNA 的样品组分。
+intracellular DNA fraction|胞内 DNA 组分|DNA pools|5|iDNA fraction;cell-associated fraction|intracellular DNA;DNA pool separation|分离流程中在完整细胞裂解后回收、主要代表细胞相关 DNA 的样品组分。
+total DNA|总 DNA|DNA pools|5|bulk DNA;unfractionated DNA|environmental DNA;DNA pool separation|未区分胞外和胞内来源而直接从环境样品提取的全部可回收 DNA。
+genome-resolved metagenomics|基因组解析宏基因组学|Omics|5|genome resolved metagenomics|MAGs;binning|从宏基因组组装和分箱恢复 MAG，并在基因组层面连接分类身份、功能潜力和样品丰度的分析框架。
+read recruitment|读段招募|Sequencing workflow|5|read recruitment analysis|read mapping;MAG abundance|把样品 reads 比对回参考基因组、contig 或基因目录，以估计其在各样品中的序列支持和相对丰度。
+read mapping|读段比对|Sequencing workflow|5|mapping|reference database;coverage|按照序列相似度和比对规则把 reads 定位到参考序列的计算步骤。
+reference bias|参考偏差|Sequencing workflow|5|reference database bias|taxonomic assignment;read mapping|参考库缺失、组成不均或与样品谱系距离不同，使某些类群更容易被识别或比对的系统偏差。
+assembly bias|组装偏差|Sequencing workflow|5|metagenome assembly bias|assembly;coverage|高丰度、低复杂度或与其他序列差异较大的基因组更容易被完整组装，而稀有或重复区域更易丢失的偏差。
+reference-assembly bias|参考组装偏差|Sequencing workflow|5|source-genome bias;self-recruitment bias|read recruitment;MAG abundance|由某样品组装出的 MAG 更容易招募该样品自身 reads，从而使其相对丰度被高估的偏差。
+coverage bias|覆盖偏差|Sequencing workflow|4|uneven coverage|sequencing depth;assembly|不同基因组或区域因丰度、GC、扩增和可比对性不同而获得不均匀测序覆盖的现象。
+low-biomass sample|低生物量样品|Sequencing workflow|5|low biomass environment|contamination;blank control|可提取微生物细胞或核酸很少的样品，污染背景和随机抽样对结果的相对影响更大。
+depth-resolved sampling|分层深度采样|Study system|5|depth resolved sampling;depth-stratified sampling|soil profile;soil depth gradient|按明确土层或深度区间分别取样，以解析随剖面深度变化的环境和群落结构。
+paired sampling|配对采样|Statistics|5|matched sampling;sample matching|paired design;DNA fraction|从同一土样、坑位或个体获得可直接对应的两个或多个观测，以减少背景差异。
+RPK|每千碱基读段数|Sequencing workflow|5|reads per kilobase|read recruitment;MAG abundance|比对到某参考序列的 reads 数除以其长度千碱基，用于长度校正但未校正样品总测序量。
+average nucleotide identity|平均核苷酸一致性|Omics|5|ANI|genome dereplication;MAGs|两个基因组共有同源区域的平均核苷酸序列一致程度，常用于菌株、物种边界和基因组去冗余。
+MIMAG|宏基因组组装基因组最低信息标准|Omics|4|Minimum Information about a Metagenome-Assembled Genome|MAG completeness;MAG contamination|规定 MAG 质量分级及应报告元数据的社区标准，使不同研究恢复的基因组更可比较。
+medium-quality MAG|中等质量 MAG|Omics|4|medium quality MAG|MIMAG;MAG completeness|达到所采用标准中等质量完整度和低污染要求、但可能缺少完整 rRNA 或 tRNA 结构的 MAG。
+high-quality MAG|高质量 MAG|Omics|5|high quality MAG|MIMAG;MAG completeness|达到严格完整度和低污染要求，并具备较完整 rRNA、tRNA 等结构信息的 MAG。
+MAG abundance|MAG 丰度|Omics|5|genome abundance|read recruitment;coverage|依据样品 reads 对 MAG 的覆盖或比对量估计该基因组在群落中的相对代表程度。
+genome dereplication|基因组去冗余|Sequencing workflow|5|MAG dereplication|average nucleotide identity;MAGs|按 ANI、覆盖度和质量把高度相似基因组聚类，并为每个簇保留代表基因组的过程。
+dereplication threshold|去冗余阈值|Sequencing workflow|4|ANI threshold|genome dereplication;average nucleotide identity|决定两个基因组被归入同一簇的相似度和覆盖标准，会直接影响保留的代表基因组数量。
+metabolic reconstruction|代谢重建|Functional annotation|5|metabolic pathway reconstruction|functional annotation;MAGs|根据基因和酶注释推断一个基因组或群落可能具备的代谢途径及缺失步骤。
+pathway completeness|通路完整度|Functional annotation|5|module completeness|KEGG module;metabolic reconstruction|在定义通路所需步骤中被检出的比例，用于概括编码潜力而不代表该通路正在运行。
+DRAM|微生物代谢注释与重建工具|Functional annotation|5|Distilled and Refined Annotation of Metabolism|MAGs;metabolic reconstruction|整合多个数据库注释微生物基因组，并将结果整理为代谢模块和功能摘要的工作流。
+eggNOG-mapper|eggNOG 同源功能注释工具|Functional annotation|5|eggnog mapper|eggNOG;ortholog|利用预计算直系同源组和系统发育位置为蛋白序列赋予功能、KO、COG 和结构域等注释。
+functional marker gene|功能标记基因|Functional genes|5|functional marker;marker gene|functional potential;biogeochemical functions|与某一代谢步骤密切相关、可用于追踪潜在功能载体的基因，但其存在不等于过程实际发生。
+gene family|基因家族|Omics|4|protein family|homolog;ortholog|由共同祖先产生、在序列或结构上相关并常具有相似功能的一组基因。
+ortholog|直系同源基因|Omics|4|orthologous gene|homolog;functional annotation|由物种分化事件产生的同源基因，通常比旁系同源基因更可能保留相近功能。
+paralog|旁系同源基因|Omics|3|paralogous gene|homolog;gene duplication|由同一基因组谱系中的基因复制产生的同源基因，之后可能发生功能分化。
+homolog|同源基因|Omics|4|homologous gene|ortholog;paralog|因共同祖先而在序列或结构上相关的基因总称，包括直系同源和旁系同源。
+metabolic pathway|代谢通路|Functional annotation|5|biochemical pathway|metabolic reconstruction;enzyme|由一系列酶促反应连接底物、中间产物和终产物的生化过程。
+metabolic module|代谢模块|Functional annotation|4|functional module|KEGG module;pathway completeness|把较大代谢通路拆成具有明确输入、输出和反应步骤的功能单元。
+community-weighted pathway completeness|群落加权通路完整度|Functional annotation|5|abundance-weighted pathway completeness|MAG abundance;pathway completeness|用各 MAG 的样品丰度对其通路完整度加权，描述群落编码潜力的组成性趋势而非实际通量。
+paired design|配对设计|Statistics|5|matched design|paired sampling;blocking factor|让同一土样、地点或对象的不同处理彼此对应，并在分析中显式保留这种依赖关系的设计。
+repeated measures|重复测量|Statistics|5|repeated-measures design|mixed model;paired design|对同一实验单位在多个时间、深度或条件下反复观测的数据结构，观测之间并不独立。
+pseudoreplication|伪重复|Statistics|5|pseudo-replication|experimental unit;independence|把非独立子样本误当成独立重复，从而夸大样本量并低估不确定性的问题。
+PERMDISP|置换多元离散度检验|Statistics|5|permutational analysis of multivariate dispersions|beta dispersion;PERMANOVA|比较各组样品到组质心的距离，用于判断 PERMANOVA 分离是否可能同时受到组内离散度差异影响。
+betadisper|beta 离散度分析函数|Statistics|5|vegan betadisper|PERMDISP;beta dispersion|vegan 中计算样品到组质心距离并为 PERMDISP 提供对象的函数。
+restricted permutation|受限置换|Statistics|5|constrained permutation|blocking factor;paired permutation|只在配对、区组、时间或层级允许的范围内打乱标签，以保持实验设计中的依赖结构。
+blocking factor|区组因子|Statistics|5|block factor|paired design;restricted permutation|用于表示地点、个体、土样或批次等共同背景，使处理效应在可比区组内估计。
+nested design|嵌套设计|Statistics|4|hierarchical design|random effects;pseudoreplication|较低层级单位只属于一个较高层级单位的设计，如样品嵌套在坑位、坑位嵌套在地点。
+batch effect|批次效应|Statistics|5|technical batch effect|sequencing batch;confounding|由提取、建库、测序或处理批次造成的系统技术差异，而非目标生物学差异。
+confounding|混杂|Statistics|5|confounder|collinearity;study design|某变量同时与研究因素和结果相关，使观察到的关联无法清楚归因于目标因素。
+main effect|主效应|Statistics|4|marginal main effect|interaction effect;factorial design|在模型中概括一个因素跨其他因素水平的平均关联；存在强交互时不能脱离交互单独解释。
+interaction effect|交互效应|Statistics|5|statistical interaction|main effect;depth effect|一个因素的效应随另一个因素水平而改变，例如 DNA 组分差异随土层深度变化。
+variance component|方差分量|Statistics|4|variance components|random effects;mixed model|把总变异归属于地点、样品、批次或残差等不同层级来源的量。
+prevalence|检出率|Statistics|5|feature prevalence|prevalence filtering;occupancy|某特征达到检出标准的样品比例，描述分布广度而不是丰度大小。
+occupancy|占据度|Ecology|4|site occupancy|prevalence;core microbiome|某类群在研究地点或样品中出现的比例或出现概率，用于描述其空间普遍性。
+prevalence filtering|检出率过滤|Sequencing workflow|5|prevalence filter|prevalence;feature table|删除只在极少数样品出现的特征，以降低稀疏噪声和多重检验负担。
+zero replacement|零值替换|Statistics|4|zero imputation|compositional data;log-ratio transformation|在对数比转换前用小正值或模型估计替代组成数据中的零，并明确区分抽样零和结构零。
+ALR transformation|加法对数比转换|Statistics|4|additive log-ratio transformation;ALR|compositional data;reference component|选择一个参考组分，把其他组分与其比值取对数的组成数据转换。
+compositional bias|组成偏差|Statistics|5|closure bias|relative abundance;compositional data|固定总和使一个特征的变化被动影响其他特征相对值，从而产生看似相关或差异的现象。
+paired permutation|配对置换|Statistics|5|within-pair permutation|paired design;restricted permutation|只在每个配对内部交换标签，以在零假设下保留配对结构的置换方法。
+stratified permutation|分层置换|Statistics|5|permutation within strata|restricted permutation;blocking factor|按预设 strata 限制置换范围，使地点、区组或个体层级不被打乱。
+sample-matched comparison|样品匹配比较|Statistics|5|matched comparison|paired sampling;paired design|比较来自同一原始土样或实验单位的组分，从而控制样品背景差异。
+pedogenic development|成土发育|Soil environment|5|soil development;pedogenesis|soil profile;pedogenic oxide|母质在气候、生物、水分和时间作用下形成层位、矿物和有机质结构的长期过程。
+aridity gradient|干旱度梯度|Study system|5|aridity continuum|aridity index;climate gradient|从湿润到干旱连续变化的气候水分轴，综合反映降水与潜在蒸散的平衡。
+soil-depth gradient|土层深度梯度|Study system|5|soil depth gradient;vertical soil gradient|soil profile;depth effect|从表层到深层伴随碳输入、氧、水分、矿物和微生物生境变化的垂直梯度。
+pit-scale heterogeneity|坑位尺度异质性|Ecology|5|within-site heterogeneity|spatial heterogeneity;soil profile|同一地点不同土坑之间由微地形、根系、孔隙和理化条件造成的空间差异。
+reactive iron|反应性铁|Soil mineralogy|5|pedogenic iron;extractable iron|iron oxides;mineral protection|能够参与快速表面反应、络合或氧化还原过程的铁组分，常由选择性化学提取近似表征。
+oxalate-extractable aluminum|草酸铵提取铝|Soil mineralogy|5|Alo;oxalate extractable Al|short-range-order minerals;allophane|酸性草酸铵可提取的非晶或短程有序铝组分，常记为 Alo。
+oxalate-extractable iron|草酸铵提取铁|Soil mineralogy|4|Feo;oxalate extractable Fe|ferrihydrite;short-range-order minerals|酸性草酸铵可提取的低结晶度或短程有序铁组分，常记为 Feo。
+dithionite-extractable iron|连二亚硫酸盐提取铁|Soil mineralogy|5|Fed;DCB-extractable iron|pedogenic oxide;goethite|连二亚硫酸盐还原溶解除去的游离成土铁氧化物组分，常记为 Fed。
+short-range-order minerals|短程有序矿物|Soil mineralogy|5|SRO minerals;poorly crystalline minerals|allophane;ferrihydrite|缺乏长程晶体有序但表面积和反应性很高的矿物，如水铝英石和水铁矿。
+organo-mineral association|有机-矿物结合|Soil chemistry|5|mineral-organic association|mineral protection;MAOM|有机分子通过吸附、络合、共沉淀或包埋与矿物表面形成的结合关系。
+mineral protection|矿物保护|Soil chemistry|5|mineral stabilization|organo-mineral association;DNA preservation|矿物结合降低有机质或 DNA 被酶接近和降解的程度，从而延长其环境保存时间。
+ammonium oxalate extraction|草酸铵提取|Sequencing workflow|4|acid ammonium oxalate extraction|Alo;Feo|在避光酸性条件下用草酸铵选择性溶解非晶或短程有序铁铝组分的土壤化学方法。
+dithionite-citrate-bicarbonate extraction|连二亚硫酸盐-柠檬酸盐-碳酸氢盐提取|Sequencing workflow|4|DCB extraction;CBD extraction|Fed;pedogenic oxide|用连二亚硫酸盐还原铁、柠檬酸盐络合溶出物并以碳酸氢盐缓冲的游离铁氧化物提取法。
+coupled environmental axis|耦合环境轴|Soil environment|5|coupled gradient|collinearity;climate gradient|多个随同一地理或土层梯度共同变化的环境变量组合，适合解释关联结构而非单变量因果。
+mineral-nutrient-water axis|矿物-养分-水分轴|Soil environment|5|mineral nutrient water axis|reactive minerals;soil moisture|把反应性矿物、养分和水分共同变化概括为一个耦合环境背景的解释框架。
+Nahuelbuta|纳韦尔布塔|Study system|5|NB;NA;Nahuelbuta National Park|Chilean Coastal Cordillera;humid|智利海岸山脉样带中的湿润温带森林端元；项目内部代码可能写作 NB，成文标签需与当前稿件保持一致。
+Pan de Azúcar|潘德阿苏卡尔|Study system|5|Pan de Azucar;PA;AZ|Atacama Desert;hyperarid|智利北部阿塔卡马沿岸的极端干旱研究地点，是海岸山脉气候梯度的干旱端元。
+Santa Gracia|圣格拉西亚|Study system|5|SG|semiarid;Chilean Coastal Cordillera|智利海岸山脉样带中的半干旱研究地点，连接极端干旱与较湿润站点。
+La Campana|拉坎帕纳|Study system|5|LC;La Campana National Park|Mediterranean climate;Chilean Coastal Cordillera|智利中部地中海气候研究地点，位于样带半干旱端与湿润端之间。
+arid-to-humid gradient|干旱至湿润梯度|Study system|5|arid humid gradient|aridity gradient;Chilean Coastal Cordillera|从极端干旱、半干旱到地中海和湿润温带条件连续变化的综合气候生态梯度。
+encoded functional potential|编码功能潜力|Omics|5|encoded capacity;functional capacity|metagenomics;functional potential|DNA 或基因组中存在完成某类功能所需基因的能力边界，不代表这些基因已表达或过程正在发生。
+functional gene reservoir|功能基因库|Omics|5|functional reservoir;gene reservoir|gene catalog;encoded functional potential|群落基因目录中保存的功能基因和代谢能力集合，描述可用遗传潜力而非即时活性。
+metabolic versatility|代谢多样性|Ecology|4|metabolic flexibility|metabolic reconstruction;functional potential|一个微生物或群落编码并可能切换多种底物、电子供体或受体利用方式的能力。
+community-weighted trait|群落加权性状|Statistics|4|community weighted mean;CWM|MAG abundance;trait|按类群或 MAG 在样品中的相对丰度对其性状加权得到的群落层面描述值。
+spatial heterogeneity|空间异质性|Ecology|5|spatial variability|pit-scale heterogeneity;beta diversity|环境性质或群落组成在不同位置间不均一的程度，可存在于微团聚体、土坑、地点和区域多个尺度。
+ecological resolution|生态分辨率|Ecology|4|ecological discrimination|DNA pool separation;beta diversity|一种数据或方法区分真实生态梯度、组别和样品差异的能力。
+putatively active community|推定活跃群落|Ecology|4|potentially active community|RNA;cell-associated DNA|根据 RNA、细胞完整性或其他间接指标推定更可能近期活跃的群落；若无过程测量仍不能写成已证实活性。
+relic community|遗留群落信号|DNA pools|5|relic microbial community|relic DNA;legacy DNA signal|由死亡或不再存在于当地的微生物留下、仍可被 DNA 检测到的群落组成信号。
+DNA fraction|DNA 组分|DNA pools|5|DNA pool|extracellular DNA fraction;intracellular DNA fraction|按照 DNA 所在位置、提取步骤或保存状态划分的样品部分，如 eDNA、iDNA 或总 DNA。
+fraction effect|组分效应|Statistics|5|DNA fraction effect|DNA fraction;paired design|在控制地点、深度和配对结构后，不同 DNA 组分与响应变量之间的平均差异。
+site effect|地点效应|Statistics|5|site-level effect|transect;climate gradient|不同研究地点对应的综合差异，通常同时包含气候、土壤、植被和空间背景。
+depth effect|深度效应|Statistics|5|soil depth effect|soil-depth gradient;interaction effect|不同土层深度与群落或环境指标的系统差异，可能随地点或 DNA 组分而改变。

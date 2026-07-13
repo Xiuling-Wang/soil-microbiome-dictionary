@@ -1,6 +1,8 @@
 # 土壤微生物生态学词典
 
-这是一个面向土壤微生物生态、环境梯度、eDNA/iDNA、扩增子和宏基因组分析的本地网页词典。词条解释是人工整理的，来源频次由脚本从本地 `/Users/xwang/Academia` 和 `/Users/xwang/Zotero/storage` 扫描得到。默认聚焦文稿、说明文件和脚本，并跳过大型数据/分析输出目录。扩展词参考了 `/Users/xwang/Book教材课程/Microorganism` 下的微生物学、土壤微生物学和海洋微生物组教材，目前覆盖 800+ 个专业词条；释义使用自写短解释，不摘录教材原文。
+这是一个面向土壤微生物生态、环境梯度、eDNA/iDNA、扩增子和宏基因组分析的本地网页词典。v2 内容层包含 884 个去重后的专业词条，重点围绕气候与土层梯度、DNA 库分离、细菌和古菌群落、功能基因目录、MAG、土壤矿物以及配对统计设计。扩展词参考了 `/Users/xwang/Book教材课程/Microorganism` 下的微生物学、土壤微生物学和海洋微生物组教材；释义均为自写短解释，不摘录教材原文。
+
+本地来源标签按“命中该词的独立文档或文献记录数”计算，不再累计同一词在一篇稿件中的重复出现次数。脚本会对完全相同的本地文档去重，并使用词边界匹配，避免 `Na`、`ET` 等短别名制造虚假的高频结果。
 
 ## 使用方式
 
@@ -34,6 +36,7 @@ dist/index.html
 
 ```bash
 python3 scripts/build_terms.py
+python3 scripts/validate_terms.py
 python3 -m http.server 8000
 ```
 
@@ -70,6 +73,7 @@ docs/.nojekyll
 - 按分类、重点词、本地高频词筛选。
 - 点击词条时自动用浏览器语音接口朗读英文术语。
 - 展开词条时保持短卡片风格：全称/缩写拆解、一句话先懂、发音/Wikipedia/百度/Bilibili。
+- 同义词只保留一个主词条，旧名、全称和常见拼写仍可搜索。
 - 外部链接不影响词典本体离线使用。
 - 支持浏览器缓存。第一次用本地服务打开后，核心页面和词条数据会被缓存，适合电脑和手机离线/弱网使用。
 
@@ -85,6 +89,7 @@ soil-microbiome-dictionary
 
 ```bash
 python3 scripts/build_terms.py
+python3 scripts/validate_terms.py
 python3 scripts/build_standalone.py
 git add .
 git commit -m "Prepare dictionary for GitHub Pages"
@@ -141,13 +146,16 @@ python3 scripts/build_terms.py --include-tables
 扩展词表：
 
 - `data/extra_terms.psv`
+- `data/definitions_v2.psv`：为旧候选词补充或覆盖独立短释义。
+- `data/research_terms_v2.psv`：你的论文主线和分析流程专用词条。
 
-新增词条优先写入 `data/extra_terms.psv`，再运行 `python3 scripts/build_terms.py`。`definition` 列是可选短定义；旧格式行没有这个列也能继续生成。
+教材候选词继续维护在 `data/extra_terms.psv`；与你当前研究直接相关的新词优先写入 `data/research_terms_v2.psv`。旧行若没有 `definition`，必须在 `data/definitions_v2.psv` 中提供释义；生成器不再创建“属于某类术语”式的模板解释。
 
 ## 维护原则
 
 - 不改原始数据，也不写入 Academia 或 Zotero。
-- 少数核心词条放进 `scripts/build_terms.py` 的 `CATALOG`，普通扩展词条放进 `data/extra_terms.psv`，再重新运行脚本生成 JSON。
+- 少数核心词条放进 `scripts/build_terms.py` 的 `CATALOG`，教材扩展词放进 `data/extra_terms.psv`，论文主线词放进 `data/research_terms_v2.psv`，再重新运行脚本生成 JSON。
+- 每个公开词条都必须有独立可读的短解释；`scripts/validate_terms.py` 会检查模板句、重复词、必备核心词和短卡片字段。
 - 宏基因组词条默认使用 “functional potential / encoded capacity” 口径，避免把 DNA 证据写成活性、速率或通量。
 
 ## App 打包

@@ -15,12 +15,12 @@ const categoryFiltersEl = document.querySelector("#categoryFilters");
 
 const categoryLabels = {
   "DNA pools": "DNA 类型",
-  Omics: "组学",
+  Omics: "组学与基因组",
   "Functional annotation": "功能注释",
-  "Functional genes": "功能基因",
+  "Functional genes": "基因、酶与结构",
   Statistics: "统计",
   Ecology: "生态",
-  "Sequencing workflow": "测序流程",
+  "Sequencing workflow": "实验与分析流程",
   Databases: "数据库",
   "Soil environment": "土壤环境",
   "Soil chemistry": "土壤化学",
@@ -30,7 +30,7 @@ const categoryLabels = {
   "Functional guilds": "功能类群",
   "Microbial guilds": "微生物类群",
   "Biogeochemical functions": "生物地化",
-  "Study system": "研究区",
+  "Study system": "研究区与生态系统",
 };
 
 function escapeHtml(value) {
@@ -51,10 +51,10 @@ function stars(score) {
 
 function sourceLabel(term) {
   const total = totalCount(term);
-  if (total >= 1000) return "本地极高频";
-  if (total >= 100) return "本地高频";
+  if (total >= 20) return "本地核心";
+  if (total >= 5) return "本地高频";
   if (total > 0) return "本地出现";
-  return "待扩展";
+  return "教材补充";
 }
 
 function abbreviationMarkup(term) {
@@ -88,6 +88,7 @@ function applyFilters() {
       term.category,
       term.definition,
       term.plainExplanation,
+      ...(term.searchTerms || []),
       term.abbreviation?.short,
       term.abbreviation?.fullName,
       term.abbreviation?.zhFullName,
@@ -98,7 +99,7 @@ function applyFilters() {
 
     if (q && !haystack.includes(q)) return false;
     if (state.mode === "important" && term.importance < 5) return false;
-    if (state.mode === "local" && totalCount(term) < 100) return false;
+    if (state.mode === "local" && totalCount(term) < 5) return false;
     if (state.category !== "all" && term.category !== state.category) return false;
     return true;
   });

@@ -1,160 +1,163 @@
 {
   "academiaRoot": "/Users/xwang/Academia",
   "zoteroRoot": "/Users/xwang/Zotero/storage",
-  "academiaFilesScanned": 427,
-  "zoteroPdfNamesScanned": 714,
+  "academiaFilesDiscovered": 505,
+  "academiaFilesScanned": 466,
+  "zoteroPdfNamesScanned": 721,
   "zoteroLocalApiUsed": true,
-  "termCount": 821,
+  "zoteroLocalApiItemsScanned": 2137,
+  "sourceCountUnit": "distinct documents or references",
+  "termCount": 884,
   "topLocalTerms": [
     {
-      "term": "sodium",
-      "academia": 90467,
-      "zotero": 234,
-      "total": 90701
-    },
-    {
-      "term": "evapotranspiration",
-      "academia": 54493,
-      "zotero": 482,
-      "total": 54975
-    },
-    {
-      "term": "calcium",
-      "academia": 54020,
-      "zotero": 215,
-      "total": 54235
-    },
-    {
-      "term": "potassium",
-      "academia": 51335,
-      "zotero": 228,
-      "total": 51563
-    },
-    {
-      "term": "confidence interval",
-      "academia": 48867,
-      "zotero": 132,
-      "total": 48999
-    },
-    {
-      "term": "electrical conductivity",
-      "academia": 48137,
-      "zotero": 268,
-      "total": 48405
+      "term": "Bacteria",
+      "academia": 177,
+      "zotero": 267,
+      "total": 444
     },
     {
       "term": "DNA",
-      "academia": 30126,
-      "zotero": 42,
-      "total": 30168
-    },
-    {
-      "term": "chloride",
-      "academia": 30021,
-      "zotero": 83,
-      "total": 30104
-    },
-    {
-      "term": "pH",
-      "academia": 27229,
-      "zotero": 178,
-      "total": 27407
-    },
-    {
-      "term": "Archaea",
-      "academia": 27162,
-      "zotero": 51,
-      "total": 27213
-    },
-    {
-      "term": "mean annual temperature",
-      "academia": 23623,
-      "zotero": 64,
-      "total": 23687
-    },
-    {
-      "term": "aridity index",
-      "academia": 22848,
-      "zotero": 60,
-      "total": 22908
-    },
-    {
-      "term": "dissolved oxygen",
-      "academia": 22688,
-      "zotero": 55,
-      "total": 22743
-    },
-    {
-      "term": "Bacteria",
-      "academia": 21646,
-      "zotero": 168,
-      "total": 21814
-    },
-    {
-      "term": "extracellular vesicle",
-      "academia": 21126,
-      "zotero": 64,
-      "total": 21190
-    },
-    {
-      "term": "available phosphorus",
-      "academia": 20195,
-      "zotero": 101,
-      "total": 20296
-    },
-    {
-      "term": "transmission electron microscopy",
-      "academia": 17410,
-      "zotero": 49,
-      "total": 17459
-    },
-    {
-      "term": "glycoside hydrolase",
-      "academia": 14143,
-      "zotero": 67,
-      "total": 14210
-    },
-    {
-      "term": "total phosphorus",
-      "academia": 12608,
-      "zotero": 1,
-      "total": 12609
+      "academia": 265,
+      "zotero": 127,
+      "total": 392
     },
     {
       "term": "soil depth",
-      "academia": 11908,
-      "zotero": 28,
-      "total": 11936
+      "academia": 284,
+      "zotero": 62,
+      "total": 346
+    },
+    {
+      "term": "Archaea",
+      "academia": 212,
+      "zotero": 120,
+      "total": 332
+    },
+    {
+      "term": "microbial community",
+      "academia": 138,
+      "zotero": 157,
+      "total": 295
     },
     {
       "term": "extracellular DNA",
-      "academia": 10746,
-      "zotero": 14,
-      "total": 10760
-    },
-    {
-      "term": "base saturation",
-      "academia": 9658,
-      "zotero": 22,
-      "total": 9680
+      "academia": 225,
+      "zotero": 46,
+      "total": 271
     },
     {
       "term": "intracellular DNA",
-      "academia": 8417,
-      "zotero": 4,
-      "total": 8421
-    },
-    {
-      "term": "microautoradiography",
-      "academia": 8271,
-      "zotero": 33,
-      "total": 8304
+      "academia": 218,
+      "zotero": 11,
+      "total": 229
     },
     {
       "term": "environmental DNA",
-      "academia": 7783,
+      "academia": 214,
+      "zotero": 11,
+      "total": 225
+    },
+    {
+      "term": "Fungi",
+      "academia": 81,
+      "zotero": 143,
+      "total": 224
+    },
+    {
+      "term": "ASV",
+      "academia": 219,
+      "zotero": 0,
+      "total": 219
+    },
+    {
+      "term": "pH",
+      "academia": 158,
+      "zotero": 44,
+      "total": 202
+    },
+    {
+      "term": "metagenomics",
+      "academia": 160,
+      "zotero": 35,
+      "total": 195
+    },
+    {
+      "term": "ITS",
+      "academia": 165,
+      "zotero": 20,
+      "total": 185
+    },
+    {
+      "term": "soil moisture",
+      "academia": 148,
+      "zotero": 37,
+      "total": 185
+    },
+    {
+      "term": "arid",
+      "academia": 148,
+      "zotero": 30,
+      "total": 178
+    },
+    {
+      "term": "rhizosphere",
+      "academia": 63,
+      "zotero": 111,
+      "total": 174
+    },
+    {
+      "term": "humid",
+      "academia": 159,
+      "zotero": 8,
+      "total": 167
+    },
+    {
+      "term": "DNA fraction",
+      "academia": 147,
+      "zotero": 1,
+      "total": 148
+    },
+    {
+      "term": "relative abundance",
+      "academia": 148,
+      "zotero": 0,
+      "total": 148
+    },
+    {
+      "term": "soil temperature",
+      "academia": 108,
+      "zotero": 38,
+      "total": 146
+    },
+    {
+      "term": "Nahuelbuta",
+      "academia": 144,
+      "zotero": 0,
+      "total": 144
+    },
+    {
+      "term": "soil profile",
+      "academia": 128,
+      "zotero": 11,
+      "total": 139
+    },
+    {
+      "term": "mean annual precipitation",
+      "academia": 135,
       "zotero": 4,
-      "total": 7787
+      "total": 139
+    },
+    {
+      "term": "genome",
+      "academia": 120,
+      "zotero": 18,
+      "total": 138
+    },
+    {
+      "term": "climate gradient",
+      "academia": 117,
+      "zotero": 18,
+      "total": 135
     }
   ]
 }

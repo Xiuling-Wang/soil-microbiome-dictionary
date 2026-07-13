@@ -9,14 +9,16 @@ thin air and keeps the dictionary reproducible.
 from __future__ import annotations
 
 import argparse
+import hashlib
 import html
 import json
 import os
 import re
+import unicodedata
 import urllib.parse
 import urllib.request
 import zipfile
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from pathlib import Path
 from typing import Iterable
 
@@ -24,19 +26,141 @@ from typing import Iterable
 ACADEMIA_ROOT = Path("/Users/xwang/Academia")
 ZOTERO_ROOT = Path("/Users/xwang/Zotero/storage")
 EXTRA_TERMS_PATH = Path("data/extra_terms.psv")
+DEFINITION_OVERRIDES_PATH = Path("data/definitions_v2.psv")
+RESEARCH_TERMS_PATH = Path("data/research_terms_v2.psv")
 DEFAULT_SKIP_DIRS = {
     ".git",
+    ".venv",
     "__MACOSX",
+    "00_Archive",
+    "archive",
     "analysis",
     "data",
+    "dist",
+    "docs",
     "Figures",
     "figures",
+    "final_outputs",
+    "revision_out",
     "submission_figures",
     "Supplementary_Figures",
     "supplementary_support_tables",
     "supporting_analysis_tables",
     "word_render_v01",
     "word_render_v02",
+}
+
+
+# Keep one visible entry for true synonyms while retaining the removed wording
+# as a search/source alias. Related but scientifically distinct concepts stay.
+EXCLUDED_SYNONYMS = {
+    "internal transcribed spacer",
+    "mobile genetic elements",
+    "extracellular polysaccharide",
+    "flagella",
+    "Bray-Curtis",
+    "centered log-ratio",
+    "UniFrac",
+    "keystone taxa",
+    "root exudate",
+    "clay mineral",
+    "Acidobacteria",
+    "Gemmatimonadetes",
+    "anaerobic ammonium oxidation",
+    "Firmicutes",
+    "Bacteroidetes",
+    "complete ammonia oxidizer",
+    "plant growth-promoting rhizobacteria",
+    "Nullarbor",
+    "water-holding capacity",
+    "additive log-ratio transformation",
+    "compositionality",
+    "Shannon diversity",
+    "Simpson diversity",
+    "PCR amplification",
+    "pedogenesis",
+    "Eh",
+    "salinity",
+    "wilting point",
+    "microbial carbon use efficiency",
+    "nitrate ammonification",
+    "dissimilatory sulfate reduction",
+    "deep biosphere",
+    "degree",
+    "osmolyte",
+    "osmoprotectant",
+}
+
+
+EXTRA_ALIASES = {
+    "ITS": ("internal transcribed spacer",),
+    "mobile genetic element": ("mobile genetic elements",),
+    "exopolysaccharide": ("extracellular polysaccharide",),
+    "flagellum": ("flagella",),
+    "Bray-Curtis dissimilarity": ("Bray-Curtis", "Bray Curtis distance"),
+    "centered log-ratio transformation": ("centered log-ratio", "CLR transformation", "CLR"),
+    "UniFrac distance": ("UniFrac",),
+    "keystone taxon": ("keystone taxa",),
+    "root exudates": ("root exudate",),
+    "water holding capacity": ("water-holding capacity", "water retention capacity"),
+    "ALR transformation": ("additive log-ratio transformation",),
+    "compositional data": ("compositionality",),
+    "Shannon index": ("Shannon diversity",),
+    "Simpson index": ("Simpson diversity",),
+    "polymerase chain reaction": ("PCR amplification",),
+    "pedogenic development": ("pedogenesis",),
+    "redox potential": ("Eh",),
+    "soil salinity": ("salinity",),
+    "permanent wilting point": ("wilting point",),
+    "CUE": ("microbial carbon use efficiency",),
+    "DNRA": ("nitrate ammonification",),
+    "sulfate reduction": ("dissimilatory sulfate reduction",),
+    "subsurface biosphere": ("deep biosphere",),
+    "degree centrality": ("degree",),
+    "compatible solute": ("osmolyte", "osmoprotectant"),
+    "clay minerals": ("clay mineral",),
+    "Acidobacteriota": ("Acidobacteria",),
+    "Gemmatimonadota": ("Gemmatimonadetes",),
+    "anammox": ("anaerobic ammonium oxidation",),
+    "Bacillota": ("Firmicutes",),
+    "Bacteroidota": ("Bacteroidetes",),
+    "comammox": ("complete ammonia oxidizer", "complete ammonia oxidation"),
+    "PGPR": ("plant growth-promoting rhizobacteria",),
+    "Chilean Coastal Cordillera": ("Chilean Coastal Range",),
+    "QIIME 2": ("QIIME", "QIIME2"),
+    "GTDB-Tk": ("Genome Taxonomy Database Toolkit", "GTDB toolkit"),
+    "antibiotic resistance genes": ("ARG", "ARGs"),
+    "TMM normalization": ("TMM",),
+    "short-range-order minerals": ("SRO",),
+    "dithionite-citrate-bicarbonate extraction": ("DCB",),
+}
+
+
+TERM_RENAMES = {
+    "Chilean Coastal Range": ("Chilean Coastal Cordillera", "智利海岸山脉"),
+}
+
+
+TERM_METADATA_OVERRIDES = {
+    "Bacillota": {"zh": "芽孢杆菌门（传统名：厚壁菌门）"},
+    "Bacteroidota": {"zh": "拟杆菌门（传统名：Bacteroidetes）"},
+    "Chilean Coastal Cordillera": {"importance": 5},
+    "clay minerals": {"category": "Soil mineralogy"},
+}
+
+
+ALIAS_REMOVALS = {
+    "eggNOG": {"eggNOG-mapper"},
+    "methane monooxygenase": {"methane oxidation"},
+    "LDA Effect Size": {"LEfSe"},
+    "UniFrac distance": {"weighted UniFrac", "unweighted UniFrac"},
+    "blank control": {"extraction blank"},
+    "amplicon variant table": {"feature table"},
+    "sequencing batch": {"batch effect"},
+    "Glomeromycota": {"arbuscular mycorrhizal fungi"},
+    "arbuscular mycorrhiza": {"arbuscular mycorrhizal fungi"},
+    "ectomycorrhiza": {"ectomycorrhizal fungi"},
+    "electron acceptor": {"terminal electron acceptor"},
 }
 
 
@@ -57,7 +181,7 @@ CATEGORY_DESCRIPTIONS = {
     "DNA pools": "DNA 来源与保存状态相关术语，重点是区分胞内、胞外、遗留和总环境 DNA 信号。",
     "Omics": "组学层面的术语，说明数据类型、信息边界和能支持的生物学解释。",
     "Functional annotation": "功能注释框架或数据库术语，连接基因序列与可能的功能解释。",
-    "Functional genes": "功能基因或酶相关术语，通常作为过程潜力的 marker，而不是过程速率本身。",
+    "Functional genes": "功能基因、酶和细胞结构相关术语；DNA 中的检出通常表示编码潜力，而不是过程速率。",
     "Statistics": "统计与多变量分析术语，用来说明数据结构、效应大小和不确定性。",
     "Ecology": "微生物生态学概念，帮助解释群落结构、互作和生态位。",
     "Soil environment": "土壤环境梯度或生态背景术语，常作为群落变化的解释轴。",
@@ -68,9 +192,9 @@ CATEGORY_DESCRIPTIONS = {
     "Functional guilds": "按代谢或生态功能划分的微生物类群术语。",
     "Microbial guilds": "按生态策略、营养方式或宿主关系划分的微生物类群术语。",
     "Biogeochemical functions": "生物地球化学过程术语，在 DNA 数据中应表述为功能潜力或编码能力。",
-    "Sequencing workflow": "测序与生物信息流程术语，影响数据质量、偏倚和结果可解释性。",
+    "Sequencing workflow": "实验、测序与生物信息流程术语，影响数据质量、偏倚和结果可解释性。",
     "Databases": "数据库和分类/功能注释资源术语，结果会随版本和注释体系变化。",
-    "Study system": "与你的研究地点、样带或生态系统背景相关的术语。",
+    "Study system": "与你的研究地点、样带、环境梯度或生态系统背景相关的术语。",
 }
 
 
@@ -187,8 +311,7 @@ ABBREVIATIONS = {
         "zhFullName": "荧光原位杂交",
         "parts": [
             ("F", "Fluorescence", "荧光"),
-            ("I", "In Situ", "原位"),
-            ("S", "Situ", "位置/原位语境"),
+            ("IS", "In Situ", "原位"),
             ("H", "Hybridization", "杂交"),
         ],
     },
@@ -414,6 +537,252 @@ ABBREVIATIONS = {
 }
 
 
+ABBREVIATIONS.update(
+    {
+        "PERMDISP": {
+            "fullName": "Permutational Analysis of Multivariate Dispersions",
+            "zhFullName": "置换多元离散度分析",
+            "parts": [("PERM", "Permutational", "置换的"), ("DISP", "Dispersions", "离散度")],
+        },
+        "CLR": {
+            "fullName": "Centered Log-Ratio",
+            "zhFullName": "中心化对数比",
+            "parts": [("C", "Centered", "中心化"), ("L", "Log", "对数"), ("R", "Ratio", "比值")],
+        },
+        "ALR": {
+            "fullName": "Additive Log-Ratio",
+            "zhFullName": "加法对数比",
+            "parts": [("A", "Additive", "加法"), ("L", "Log", "对数"), ("R", "Ratio", "比值")],
+        },
+        "RDA": {
+            "fullName": "Redundancy Analysis",
+            "zhFullName": "冗余分析",
+            "parts": [("R", "Redundancy", "冗余/可解释结构"), ("A", "Analysis", "分析")],
+        },
+        "CCA": {
+            "fullName": "Canonical Correspondence Analysis",
+            "zhFullName": "典范对应分析",
+            "parts": [("C", "Canonical", "约束的"), ("CA", "Correspondence Analysis", "对应分析")],
+        },
+        "DCA": {
+            "fullName": "Detrended Correspondence Analysis",
+            "zhFullName": "去趋势对应分析",
+            "parts": [("D", "Detrended", "去趋势"), ("CA", "Correspondence Analysis", "对应分析")],
+        },
+        "ANI": {
+            "fullName": "Average Nucleotide Identity",
+            "zhFullName": "平均核苷酸一致性",
+            "parts": [("A", "Average", "平均"), ("N", "Nucleotide", "核苷酸"), ("I", "Identity", "一致性")],
+        },
+        "MIMAG": {
+            "fullName": "Minimum Information about a Metagenome-Assembled Genome",
+            "zhFullName": "宏基因组组装基因组最低信息标准",
+            "parts": [("MI", "Minimum Information", "最低信息"), ("MAG", "Metagenome-Assembled Genome", "宏基因组组装基因组")],
+        },
+        "DRAM": {
+            "fullName": "Distilled and Refined Annotation of Metabolism",
+            "zhFullName": "代谢的精炼注释与整理",
+            "parts": [("D", "Distilled", "提炼"), ("R", "Refined", "精炼"), ("A", "Annotation", "注释"), ("M", "Metabolism", "代谢")],
+        },
+        "RPK": {
+            "fullName": "Reads Per Kilobase",
+            "zhFullName": "每千碱基读段数",
+            "parts": [("R", "Reads", "读段"), ("P", "Per", "每"), ("K", "Kilobase", "千碱基")],
+        },
+        "RPKM": {
+            "fullName": "Reads Per Kilobase per Million mapped reads",
+            "zhFullName": "每千碱基每百万比对读段数",
+            "parts": [("RPK", "Reads Per Kilobase", "每千碱基读段数"), ("M", "Million mapped reads", "每百万比对读段")],
+        },
+        "TPM": {
+            "fullName": "Transcripts Per Million",
+            "zhFullName": "每百万转录本",
+            "parts": [("T", "Transcripts", "转录本"), ("P", "Per", "每"), ("M", "Million", "百万")],
+        },
+        "AOA": {
+            "fullName": "Ammonia-Oxidizing Archaea",
+            "zhFullName": "氨氧化古菌",
+            "parts": [("A", "Ammonia-Oxidizing", "氨氧化"), ("A", "Archaea", "古菌")],
+        },
+        "AOB": {
+            "fullName": "Ammonia-Oxidizing Bacteria",
+            "zhFullName": "氨氧化细菌",
+            "parts": [("AO", "Ammonia-Oxidizing", "氨氧化"), ("B", "Bacteria", "细菌")],
+        },
+        "DNRA": {
+            "fullName": "Dissimilatory Nitrate Reduction to Ammonium",
+            "zhFullName": "异化硝酸盐还原为铵",
+            "parts": [("D", "Dissimilatory", "异化的"), ("NR", "Nitrate Reduction", "硝酸盐还原"), ("A", "to Ammonium", "生成铵")],
+        },
+        "TMM": {
+            "fullName": "Trimmed Mean of M-values",
+            "zhFullName": "M 值修剪均值",
+            "parts": [("T", "Trimmed", "修剪的"), ("M", "Mean", "均值"), ("M", "M-values", "M 值")],
+        },
+        "AIC": {
+            "fullName": "Akaike Information Criterion",
+            "zhFullName": "赤池信息准则",
+            "parts": [("A", "Akaike", "赤池"), ("I", "Information", "信息"), ("C", "Criterion", "准则")],
+        },
+        "BIC": {
+            "fullName": "Bayesian Information Criterion",
+            "zhFullName": "贝叶斯信息准则",
+            "parts": [("B", "Bayesian", "贝叶斯"), ("I", "Information", "信息"), ("C", "Criterion", "准则")],
+        },
+        "ROC": {
+            "fullName": "Receiver Operating Characteristic",
+            "zhFullName": "受试者工作特征",
+            "parts": [("R", "Receiver", "受试/接收"), ("O", "Operating", "工作"), ("C", "Characteristic", "特征")],
+        },
+        "AUC": {
+            "fullName": "Area Under the Curve",
+            "zhFullName": "曲线下面积",
+            "parts": [("A", "Area", "面积"), ("U", "Under", "下方"), ("C", "Curve", "曲线")],
+        },
+        "ORF": {
+            "fullName": "Open Reading Frame",
+            "zhFullName": "开放阅读框",
+            "parts": [("O", "Open", "开放"), ("R", "Reading", "阅读"), ("F", "Frame", "框")],
+        },
+        "ddPCR": {
+            "fullName": "Droplet Digital Polymerase Chain Reaction",
+            "zhFullName": "微滴数字 PCR",
+            "parts": [("dd", "Droplet Digital", "微滴数字"), ("PCR", "Polymerase Chain Reaction", "聚合酶链式反应")],
+        },
+        "QIIME 2": {
+            "fullName": "Quantitative Insights Into Microbial Ecology",
+            "zhFullName": "微生物生态定量洞见",
+            "parts": [("Q", "Quantitative", "定量"), ("IIME", "Insights Into Microbial Ecology", "微生物生态洞见")],
+        },
+        "DADA2": {
+            "fullName": "Divisive Amplicon Denoising Algorithm 2",
+            "zhFullName": "分割式扩增子去噪算法 2",
+            "parts": [("D", "Divisive", "分割式"), ("A", "Amplicon", "扩增子"), ("DA", "Denoising Algorithm", "去噪算法"), ("2", "Version 2", "第二版")],
+        },
+        "GTDB": {
+            "fullName": "Genome Taxonomy Database",
+            "zhFullName": "基因组分类数据库",
+            "parts": [("G", "Genome", "基因组"), ("T", "Taxonomy", "分类"), ("DB", "Database", "数据库")],
+        },
+        "GTDB-Tk": {
+            "fullName": "Genome Taxonomy Database Toolkit",
+            "zhFullName": "基因组分类数据库工具包",
+            "parts": [("GTDB", "Genome Taxonomy Database", "基因组分类数据库"), ("Tk", "Toolkit", "工具包")],
+        },
+        "KEGG": {
+            "fullName": "Kyoto Encyclopedia of Genes and Genomes",
+            "zhFullName": "京都基因与基因组百科全书",
+            "parts": [("K", "Kyoto", "京都"), ("E", "Encyclopedia", "百科全书"), ("GG", "Genes and Genomes", "基因与基因组")],
+        },
+        "COG": {
+            "fullName": "Clusters of Orthologous Groups",
+            "zhFullName": "直系同源组簇",
+            "parts": [("C", "Clusters", "簇"), ("O", "Orthologous", "直系同源"), ("G", "Groups", "组")],
+        },
+        "PFAM": {
+            "fullName": "Protein Families Database",
+            "zhFullName": "蛋白质家族数据库",
+            "parts": [("P", "Protein", "蛋白质"), ("FAM", "Families", "家族")],
+        },
+        "AMF": {
+            "fullName": "Arbuscular Mycorrhizal Fungi",
+            "zhFullName": "丛枝菌根真菌",
+            "parts": [("AM", "Arbuscular Mycorrhizal", "丛枝菌根"), ("F", "Fungi", "真菌")],
+        },
+        "SOM": {
+            "fullName": "Soil Organic Matter",
+            "zhFullName": "土壤有机质",
+            "parts": [("S", "Soil", "土壤"), ("O", "Organic", "有机"), ("M", "Matter", "物质")],
+        },
+        "TOC": {
+            "fullName": "Total Organic Carbon",
+            "zhFullName": "总有机碳",
+            "parts": [("T", "Total", "总"), ("O", "Organic", "有机"), ("C", "Carbon", "碳")],
+        },
+        "DOC": {
+            "fullName": "Dissolved Organic Carbon",
+            "zhFullName": "溶解性有机碳",
+            "parts": [("D", "Dissolved", "溶解性"), ("O", "Organic", "有机"), ("C", "Carbon", "碳")],
+        },
+        "DON": {
+            "fullName": "Dissolved Organic Nitrogen",
+            "zhFullName": "溶解性有机氮",
+            "parts": [("D", "Dissolved", "溶解性"), ("O", "Organic", "有机"), ("N", "Nitrogen", "氮")],
+        },
+        "MBC": {
+            "fullName": "Microbial Biomass Carbon",
+            "zhFullName": "微生物量碳",
+            "parts": [("M", "Microbial", "微生物"), ("B", "Biomass", "生物量"), ("C", "Carbon", "碳")],
+        },
+        "CEC": {
+            "fullName": "Cation Exchange Capacity",
+            "zhFullName": "阳离子交换量",
+            "parts": [("C", "Cation", "阳离子"), ("E", "Exchange", "交换"), ("C", "Capacity", "容量")],
+        },
+        "EC": {
+            "fullName": "Electrical Conductivity",
+            "zhFullName": "电导率",
+            "parts": [("E", "Electrical", "电学"), ("C", "Conductivity", "电导率")],
+        },
+        "MAOM": {
+            "fullName": "Mineral-Associated Organic Matter",
+            "zhFullName": "矿物结合有机质",
+            "parts": [("MA", "Mineral-Associated", "矿物结合"), ("OM", "Organic Matter", "有机质")],
+        },
+        "POM": {
+            "fullName": "Particulate Organic Matter",
+            "zhFullName": "颗粒有机质",
+            "parts": [("P", "Particulate", "颗粒态"), ("OM", "Organic Matter", "有机质")],
+        },
+        "MAT": {
+            "fullName": "Mean Annual Temperature",
+            "zhFullName": "年均温",
+            "parts": [("M", "Mean", "平均"), ("A", "Annual", "年度"), ("T", "Temperature", "温度")],
+        },
+        "MAP": {
+            "fullName": "Mean Annual Precipitation",
+            "zhFullName": "年均降水量",
+            "parts": [("M", "Mean", "平均"), ("A", "Annual", "年度"), ("P", "Precipitation", "降水")],
+        },
+        "WHC": {
+            "fullName": "Water-Holding Capacity",
+            "zhFullName": "持水能力",
+            "parts": [("W", "Water", "水"), ("H", "Holding", "保持"), ("C", "Capacity", "能力")],
+        },
+        "SRO": {
+            "fullName": "Short-Range-Order",
+            "zhFullName": "短程有序",
+            "parts": [("S", "Short", "短"), ("R", "Range", "程"), ("O", "Order", "有序")],
+        },
+        "DCB": {
+            "fullName": "Dithionite-Citrate-Bicarbonate",
+            "zhFullName": "连二亚硫酸盐-柠檬酸盐-碳酸氢盐",
+            "parts": [("D", "Dithionite", "连二亚硫酸盐"), ("C", "Citrate", "柠檬酸盐"), ("B", "Bicarbonate", "碳酸氢盐")],
+        },
+        "HGT": {
+            "fullName": "Horizontal Gene Transfer",
+            "zhFullName": "水平基因转移",
+            "parts": [("H", "Horizontal", "水平"), ("G", "Gene", "基因"), ("T", "Transfer", "转移")],
+        },
+        "ARG": {
+            "fullName": "Antibiotic Resistance Gene",
+            "zhFullName": "抗生素抗性基因",
+            "parts": [("A", "Antibiotic", "抗生素"), ("R", "Resistance", "抗性"), ("G", "Gene", "基因")],
+        },
+        "ARGs": {
+            "fullName": "Antibiotic Resistance Genes",
+            "zhFullName": "抗生素抗性基因",
+            "parts": [("A", "Antibiotic", "抗生素"), ("R", "Resistance", "抗性"), ("Gs", "Genes", "基因复数")],
+        },
+        "MGE": {
+            "fullName": "Mobile Genetic Element",
+            "zhFullName": "可移动遗传元件",
+            "parts": [("M", "Mobile", "可移动"), ("G", "Genetic", "遗传"), ("E", "Element", "元件")],
+        },
+    }
+)
+
+
 CATALOG: tuple[Term, ...] = (
     Term("extracellular DNA", "胞外 DNA", "DNA pools", 5, "存在于完整细胞外的 DNA，可来自细胞裂解释放、分泌、吸附或保存过程。", "你的 eDNA/iDNA 分离和土壤深度研究中，它是区分现存细胞信号与遗留遗传信号的核心概念。", "不要把 eDNA 直接写成活性群落；在土壤中它可能被矿物和有机质保护。", ("eDNA", "extracellular DNA"), ("intracellular DNA", "relic DNA", "clay minerals")),
     Term("intracellular DNA", "胞内 DNA", "DNA pools", 5, "主要位于完整细胞内的 DNA，通常更接近近期或潜在活细胞群落的遗传信号。", "与 eDNA 对比时，可帮助讨论土壤中活跃/近期细胞来源与保存性 DNA 的差异。", "iDNA 仍不是 RNA 或酶活；不能直接等同于即时活性。", ("iDNA", "intracellular DNA"), ("extracellular DNA", "amplicon sequencing")),
@@ -520,39 +889,157 @@ def iter_text_files(root: Path, include_tables: bool = False) -> Iterable[tuple[
                     yield path, text[:800_000]
 
 
-def zotero_storage_text(root: Path) -> tuple[str, int]:
+def normalize_document(text: str) -> str:
+    text = unicodedata.normalize("NFKC", text).casefold()
+    text = re.sub(r"[‐‑‒–—−]", "-", text)
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def deduplicate_documents(documents: Iterable[str]) -> list[str]:
+    unique: list[str] = []
+    seen: set[str] = set()
+    for document in documents:
+        normalized = normalize_document(document)
+        if not normalized:
+            continue
+        fingerprint = hashlib.sha256(normalized.encode("utf-8")).hexdigest()
+        if fingerprint in seen:
+            continue
+        seen.add(fingerprint)
+        unique.append(normalized)
+    return unique
+
+
+def academia_documents(root: Path, include_tables: bool = False) -> tuple[list[str], int]:
+    documents: list[str] = []
+    discovered = 0
+    for path, body in iter_text_files(root, include_tables=include_tables):
+        discovered += 1
+        documents.append(f"{path.name}\n{body}")
+    return deduplicate_documents(documents), discovered
+
+
+def zotero_storage_documents(root: Path) -> tuple[list[str], int]:
     names: list[str] = []
     if root.exists():
         for path in root.rglob("*.pdf"):
-            names.append(path.name)
-    return "\n".join(names), len(names)
+            names.append(path.stem)
+    return deduplicate_documents(names), len(names)
 
 
-def zotero_api_text(timeout: float = 2.0) -> str:
-    """Best-effort local Zotero API title fetch; fails closed."""
-    titles: list[str] = []
-    url = "http://127.0.0.1:23119/api/users/0/items?limit=100&format=json"
-    try:
-        with urllib.request.urlopen(url, timeout=timeout) as response:
-            items = json.loads(response.read().decode("utf-8"))
-    except Exception:
-        return ""
-    for item in items:
-        data = item.get("data", {})
-        for key in ("title", "publicationTitle", "filename"):
-            value = data.get(key)
-            if isinstance(value, str):
-                titles.append(value)
-    return "\n".join(titles)
+def zotero_api_documents(timeout: float = 2.0) -> list[str]:
+    """Best-effort local Zotero title fetch; read-only and fails closed."""
+    documents: list[str] = []
+    start = 0
+    limit = 100
+    seen_pages: set[str] = set()
+    while start < 10_000:
+        url = f"http://127.0.0.1:23119/api/users/0/items?limit={limit}&start={start}&format=json"
+        try:
+            with urllib.request.urlopen(url, timeout=timeout) as response:
+                items = json.loads(response.read().decode("utf-8"))
+        except Exception:
+            return deduplicate_documents(documents)
+        if not isinstance(items, list) or not items:
+            break
+        page_fingerprint = hashlib.sha256(
+            json.dumps(items, ensure_ascii=False, sort_keys=True).encode("utf-8")
+        ).hexdigest()
+        if page_fingerprint in seen_pages:
+            break
+        seen_pages.add(page_fingerprint)
+        for item in items:
+            data = item.get("data", {})
+            fields = []
+            for key in ("title", "publicationTitle", "filename"):
+                value = data.get(key)
+                if isinstance(value, str) and value.strip():
+                    fields.append(value.strip())
+            if fields:
+                documents.append("\n".join(fields))
+        if len(items) < limit:
+            break
+        start += limit
+    return deduplicate_documents(documents)
 
 
-def count_aliases(text_lower: str, aliases: Iterable[str]) -> int:
-    count = 0
-    for alias in aliases:
-        if not alias:
+AMBIGUOUS_SHORT_ALIASES = {
+    "a",
+    "c",
+    "ca",
+    "cl",
+    "ec",
+    "k",
+    "lc",
+    "mg",
+    "na",
+    "nb",
+    "pa",
+    "sg",
+}
+
+
+def alias_tokens(alias: str) -> tuple[str, ...]:
+    tokens = tuple(re.findall(r"[a-z0-9]+", normalize_document(alias)))
+    if not tokens or (len(tokens) == 1 and tokens[0] in AMBIGUOUS_SHORT_ALIASES):
+        return ()
+    return tokens
+
+
+def source_aliases(entry: Term) -> list[str]:
+    aliases = [entry.term]
+    generic_single_words = {
+        "community",
+        "degree",
+        "diversity",
+        "model",
+        "network",
+        "richness",
+        "scale",
+        "standardization",
+    }
+    for alias in entry.aliases:
+        tokens = alias_tokens(alias)
+        if not tokens:
             continue
-        count += text_lower.count(alias.lower())
-    return count
+        if len(tokens) == 1 and (len(tokens[0]) <= 2 or tokens[0] in generic_single_words):
+            continue
+        aliases.append(alias)
+    return list(dict.fromkeys(aliases))
+
+
+def build_alias_trie(entries: Iterable[Term]) -> dict:
+    trie: dict = {}
+    for entry in entries:
+        entry_id = term_id(entry.term)
+        for alias in source_aliases(entry):
+            tokens = alias_tokens(alias)
+            if not tokens:
+                continue
+            node = trie
+            for token in tokens:
+                node = node.setdefault(token, {})
+            node.setdefault("__terms__", set()).add(entry_id)
+    return trie
+
+
+def count_document_matches(documents: Iterable[str], trie: dict) -> dict[str, int]:
+    counts: dict[str, int] = {}
+    for document in documents:
+        tokens = re.findall(r"[a-z0-9]+", document)
+        found: set[str] = set()
+        for start in range(len(tokens)):
+            node = trie
+            for index in range(start, len(tokens)):
+                token = tokens[index]
+                next_node = node.get(token)
+                if next_node is None:
+                    break
+                node = next_node
+                found.update(node.get("__terms__", ()))
+        for entry_id in found:
+            counts[entry_id] = counts.get(entry_id, 0) + 1
+    return counts
 
 
 def search_url(base: str, query: str) -> str:
@@ -560,14 +1047,37 @@ def search_url(base: str, query: str) -> str:
 
 
 def term_id(term: str) -> str:
-    return re.sub(r"[^a-z0-9]+", "-", term.lower()).strip("-")
+    ascii_term = unicodedata.normalize("NFKD", term).encode("ascii", "ignore").decode("ascii")
+    return re.sub(r"[^a-z0-9]+", "-", ascii_term.lower()).strip("-")
 
 
 def split_list(value: str) -> tuple[str, ...]:
     return tuple(item.strip() for item in re.split(r"[;,]", value or "") if item.strip())
 
 
-def read_extra_terms(path: Path) -> list[Term]:
+def read_definition_overrides(path: Path) -> dict[str, str]:
+    if not path.exists():
+        return {}
+    rows: dict[str, str] = {}
+    lines = path.read_text(encoding="utf-8").splitlines()
+    for line_number, line in enumerate(lines[1:], start=2):
+        if not line.strip() or line.startswith("#"):
+            continue
+        try:
+            term, definition = line.split("|", 1)
+        except ValueError as exc:
+            raise ValueError(f"{path}:{line_number}: expected term|definition") from exc
+        term = term.strip()
+        definition = definition.strip()
+        if not term or not definition:
+            raise ValueError(f"{path}:{line_number}: term and definition are required")
+        if term in rows:
+            raise ValueError(f"{path}:{line_number}: duplicate definition for {term}")
+        rows[term] = definition
+    return rows
+
+
+def read_extra_terms(path: Path, definition_overrides: dict[str, str]) -> list[Term]:
     if not path.exists():
         return []
     rows: list[Term] = []
@@ -592,63 +1102,35 @@ def read_extra_terms(path: Path) -> list[Term]:
             importance = 3
         related = split_list(item.get("related", ""))
         aliases = split_list(item.get("aliases", ""))
-        description = CATEGORY_DESCRIPTIONS.get(category, "这是土壤微生物生态学和数据分析中的相关术语。")
-        related_text = "、".join(related[:3]) if related else "你的研究主题"
-        definition = item.get("definition", "").strip() or f"{term}（{zh}）属于{category}术语。{description}"
-        context = f"在你的土壤微生物生态、eDNA/iDNA、扩增子或宏基因组项目中，它常与{related_text}一起出现，可帮助解释样品差异、环境梯度或功能潜力。"
-        if category in {"Biogeochemical functions", "Functional genes", "Functional guilds", "Microbial guilds"}:
-            note = "如果证据来自 DNA 或宏基因组，建议写作功能潜力、编码能力或候选机制，不要直接写成过程速率或实际活性。"
-        elif category in {"Statistics"}:
-            note = "统计结果需要同时看效应量、样本量、模型假设和多重检验；不要只按 p 值决定科学结论。"
-        elif category in {"Taxa"}:
-            note = "分类单元的相对丰度变化不能单独证明功能变化；需要结合功能注释、统计模型或实验验证。"
-        elif category in {"Sequencing workflow", "Databases"}:
-            note = "这类术语会影响数据偏倚和可重复性；写方法时应说明版本、参数或数据库来源。"
-        else:
-            note = "把它作为解释变量或背景概念时，要注意与气候、深度、矿物、水分等梯度可能共线。"
-        rows.append(Term(term, zh, category, importance, definition, context, note, aliases, related))
+        definition = definition_overrides.get(term, "") or item.get("definition", "").strip()
+        if not definition:
+            raise ValueError(f"{path}: missing a curated definition for {term!r}")
+        rows.append(Term(term, zh, category, importance, definition, "", "", aliases, related))
     return rows
 
 
 def encyclopedia_for(entry: Term) -> dict[str, str]:
     override = STATISTIC_OVERRIDES.get(entry.term)
     if override:
-        return override
+        return {"plainExplanation": override["plainExplanation"]}
+    return {"plainExplanation": entry.definition}
 
-    related_text = "、".join(entry.related[:3]) if entry.related else "相关环境和群落变量"
-    plain = f"{entry.term} 可以先理解为“{entry.zh}”。{entry.definition}"
-    if entry.category == "Statistics":
-        what = "它通常用于衡量、转换或检验数据中的结构，而不是直接给出生物学机制。先弄清楚输入数据是什么，再解释输出统计量。"
-        read = "读结果时先看它处理的是丰度表、距离矩阵、模型残差还是网络，再看效应量、p 值/校正 p 值和样本量。"
-        misread = "常见误读是把统计关联写成因果，或只看显著性而忽略效应大小和数据限制。"
-    elif entry.category in {"Functional genes", "Biogeochemical functions"}:
-        what = "它关注的是某类代谢过程、酶或功能 marker 是否在数据中有对应信号。"
-        read = "在宏基因组或扩增子推断中，优先读作编码潜力或候选功能线索；若要证明实际过程，需要 RNA、蛋白、酶活、同位素或通量数据。"
-        misread = "常见误读是看到一个功能基因就断言该过程正在发生，或把相对丰度差异写成速率差异。"
-    elif entry.category in {"Taxa", "Microbial guilds", "Functional guilds"}:
-        what = "它描述的是微生物身份、生态策略或功能类群，而不是单独的过程测量。"
-        read = "读这类结果时要注意分类层级、数据库版本和相对丰度属性；门水平模式适合概括，属/种或 MAG 层面才更接近机制线索。"
-        misread = "常见误读是把某类群升高直接解释为某功能增强。分类组成只能提供背景或候选载体。"
-    elif entry.category in {"Sequencing workflow", "Databases"}:
-        what = "它关系到数据是怎样产生、过滤、注释或标准化的，会影响后续所有生态解释。"
-        read = "读方法或结果时要看软件版本、数据库版本、参数、阈值和是否有对照；这些细节决定结果能否复现。"
-        misread = "常见误读是把流程产物当成客观真值，而忽略引物、数据库、测序深度和过滤阈值带来的偏倚。"
-    elif entry.category in {"Soil chemistry", "Soil environment", "Soil physics", "Soil mineralogy"}:
-        what = "它通常作为环境梯度、资源条件、矿物保护或氧化还原背景的一部分。"
-        read = "读结果时要把它放在土壤剖面、气候、水分、母质和共线变量中理解；单个变量很少能独立代表完整机制。"
-        misread = "常见误读是把一个环境变量写成唯一驱动因子。更稳妥的写法是 associated with 或 part of a coupled axis。"
-    else:
-        what = "它帮助描述土壤微生物群落、研究系统或生态过程中的一个关键概念。"
-        read = "读结果时要区分描述性概念、统计证据和机制证据，不要让背景词承担超过数据支持的结论。"
-        misread = "常见误读是把概念性解释写得比数据证据更强。"
 
-    return {
-        "plainExplanation": plain,
-        "whatItTests": what,
-        "howToRead": read,
-        "example": f"在你的研究里，{entry.term} 常与 {related_text} 放在一起解释。它可以帮助把本地文稿中的术语、图注和统计结果连接成更清楚的科学叙述。",
-        "commonMisread": misread,
-    }
+def apply_term_policy(entry: Term) -> Term | None:
+    if entry.term in EXCLUDED_SYNONYMS:
+        return None
+    original_term = entry.term
+    if original_term in TERM_RENAMES:
+        renamed, renamed_zh = TERM_RENAMES[original_term]
+        entry = replace(entry, term=renamed, zh=renamed_zh, aliases=(*entry.aliases, original_term))
+    metadata = TERM_METADATA_OVERRIDES.get(entry.term, {})
+    if metadata:
+        entry = replace(entry, **metadata)
+    removed_aliases = ALIAS_REMOVALS.get(entry.term, set())
+    if removed_aliases:
+        entry = replace(entry, aliases=tuple(alias for alias in entry.aliases if alias not in removed_aliases))
+    aliases = tuple(dict.fromkeys((*entry.aliases, *EXTRA_ALIASES.get(entry.term, ()))))
+    return replace(entry, aliases=aliases)
 
 
 def abbreviation_for(entry: Term) -> dict | None:
@@ -679,32 +1161,28 @@ def abbreviation_for(entry: Term) -> dict | None:
     return None
 
 
-def record_for(entry: Term, academia_text: str, zotero_text: str) -> dict:
+def record_for(entry: Term, academia_counts: dict[str, int], zotero_counts: dict[str, int]) -> dict:
     aliases = list(dict.fromkeys((entry.term, *entry.aliases)))
     if entry.term == "Mantel test":
         aliases.extend(["mental test", "Mental test"])
         aliases = list(dict.fromkeys(aliases))
-    academia_count = count_aliases(academia_text, aliases)
-    zotero_count = count_aliases(zotero_text, aliases)
+    entry_id = term_id(entry.term)
+    academia_count = academia_counts.get(entry_id, 0)
+    zotero_count = zotero_counts.get(entry_id, 0)
     external_query = entry.term
     encyclopedia = encyclopedia_for(entry)
     abbreviation = abbreviation_for(entry)
-    plain_explanation = encyclopedia["plainExplanation"]
-    if abbreviation and (
-        entry.term in {"DNA", "ASV", "OTU", "ITS", "PCR", "FISH", "CUE", "ROS", "VBNC", "ATP", "ADP", "NADH", "NADPH", "rRNA", "mRNA", "tRNA", "PGPR", "BGC", "PKS", "NRPS", "CAZyme", "PUL", "SIP", "CFU", "MPN", "EPS", "VOC", "OMZ", "TEP", "AMG", "dbRDA", "PERMANOVA", "VIF", "FDR", "PCA", "PCoA", "NMDS", "qPCR"}
-        or abbreviation["short"] in {"PCR", "FISH", "CUE", "ROS", "VBNC", "ATP", "ADP", "NADH", "NADPH", "rRNA", "mRNA", "tRNA", "PGPR", "BGC", "PKS", "NRPS", "CAZyme", "PUL", "SIP", "CFU", "MPN", "EPS", "VOC", "OMZ", "TEP", "AMG"}
-    ):
-        plain_explanation = f"{abbreviation['short']} = {abbreviation['fullName']}（{abbreviation['zhFullName']}）。{plain_explanation}"
     return {
-        "id": term_id(entry.term),
+        "id": entry_id,
         "term": entry.term,
         "pronunciation": entry.term,
         "zh": entry.zh,
         "category": entry.category,
         "importance": entry.importance,
         "definition": entry.definition,
-        "plainExplanation": plain_explanation,
+        "plainExplanation": encyclopedia["plainExplanation"],
         "abbreviation": abbreviation,
+        "searchTerms": aliases[1:],
         "sourceCounts": {
             "academia": academia_count,
             "zotero": zotero_count,
@@ -725,25 +1203,45 @@ def build(args: argparse.Namespace) -> None:
     out = Path(args.output)
     summary_out = Path(args.summary_output)
 
-    academia_chunks = []
-    academia_files = 0
-    for path, text in iter_text_files(academia_root, include_tables=args.include_tables):
-        academia_files += 1
-        academia_chunks.append(path.name)
-        academia_chunks.append(text)
-    academia_text = "\n".join(academia_chunks).lower()
-
-    zotero_text, zotero_pdf_count = zotero_storage_text(zotero_root)
-    zotero_api = zotero_api_text()
-    if zotero_api:
-        zotero_text = zotero_text + "\n" + zotero_api
-    zotero_text = zotero_text.lower()
+    academia_docs, academia_files_discovered = academia_documents(
+        academia_root, include_tables=args.include_tables
+    )
+    zotero_storage_docs, zotero_pdf_count = zotero_storage_documents(zotero_root)
+    zotero_api_docs = zotero_api_documents()
+    zotero_docs = deduplicate_documents((*zotero_storage_docs, *zotero_api_docs))
 
     entries_by_id: dict[str, Term] = {}
-    for entry in (*CATALOG, *read_extra_terms(EXTRA_TERMS_PATH)):
-        entries_by_id.setdefault(term_id(entry.term), entry)
+    definition_overrides = read_definition_overrides(DEFINITION_OVERRIDES_PATH)
+    source_entries = (
+        *CATALOG,
+        *read_extra_terms(EXTRA_TERMS_PATH, definition_overrides),
+        *read_extra_terms(RESEARCH_TERMS_PATH, definition_overrides),
+    )
+    for source_entry in source_entries:
+        if source_entry.term in definition_overrides:
+            source_entry = replace(source_entry, definition=definition_overrides[source_entry.term])
+        entry = apply_term_policy(source_entry)
+        if entry is None:
+            continue
+        entry_id = term_id(entry.term)
+        if not entry_id:
+            raise ValueError(f"Cannot build a stable id for {entry.term!r}")
+        if entry_id in entries_by_id:
+            existing = entries_by_id[entry_id]
+            raise ValueError(f"Duplicate visible term id {entry_id!r}: {existing.term!r} and {entry.term!r}")
+        if entry.category not in CATEGORY_DESCRIPTIONS:
+            raise ValueError(f"Unknown category {entry.category!r} for {entry.term!r}")
+        if not 1 <= entry.importance <= 5:
+            raise ValueError(f"Importance must be 1-5 for {entry.term!r}")
+        entries_by_id[entry_id] = entry
 
-    terms = [record_for(entry, academia_text, zotero_text) for entry in entries_by_id.values()]
+    alias_trie = build_alias_trie(entries_by_id.values())
+    academia_counts = count_document_matches(academia_docs, alias_trie)
+    zotero_counts = count_document_matches(zotero_docs, alias_trie)
+    terms = [
+        record_for(entry, academia_counts, zotero_counts)
+        for entry in entries_by_id.values()
+    ]
 
     category_order = {
         "DNA pools": 1,
@@ -773,9 +1271,12 @@ def build(args: argparse.Namespace) -> None:
     summary = {
         "academiaRoot": str(academia_root),
         "zoteroRoot": str(zotero_root),
-        "academiaFilesScanned": academia_files,
+        "academiaFilesDiscovered": academia_files_discovered,
+        "academiaFilesScanned": len(academia_docs),
         "zoteroPdfNamesScanned": zotero_pdf_count,
-        "zoteroLocalApiUsed": bool(zotero_api),
+        "zoteroLocalApiUsed": bool(zotero_api_docs),
+        "zoteroLocalApiItemsScanned": len(zotero_api_docs),
+        "sourceCountUnit": "distinct documents or references",
         "termCount": len(terms),
         "topLocalTerms": [
             {
