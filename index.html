@@ -10,33 +10,45 @@
   <body>
     <main class="shell">
       <section class="topbar" aria-label="Dictionary controls">
-        <div>
-          <p class="eyebrow">Soil Microbial Ecology</p>
-          <h1>土壤微生物生态学词典</h1>
+        <div class="brand-lockup">
+          <span class="brand-mark" aria-hidden="true">µ</span>
+          <div>
+            <p class="eyebrow">Soil Microbial Ecology</p>
+            <h1>土壤微生物生态学词典</h1>
+          </div>
         </div>
         <div class="stats" aria-label="Corpus summary">
-          <span id="termCount">0 terms</span>
-          <span id="sourceCount">local corpus</span>
+          <span id="termCount">0 个专业词条</span>
+          <span id="sourceCount">本地研究语料</span>
         </div>
       </section>
 
       <section class="controls" aria-label="Search and filters">
-        <label class="search">
-          <span>检索</span>
-          <input id="searchInput" type="search" placeholder="输入 extracellular DNA、硝酸盐、dbRDA..." autocomplete="off" />
-        </label>
-        <div class="filter-row">
-          <button class="chip active" data-filter="all" type="button">全部</button>
-          <button class="chip" data-filter="important" type="button">重点词</button>
-          <button class="chip" data-filter="local" type="button">本地高频</button>
+        <div class="control-main">
+          <div class="search">
+            <label class="sr-only" for="searchInput">检索</label>
+            <span class="search-mark" aria-hidden="true">⌕</span>
+            <input id="searchInput" type="search" placeholder="搜索 extracellular DNA、硝酸盐、dbRDA..." autocomplete="off" />
+            <button id="clearSearch" class="clear-search" type="button" title="清空搜索" aria-label="清空搜索">×</button>
+          </div>
+          <div class="filter-row mode-filters" aria-label="Term filters">
+            <button class="chip active" data-filter="all" type="button">全部</button>
+            <button class="chip" data-filter="important" type="button">重点词</button>
+            <button class="chip" data-filter="local" type="button">本地高频</button>
+          </div>
         </div>
         <div id="categoryFilters" class="filter-row compact" aria-label="Category filters"></div>
       </section>
 
+      <div class="result-bar" aria-live="polite">
+        <span id="visibleCount">0 个结果</span>
+        <span>研究主线 · 本地文献 · 经典教材</span>
+      </div>
+
       <section class="workspace">
-        <aside class="list-panel" aria-label="Term list">
+        <section class="list-panel" aria-label="Term list">
           <div id="termList" class="term-list"></div>
-        </aside>
+        </section>
       </section>
     </main>
 

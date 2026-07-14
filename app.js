@@ -18,6 +18,8 @@ const searchEl = document.querySelector("#searchInput");
 const termCountEl = document.querySelector("#termCount");
 const sourceCountEl = document.querySelector("#sourceCount");
 const categoryFiltersEl = document.querySelector("#categoryFilters");
+const clearSearchEl = document.querySelector("#clearSearch");
+const visibleCountEl = document.querySelector("#visibleCount");
 
 const categoryLabels = {
   "DNA pools": "DNA 类型",
@@ -74,8 +76,14 @@ function totalCount(term) {
   return term.sourceCounts?.total || 0;
 }
 
-function stars(score) {
-  return "★★★★★".slice(0, score);
+function importanceLabel(score) {
+  return {
+    5: "核心",
+    4: "常用",
+    3: "基础",
+    2: "延伸",
+    1: "补充",
+  }[score] || "词条";
 }
 
 function sourceLabel(term) {
@@ -140,7 +148,7 @@ function applyFilters() {
 
 function renderList() {
   if (!state.filtered.length) {
-    listEl.innerHTML = `<div class="empty">没有匹配词条。</div>`;
+    listEl.innerHTML = `<div class="empty"><span class="empty-mark" aria-hidden="true">⌕</span><strong>没有匹配词条</strong><span>当前筛选条件下没有结果。</span></div>`;
     return;
   }
 
@@ -151,17 +159,20 @@ function renderList() {
       return `
         <article class="term-item${active}" data-id="${escapeHtml(term.id)}">
           <button class="term-summary" type="button" data-id="${escapeHtml(term.id)}" aria-expanded="${expanded}">
+            <span class="card-meta">
+              <span class="badges">
+                <span class="badge importance importance-${term.importance}">${importanceLabel(term.importance)}</span>
+                <span class="badge">${escapeHtml(categoryLabels[term.category] || term.category)}</span>
+              </span>
+              <span class="source-label">${sourceLabel(term)}</span>
+            </span>
             <span class="term-line">
               <span>
                 <span class="term-name">${escapeHtml(term.term)}</span>
                 <span class="term-zh">${escapeHtml(term.zh)}</span>
               </span>
-              <span class="score">${stars(term.importance)}</span>
             </span>
-            <span class="badges">
-              <span class="badge">${escapeHtml(categoryLabels[term.category] || term.category)}</span>
-              <span class="badge hot">${sourceLabel(term)}</span>
-            </span>
+            <span class="expand-cue" aria-hidden="true">${expanded ? "−" : "+"}</span>
           </button>
           ${
             expanded
@@ -194,10 +205,11 @@ function renderList() {
 function renderCategoryFilters() {
   const categories = [...new Set(state.terms.map((term) => term.category))];
   categoryFiltersEl.innerHTML = [
-    `<button class="chip ${state.category === "all" ? "active" : ""}" data-category="all" type="button">全部分类</button>`,
+    `<button class="chip ${state.category === "all" ? "active" : ""}" data-category="all" type="button">全部分类 <span>${state.terms.length}</span></button>`,
     ...categories.map((category) => {
       const active = state.category === category ? "active" : "";
-      return `<button class="chip ${active}" data-category="${escapeHtml(category)}" type="button">${escapeHtml(categoryLabels[category] || category)}</button>`;
+      const count = state.terms.filter((term) => term.category === category).length;
+      return `<button class="chip ${active}" data-category="${escapeHtml(category)}" type="button">${escapeHtml(categoryLabels[category] || category)} <span>${count}</span></button>`;
     }),
   ].join("");
 
@@ -329,6 +341,7 @@ function speakTerm(termId) {
 
 function render() {
   applyFilters();
+  visibleCountEl.textContent = `${state.filtered.length} 个结果`;
   renderCategoryFilters();
   renderList();
 }
@@ -370,6 +383,15 @@ async function init() {
 
   searchEl.addEventListener("input", (event) => {
     state.query = event.target.value;
+    clearSearchEl.classList.toggle("visible", Boolean(state.query));
+    render();
+  });
+
+  clearSearchEl.addEventListener("click", () => {
+    searchEl.value = "";
+    state.query = "";
+    clearSearchEl.classList.remove("visible");
+    searchEl.focus();
     render();
   });
 
